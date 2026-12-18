@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 按处境查窗口，或先写一篇草稿
+    url: https://pkuhanchao-lgtm.github.io/LifeWindows/
+    about: 浏览器本机保存。公开前请检查身份信息。
+  - name: 举报骚扰、侵权或敏感信息
+    url: https://support.github.com/contact
+    about: 不要另开公开帖复制原文。也可以使用原帖的举报入口。

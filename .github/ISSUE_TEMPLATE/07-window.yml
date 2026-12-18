@@ -1,0 +1,32 @@
+name: 07 · 建议一扇新窗口
+description: 一个有真实时机和代价，目前还查不到的问题
+title: "[提案] "
+body:
+  - type: markdown
+    attributes:
+      value: "公开提案。请勿贴个人信息、私人记录、原始聊天截图或他人的故事。"
+  - type: input
+    id: name
+    attributes:
+      label: 处在什么情境的人会搜什么话？
+      placeholder: 例，家里人住院，我要不要先跟单位谈减工时？
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoff
+    attributes:
+      label: 什么信号说明现在值得看？晚一点有什么代价？什么条件下可以等？
+    validations:
+      required: true
+  - type: textarea
+    id: step
+    attributes:
+      label: 今天能试什么小动作？如果已经错过，还有什么办法？
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 哪些部分需要核实？有公开来源时请附原文、地区和适用时间。
+    validations:
+      required: true

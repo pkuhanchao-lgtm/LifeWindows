@@ -1,0 +1,23 @@
+name: 08 · 纠错、反例与使用反馈
+description: 不适用的条件，失效的资料，或者实际使用时遇到的困难
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: "请用虚构样例复现。绝不要上传备份、日记、个人截图、口令或联系方式。安全问题请参见 SECURITY.md。"
+  - type: input
+    id: where
+    attributes:
+      label: 条目编号、段落或功能名
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 你看到了什么？哪些情况下这条建议会误导人，或操作不能完成？
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 建议的改法、对照资料或期望结果
