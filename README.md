@@ -24,6 +24,8 @@
 
 **你最庆幸及时问过谁一句什么话？** [写下那一刻](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/1)　·　[听听读者的回答](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue+in%3Atitle+W085)
 
+**正在讨论**　[转岗只给三天答复，你会先问主管哪句话？](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/2) 这是一道编辑设计的虚构选择题。可以直接留下你会怎么问，也可以到[自由讨论区](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions)聊另一个选择。
+
 ## 你最近在想哪件事？
 
 | 如果你正好在这里 | 先留住一个选择 | 再读别人的路 |
@@ -67,9 +69,9 @@
 
 ## 带走一份
 
-[下载离线互动版 HTML](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.html) · [打印手册 PDF](downloads/LifeWindows.pdf) · [电子书 EPUB](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.epub) · [Anki 复习卡](downloads/LifeWindows.tsv) · [命令行与 AI 助手](skills/life-windows/SKILL.md) · [使用和构建](docs/usage.md)
+[下载离线互动版 ZIP](https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip) · [打印手册 PDF](downloads/LifeWindows.pdf) · [电子书 EPUB](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.epub) · [Anki 复习卡](downloads/LifeWindows.tsv) · [命令行与 AI 助手](skills/life-windows/SKILL.md) · [使用和构建](docs/usage.md)
 
-下载 HTML 后用浏览器打开，无需服务器。阅读、查询、日记、计划都能离线使用。GitHub 投稿、回复和加载新内容需要联网。离线文件和在线版的记录相互独立。
+解压后用浏览器打开 `LifeWindows.html`，无需服务器。阅读、查询、日记、计划都能离线使用。GitHub 投稿、回复和加载新内容需要联网。离线文件和在线版的记录相互独立。
 
 ## 一起把它做得更有用
 

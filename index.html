@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image:alt" content="人生窗口期，海边的两条路和一扇打开的窗">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'sha256-XD9Bjukm9G1rAlLJCZ1qidmN42snXuNNNz8xhsVuB9A=' 'sha256-GibtQ+pjuP58g+6ibJ1DzP8LTJZQsuPNLdtHShrIFG0='; style-src 'unsafe-inline'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'sha256-XD9Bjukm9G1rAlLJCZ1qidmN42snXuNNNz8xhsVuB9A=' 'sha256-GcUn621QIaBByo7Bwb6UdNkXrNZAFqNlDdmx/UFA6U4='; style-src 'unsafe-inline'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'">
 <title>人生窗口期</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%230d4241'/%3E%3Cpath d='M12 45V13H48V45M28 14v35M13 31h34' fill='none' stroke='%23fff4d6' stroke-width='4'/%3E%3Ccircle cx='38' cy='23' r='5' fill='%23ff6335'/%3E%3C/svg%3E">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -167,6 +167,7 @@ summary{font-weight:600;color:var(--teal);font-size:15px}details[open] summary{m
 .network>div:first-child{max-width:710px;flex:1 1 300px}.network .fine{margin-top:4px}
 .tabs{gap:9px}.tabs .pill{font-size:15px;padding:9px 18px}
 .feedfilter{grid-template-columns:1.5fr 1fr 1fr 1fr 1.2fr 1fr;gap:12px;padding:21px;margin:16px 0}
+.feedfilter .filterToggle{display:none}
 #feeditems .line:has(>h2){margin-top:28px;margin-bottom:12px}
 #feeditems .line+.fine{margin-top:-7px}.teaser .line:last-child{border-top:1px solid var(--line);margin-top:auto;padding-top:12px}
 .teaser .kind{white-space:nowrap}.teaser.read{padding:26px;gap:17px}.teaser.read h2{font-size:24px}
@@ -262,7 +263,7 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
  .pagehead p{font-size:14px}.lede{font-size:18px}.phasegrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
  .phaseTile{padding:13px 16px}.phaseTile b{font-size:28px}.line{gap:8px}.line h2{font-size:20px}
  .section{margin-top:24px}.selects,.feedfilter{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- .selects .field:last-child,.writeoptions .field:first-child,.feedfilter .field:first-child,.feedfilter .field:nth-child(2){grid-column:span 2}
+ .selects .field:last-child,.writeoptions .field:first-child{grid-column:span 2}
  .writeoptions .field:last-child{grid-column:auto}
  .indexrow h3{font-size:17px}.indexrow .meta{font-size:12px}.indexrow p{font-size:14px}.rowend small{font-size:12px}
  .network{gap:9px;padding:15px}.tabs{gap:7px}.tabs .pill{padding:8px 12px;font-size:14px}
@@ -287,6 +288,16 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
 .decision .stack{margin-top:14px;gap:8px}.decision p{font-size:15px}
 .storytext h3{margin:20px 0 8px}.storytext .prose.fine{font-size:14px}
 .feedfilter:has(#s-sort option[value="today"]:checked)::after{content:'按本地日期和已加载投稿的回应与评论合计排序。';grid-column:1/-1;font-size:13px;color:var(--muted)}
+@media(max-width:600px){
+ .panel.feedfilter{padding:0;margin:14px 0 19px;border:0;background:transparent;align-items:end;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:10px}
+ .feedfilter .filterToggle{display:inline-flex;min-height:46px;min-width:68px;padding-inline:12px;white-space:nowrap}
+ .feedfilter .field:first-child{grid-column:1/5}
+ .feedfilter .field:first-child label{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ .feedfilter:not(.expanded) .field:not(:first-child){display:none}
+ .feedfilter .field:nth-child(3){grid-column:1/-1}
+ .feedfilter .field:nth-child(4),.feedfilter .field:nth-child(6){grid-column:1/4}
+ .feedfilter .field:nth-child(5),.feedfilter .field:nth-child(7){grid-column:4/-1}
+}
 </style>
 </head>
 <body>
@@ -641,7 +652,7 @@ function frame(at){
     <div class="actions"><a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
   notice()
   $('#foot').innerHTML=`<div class="bar wrap"><div><b>人生窗口期</b><div class="fine">年龄仅供索引。决定之前，先看自己的条件。</div></div>
-    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}${out(GH+'/issues/new/choose','纠错与反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
+    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${out(GH+'/issues/new/choose','纠错与反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
 }
 const rows=()=>E.rank(data,state),best=()=>E.shortlist(rows(),state)
 const dueLabel=w=>state.profile.deadline?.window===w.id?'个人期限 '+state.profile.deadline.date:''
@@ -828,13 +839,17 @@ function publicSearch(id,kind=''){
   const q='is:issue in:title '+(id||'')+(kind?' "'+kind+'"':'')
   return GH+'/issues'+(id||kind?'?q='+encodeURIComponent(q):'')
 }
-function clearFeed(wid=''){feed={window:wid,kind:'',channel:'',source:'',q:'',sort:'similar',limit:12,age:'',gender:''}}
+function clearFeed(wid=''){feed={window:wid,kind:'',channel:'',source:'',q:'',sort:'similar',limit:12,age:'',gender:'',expanded:false}}
+function filterLabel(){
+  const applied=[feed.source,feed.sort!=='similar',feed.channel,feed.age,feed.gender].filter(Boolean).length
+  return feed.expanded?'收起筛选':applied?'筛选 · '+applied:'筛选'
+}
 clearFeed()
 function networkBar(id=''){
   return `<div class="network">
-    <div><strong>读者在 GitHub 上的公开故事</strong>
+    <div><strong>GitHub 上的公开故事和提问</strong>
       <div class="fine">${net==='loading'?'正在读取公开帖子…':net==='done'?'已读取 '+live.length+' 篇符合格式的公开故事。'+(page?'还可继续加载。':'已读到末页。'):net==='error'?h(netError):'主动加载才会连接 GitHub。查询条件、草稿和私人记录都不随请求发送。'}</div>
-    </div><div class="flex">${btn('load',net==='loading'?'加载中…':net==='done'?'刷新投稿':'加载公开投稿','','btn small',net==='loading'?'disabled':'')}${net==='done'&&page?btn('moreLive','下一批','','btn small'):''}${out(publicSearch(id),'到 GitHub 看','textlink small')}</div></div>`
+    </div><div class="flex">${btn('load',net==='loading'?'加载中…':net==='done'?'刷新投稿':'加载公开投稿','','btn small',net==='loading'?'disabled':'')}${net==='done'&&page?btn('moreLive','下一批','','btn small'):''}${out(publicSearch(id),'看原帖','textlink small')}${out(GH+'/discussions','自由讨论','textlink small')}</div></div>`
 }
 function plaza(){
   const F=feed,w=win(F.window)
@@ -842,7 +857,8 @@ function plaza(){
   ${w?`<div class="flex bottom">${link(w.id,ic('back')+' 回到窗口','textlink')}${link('stories','看全部话题','textlink')}</div>`:''}
   ${networkBar(F.window)}
   <div class="flex tabs">${['',...kinds].map(k=>pill('kind',k,k||'全部故事',F.kind===k)).join('')}</div>
-  <div class="panel feedfilter">${field('搜索故事','sq',input('sq','标题、关键词、窗口编号',F.q,'type="search" maxlength="80"'))}
+  <div class="panel feedfilter${F.expanded?' expanded':''}">${field('搜索故事','sq',input('sq','标题、关键词、窗口编号',F.q,'type="search" maxlength="80"'))}
+  ${btn('showFilters',filterLabel(),'','btn small filterToggle',`aria-expanded="${F.expanded}" aria-controls="s-source s-sort s-channel s-age s-gender"`)}
   ${field('来源','s-source',select('s-source',[['','全部来源'],['live','GitHub 投稿'],['fiction','虚构示范'],['saved','我的收藏']],F.source))}
   ${field('排序','s-sort',select('s-sort',[['similar','相近处境'],['fresh','最新投稿'],['hot','已加载热榜'],['today','今日前三'],['lesson','复盘与提醒'],['partner','找搭子']],F.sort))}
   ${field('栏目','s-channel',select('s-channel',[['','全部栏目'],...channels],F.channel))}
@@ -1404,7 +1420,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',e=>{
   const t=e.target,k=t.id
   if(k.startsWith('f-')){filters[k.slice(2)]=t.value;filters.limit=18;$('#matches').innerHTML=matches()}
-  if(k.startsWith('s-')){feed[k.slice(2)]=t.value;feed.limit=12;$('#feeditems').innerHTML=feedItems()}
+  if(k.startsWith('s-')){feed[k.slice(2)]=t.value;feed.limit=12;$('.filterToggle').textContent=filterLabel();$('#feeditems').innerHTML=feedItems()}
   if(k==='gender')query.gender=t.value
   if(k==='cw'){collectDraft(true);reloadSame()}
   if(k==='consent'){$('#send').disabled=!t.checked;if(!t.checked)dlg.querySelector('.dialog-state').replaceChildren()}
@@ -1449,6 +1465,12 @@ document.addEventListener('click',async e=>{
     case 'moreLive':await fetchStories(true);break
     case 'getOne':await getOne(id);break
     case 'comments':await getComments(story(id));break
+    case 'showFilters':
+      feed.expanded=!feed.expanded
+      b.closest('.feedfilter').classList.toggle('expanded',feed.expanded)
+      b.setAttribute('aria-expanded',String(feed.expanded))
+      b.textContent=filterLabel()
+      break
     case 'kind':feed.kind=id;feed.limit=12;reloadSame();break
     case 'resetFeed':clearFeed(feed.window);reloadSame();break
     case 'moreFeed':feed.limit+=12;$('#feeditems').innerHTML=feedItems();break
@@ -1641,7 +1663,7 @@ window.addEventListener('keydown',e=>{
     e.preventDefault();go('explore');requestAnimationFrame(()=>$('#search')?.focus())
   }
 })
-if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&location.pathname.startsWith('/LifeWindows/')){
+if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&['/LifeWindows/','/LifeWindows/index.html'].includes(location.pathname)){
   navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{})
 }
 render(true)
