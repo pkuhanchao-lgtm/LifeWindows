@@ -1,8 +1,10 @@
 # 人生窗口期
 
+**简体中文**　·　[**English — Is Now the Right Time?**](README.en.md)　·　[**Open the English guide ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/en/)
+
 **到我这个年纪，眼下最值得抓住的，究竟是哪几件事？**
 
-[**查我的窗口 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**看别人怎么选**](stories/README.md)　·　[**写下我的经历**](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2)　·　[English](README.en.md)
+[**查我的窗口 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**看别人怎么选**](stories/README.md)　·　[**写下我的经历**](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2)
 
 **亲历征集 01　转岗前，哪一句话让你改了主意？**
 
@@ -79,7 +81,7 @@
 
 [下载离线互动版 ZIP](https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip) · [打印手册 PDF](downloads/LifeWindows.pdf) · [电子书 EPUB](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.epub) · [Anki 复习卡](downloads/LifeWindows.tsv) · [命令行与 AI 助手](skills/life-windows/SKILL.md) · [使用和构建](docs/usage.md)
 
-解压后用浏览器打开 `LifeWindows.html`，无需服务器。阅读、查询、日记、计划都能离线使用。GitHub 投稿、回复和加载新内容需要联网。离线文件和在线版的记录相互独立。
+解压后用浏览器打开中文 `LifeWindows.html` 或英文 `LifeWindows-en.html`。两个文件放在一起便可切换语言，无需服务器。阅读、查询、日记、计划都能离线使用。GitHub 投稿、回复和加载新内容需要联网。网站切换语言时共享已存记录，日记和读者原帖保留原文。浏览器可能为每个离线文件分配独立存储，换文件或设备前请先加密备份。
 
 ## 一起把它做得更有用
 

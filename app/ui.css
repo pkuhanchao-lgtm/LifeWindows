@@ -311,3 +311,12 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
  .feedfilter .field:nth-child(4),.feedfilter .field:nth-child(6){grid-column:1/4}
  .feedfilter .field:nth-child(5),.feedfilter .field:nth-child(7){grid-column:4/-1}
 }
+
+/* Language switch is always reachable, even on a narrow phone. */
+.langSwitch{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;color:var(--teal);font-size:14px;font-weight:650;min-height:40px;padding:3px 7px;text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.langSwitch:hover{color:var(--rust)}
+@media(min-width:1061px) and (max-width:1190px){#header nav{gap:14px}.actions{gap:8px}.actions .hide-phone{display:none}}
+@media(min-width:841px) and (max-width:940px){.actions .gh{display:none}}
+@media(max-width:600px){.actions .langSwitch{font-size:13px;padding-inline:5px}}
+@media(max-width:405px){.actions .fastwrite{display:none}}
+@media(max-width:340px){#header .bar{gap:5px}}

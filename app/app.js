@@ -1,4 +1,4 @@
-/* Life Windows · Offline reader and writing desk. No trackers or remote scripts. */
+/* LifeWindows · Offline reader and writing desk. No trackers or remote scripts. */
 ;(function () {
 'use strict'
 
@@ -59,10 +59,46 @@ let live=[],page=1,net='idle',netError='',comments={},topIndex=0
 let query,changes,filters,feed,compose,wizard,kit,emergencyTimer,careSel={w:0,m:1,trigger:''},draftMemo={}
 const active=()=>decodeURIComponentSafe(location.hash.substring(1)||'home')
 function decodeURIComponentSafe(t){try{return decodeURIComponent(t)}catch{return 'home'}}
+// Both editions keep the existing storage schema. Only these finite labels may change.
+// Never process free text, drafts, diary entries, links or identifiers as translation keys.
+const en=document.documentElement.lang==='en'
+const storedLabels=/* LABEL_MAP */{}
+const displayLabels=Object.fromEntries(Object.entries(storedLabels).map(([a,b])=>[b,a]))
+function localizeRecord(value,intoStorage=false){
+  if(!en)return value
+  const table=intoStorage?storedLabels:displayLabels
+  const map=x=>typeof x==='string'&&Object.hasOwn(table,x)?table[x]:x
+  const s=structuredClone(value)
+  if(s?.profile&&typeof s.profile==='object'){
+    s.profile.gender=map(s.profile.gender)
+    if(Array.isArray(s.profile.situations))s.profile.situations=s.profile.situations.map(map)
+  }
+  if(s?.status&&typeof s.status==='object'&&!Array.isArray(s.status))
+    s.status=Object.fromEntries(Object.entries(s.status).map(([k,t])=>[k,map(t)]))
+  if(Array.isArray(s?.drafts))for(const d of s.drafts){
+    if(d&&typeof d==='object')for(const k of ['gender','kind','channel'])d[k]=map(d[k])
+  }
+  return s
+}
+const portableRecord=s=>localizeRecord(s,true)
+function languageURL(){
+  const file=location.protocol==='file:'||location.pathname.endsWith('.html')&&location.pathname.includes('/downloads/')
+  const base=file?(en?'./LifeWindows.html':'./LifeWindows-en.html'):(en?'../':'./en/')
+  let route=active()
+  // Only pass known routes. Never forward query strings, free text or an arbitrary fragment.
+  if(!/^(?:(?:home|results|quiz|care|action|guide|explore)|(?:W|S)\d{3}|G[1-9]\d{0,8}|(?:stories|review|pair)(?:\/(?:W\d{3}|wall))?|me(?:\/[a-zA-Z]{1,20})?|write(?:\/W\d{3}(?:\/[0-5](?:\/(?:wall|lesson))?)?)?)$/.test(route))route='home'
+  if(navAnchor()==='write'&&compose?.id&&state.drafts.some(d=>d.id===compose.id)&&!file&&!volatile&&!stale&&!broken)route='write/draft/'+compose.id
+  return base+'#'+route
+}
+function languageLink(){
+  const code=en?'zh-CN':'en',text=en?'中文':'English'
+  return `<a class="langSwitch" href="${h(languageURL())}" lang="${code}" hreflang="${code}">${text}</a>`
+}
+
 function read(){
   let raw
   try{raw=localStorage.getItem(KEY)}catch{volatile=true}
-  if(raw){try{state=E.validate(JSON.parse(raw),data)}catch{broken=true}}
+  if(raw){try{state=E.validate(localizeRecord(JSON.parse(raw)),data)}catch{broken=true}}
 }
 read()
 function save(){
@@ -71,7 +107,7 @@ function save(){
     const raw=localStorage.getItem(KEY)
     if((raw?JSON.parse(raw).revision:0)!==state.revision){stale=true;notice();return false}
     E.validate(state,data)
-    localStorage.setItem(KEY,JSON.stringify({...state,revision:state.revision+1}))
+    localStorage.setItem(KEY,JSON.stringify(portableRecord({...state,revision:state.revision+1})))
     state.revision++
     return true
   }catch{volatile=true;notice()}
@@ -115,10 +151,10 @@ function frame(at){
   const selected=E.validWindow(at)||['explore','results','quiz','review'].includes(at)?'home':/^([SG]\d+|write|stories|pair)$/.test(at)?'stories':at
   $('#header').innerHTML=`<div class="bar"><a href="#home" class="wordmark"><span class="mark">${ic('windows',25)}<b></b></span>人生窗口期</a>
     <nav aria-label="主导航">${navs.map(([key,icon,text])=>`<a href="#${key}" ${selected===key?'aria-current="page"':''}>${ic(icon,19)}${text}</a>`).join('')}</nav>
-    <div class="actions"><a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
+    <div class="actions">${languageLink()}<a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
   notice()
   $('#foot').innerHTML=`<div class="bar wrap"><div><b>人生窗口期</b><div class="fine">年龄仅供索引。决定之前，先看自己的条件。</div></div>
-    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${link('review','读者挑错','textlink')}${out(GH+'/issues/new/choose','其他反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
+    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${languageLink()}${link('review','读者挑错','textlink')}${out(GH+'/issues/new/choose','其他反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
 }
 const rows=()=>E.rank(data,state),best=()=>E.shortlist(rows(),state)
 const dueLabel=w=>state.profile.deadline?.window===w.id?'个人期限 '+state.profile.deadline.date:''
@@ -548,7 +584,7 @@ function collectDraft(quiet){
   c.date=now()
   if(!quiet||[c.title,c.scene,c.choice,c.after,c.ask].some(t=>t.trim())||state.drafts.some(x=>x.id===c.id)){
     state.drafts=[{...c},...state.drafts.filter(x=>x.id!==c.id)]
-    const ok=save();$('#draftstate').textContent=ok?'已在本机保存草稿，尚未发布。':'当前只能暂存，请备份。'
+    const ok=save();if(ok)$$('.langSwitch').forEach(l=>l.setAttribute('href',languageURL()));$('#draftstate').textContent=ok?'已在本机保存草稿，尚未发布。':'当前只能暂存，请备份。'
     if(!quiet)toast(ok?'草稿已保存':'请先导出备份')
   }
 }
@@ -645,7 +681,12 @@ function stats(){
     <div class="stats"><div><b>${E.streak(state)}</b><small>连续天数</small></div><div><b>${Object.keys(state.done).length}</b><small>完成天数</small></div><div><b>${x}</b><small>成长值</small></div></div>
     <progress value="${x%100}" max="100"></progress><small>本级已完成 ${x%100} / 100</small></div>`
 }
-function currentMission(){return state.missions[now()]||E.mission(data,state)}
+function currentMission(){
+  const m=state.missions[now()]
+  if(!m)return E.mission(data,state)
+  // Rebuild only the guide's own prompts. Keep edited steps and earlier records exactly as saved.
+  return m.custom||!m.recipe?m:{...m,steps:E.stepText(win(m.window),m.recipe)}
+}
 function action(){
   const m=currentMission(),w=win(m.window),r=state.rituals[0],complete=!!state.done[now()]
   const storyBeats=[
@@ -803,7 +844,7 @@ async function unlock(obj,pass){
 }
 let pendingBackup
 function loadBackup(obj){
-  pendingBackup=E.validate(obj,data)
+  pendingBackup=E.validate(localizeRecord(obj),data)
   openBox('导入前请核对',`<div class="stack"><p>备份包含 ${pendingBackup.notes.length} 篇日记、${pendingBackup.drafts.length} 份故事草稿、${Object.keys(pendingBackup.done).length} 天已完成的行动。</p><p>导入会覆盖本机现有内容。请先备份当前记录。</p><div class="flex">${btn('backup','备份当前记录')}${btn('restore','确认覆盖并导入','','btn danger')}</div></div>`)
 }
 async function importFile(file){
@@ -818,7 +859,7 @@ async function importFile(file){
   }catch{toast('备份格式有误，当前记录未改变。')}
 }
 function replaceStored(next){
-  try{localStorage.setItem(KEY,JSON.stringify({...next,revision:Date.now()}));location.reload()}
+  try{localStorage.setItem(KEY,JSON.stringify(portableRecord({...next,revision:Date.now()})));location.reload()}
   catch{warn('本机空间不足或浏览器不允许写入，当前记录未改变。')}
 }
 function shareText(t,url=''){
@@ -843,17 +884,23 @@ function poster(id){
   ctx.font='bold 59px serif';ctx.fillStyle='#fff8e8';ctx.fillText('人生窗口期',76,113)
   ctx.fillStyle='#ff7543';ctx.beginPath();ctx.arc(930,94,42,0,2*Math.PI);ctx.fill()
   const lines=(t,y,px,color,max,bold=false)=>{
-    ctx.font=(bold?'bold ':'')+px+'px '+(bold?'serif':'sans-serif');ctx.fillStyle=color
-    let line='',n=0
-    for(const ch of t){
-      if(ctx.measureText(line+ch).width>914){
-        if(n>=max-1){line=line.slice(0,-1)+'…';break}
-        ctx.fillText(line,76,y);line='';n++;y+=px*1.48
+    const words=en?(t.match(/\S+\s*/g)||[]):Array.from(t)
+    const width=y>1058?685:914
+    let rows=[]
+    do{
+      ctx.font=(bold?'bold ':'')+px+'px '+(bold?'serif':'sans-serif')
+      rows=['']
+      for(const word of words){
+        const last=rows.length-1
+        if(rows[last]&&ctx.measureText((rows[last]+word).trimEnd()).width>width)rows.push(word)
+        else rows[last]+=word
       }
-      line+=ch
-    }
-    ctx.fillText(line,76,y)
-    return y+px*1.5
+      if(rows.length<=max||px<=18)break
+      px-=2
+    }while(true)
+    ctx.fillStyle=color
+    for(const line of rows.slice(0,max)){ctx.fillText(line.trimEnd(),76,y,width);y+=px*1.42}
+    return y
   }
   lines(w?w.id+'   /   '+w.area:s?s.window+'   /   '+s.kind+' · 虚构示范':'重养自己   /   今天的一句话',292,35,'#ae4226',1)
   const y=lines(w?.title||s?.title||a.headline,434,70,'#123f3b',3,true)
@@ -987,6 +1034,11 @@ document.addEventListener('change',e=>{
   }else if(t.dataset.check!==undefined)freshDay()
 })
 document.addEventListener('click',async e=>{
+  if(e.target.closest('.langSwitch')){
+    const writing=['reviewReply','diary','diaryMe','response','trigger'].some(id=>v(id).trim())||
+      (!!$('#compose')&&(volatile||stale||broken||location.protocol==='file:')&&['ctitle','cscene','cchoice','cafter','cask'].some(id=>v(id).trim()))
+    if(writing&&!window.confirm(en?'Some text will not carry over. Switch languages anyway?':'有些文字不会随语言一起切换，请先保存或复制。仍要切换吗？')){e.preventDefault();return}
+  }
   if(e.target.closest('.skip')){e.preventDefault();$main.focus();return}
   const b=e.target.closest('[data-a]');if(!b)return
   const a=b.dataset.a,id=b.dataset.id,j=+id
@@ -1123,7 +1175,7 @@ document.addEventListener('click',async e=>{
     case 'delMission':delete state.done[id];delete state.missions[id];closeBox();save();reloadSame();break
     case 'dropPost':state.posts=state.posts.filter(s=>s!==id);save();reloadSame();break
     case 'backup':{
-      const raw=broken?localStorage.getItem(KEY):JSON.stringify(state)
+      const raw=broken?localStorage.getItem(KEY):JSON.stringify(portableRecord(state))
       if(raw)download(new Blob([raw],{type:'application/json'}),'LifeWindows-PRIVATE-'+now()+'.json')
       break
     }
@@ -1202,7 +1254,7 @@ document.addEventListener('submit',async e=>{
       if(v('pass')!==v('pass2'))return warn('两次口令不一致')
       if(broken)return warn('请先导出旧文件。')
       const button=f.querySelector('button');button.disabled=true
-      try{const enc=await lock(JSON.stringify(state),v('pass'));if(!f.isConnected)return
+      try{const enc=await lock(JSON.stringify(portableRecord(state)),v('pass'));if(!f.isConnected)return
         download(new Blob([JSON.stringify(enc)],{type:'application/json'}),'LifeWindows-LOCKED-'+now()+'.json')
         closeBox();toast('已生成加密备份')
       }catch{warn('无法加密，请使用支持 Web Crypto 的安全环境。')}finally{button.disabled=false}
@@ -1221,8 +1273,8 @@ window.addEventListener('keydown',e=>{
     e.preventDefault();go('explore');requestAnimationFrame(()=>$('#search')?.focus())
   }
 })
-if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&['/LifeWindows/','/LifeWindows/index.html'].includes(location.pathname)){
-  navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{})
+if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&['/LifeWindows/','/LifeWindows/index.html','/LifeWindows/en/','/LifeWindows/en/index.html'].includes(location.pathname)){
+  navigator.serviceWorker.register(en?'../sw.js':'./sw.js',{scope:en?'../':'./'}).catch(()=>{})
 }
 render(true)
 

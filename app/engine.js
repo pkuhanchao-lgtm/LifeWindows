@@ -119,13 +119,17 @@
     const {w,stage,due}=first
     const care=state.rituals[0]
     const old=Object.values(state.missions).filter(m=>m.window===w.id && state.done[m.date]).length
-    const a=due<0 || (stage===3 && due===null)?w.repair:w.step
-    const steps=[
-      [due!==null?'核对截止时间、负责方和变更办法。':'写下目前最符合自己的一个细节。',a,'留下一条完成的证据，约一个复查日期。'],
+    const recipe={round:old%3,mustCheck:due!==null,catchup:due<0||(stage===3&&due===null)}
+    const steps=stepText(w,recipe)
+    return {date:today,window:w.id,theme:themeFor(w),reward:(stage===0||first.mark==='目标')?30:24,steps,recipe,checked:[false,false,false],care:care?.act||'',note:''}
+  }
+  function stepText(w,recipe){
+    const a=recipe.catchup?w.repair:w.step
+    return [
+      [recipe.mustCheck?'核对截止时间、负责方和变更办法。':'写下目前最符合自己的一个细节。',a,'留下一条完成的证据，约一个复查日期。'],
       ['重读上次留下的结果，圈出还不确定的一点。','找一个可信渠道，向它核实这一点。','把“原以为”和“现在知道”各写一句。'],
       ['写下如果暂时不行动会怎样。','为这件事找一个代价更小的替代方案。','选择继续、暂停或换路，为决定留一句理由。']
-    ][old%3]
-    return {date:today,window:w.id,theme:themeFor(w),reward:(stage===0||first.mark==='目标')?30:24,steps,checked:[false,false,false],care:care?.act||'',note:''}
+    ][recipe.round]
   }
   function complete(s,m,today=day()){
     if(m.date!==today || m.checked.length!==3 || !m.checked.every(x=>x===true)||s.done[today])return false
@@ -164,22 +168,32 @@
     return lines.join('\n')
   }
   function risk(txt) {
-    return /(?:\+?\d[\s.()-]*){7,}|[\w.+-]+@[\w.-]+\.[a-z]+|https?:\/\/|www\.|微信号|加微信|手机号|联系电话|身份证号|QQ号|(?:sk-|gh[pousr]_)[a-z0-9]{12,}|@\w+|(?:^|\n)\s*###\s|\!\[|\]\(|<\w+[^>]*>/i.test(txt)
+    return /(?:\+?\d[\s.()-]*){7,}|[\w.+-]+@[\w.-]+\.[a-z]+|https?:\/\/|www\.|WeChat ID|add me on WeChat|微信号|加微信|手机号|联系电话|身份证号|QQ号|(?:sk-|gh[pousr]_)[a-z0-9]{12,}|@\w+|(?:^|\n)\s*###\s|\!\[|\]\(|<\w+[^>]*>/i.test(txt)
   }
+  // Shared public schema. Parse the labels readers published, then map to the active view.
+  // BEGIN WIRE
+  const wireKinds=[['错过了','抓住了','正纠结','已释怀','在行动','找搭子'],['Missed it','Went for it','Still deciding','Let go','Trying it','Find a buddy']]
+  const wireSections=[['意难平','翻盘局','选择题','避坑局','行动局','找搭子','共情墙'],['Regrets','Turning points','Dilemmas','Pitfalls','Progress','Find a buddy','Listening']]
+  const wireGenders=[['未透露','女','男','非二元','自定义'],['Unspecified','Woman','Man','Nonbinary','Other']]
+  const labelIndex=(sets,value)=>Math.max(...sets.map(set=>set.indexOf(value)))
   function fromIssue(item) {
     if(!item||item.state==='closed'||item.pull_request||!validIssue(String(item.number))||!/^[a-zA-Z0-9-]{1,55}$/.test(item.user?.login||''))return null
-    const m=/^\[(W\d{3})\]\[(错过了|抓住了|正纠结|已释怀|在行动|找搭子)\]\s*(.{1,120})$/u.exec(String(item.title||'').replace(/[【［]/g,'[').replace(/[】］]/g,']'))
+    const title=String(item.title||'').replace(/[【［]/g,'[').replace(/[】］]/g,']')
+    const m=/^\[(W\d{3})\]\[([^\]\r\n]{1,28})\]\s*(.{1,120})$/u.exec(title)
     if(!m||!validWindow(m[1]))return null
-    if(!String(item.body||'').trim())return null
+    const i=labelIndex(wireKinds,m[2])
+    if(i<0||!String(item.body||'').trim())return null
     const body=String(item.body||'').slice(0,8000).replace(/\r/g,'').replace(/<!--[\s\S]*?(?:-->|$)/g,'').replace(/^当时年龄 选填整数$|^性别 选填.+$/gm,'').replace(/\n{3,}/g,'\n\n').trim()
-    const channel=body.match(/^栏目 (.+)$/m)?.[1]
-    const gender=body.match(/^性别 (.+)$/m)?.[1]
-    const age=Number(body.match(/^当时年龄 (\d+)$/m)?.[1])
-    return {id:'G'+item.number,number:item.number,author:String(item.user.login),title:m[3],window:m[1],kind:m[2],
-      channel:channels.includes(channel)?channel:channels[kinds.indexOf(m[2])],age:isAge(age)&&age>=18?age:null,
-      gender:genders.includes(gender)?gender:genders[0],body,comments:Number(item.comments)||0,
+    const section=body.match(/^(?:栏目|Section) (.+)$/m)?.[1]
+    const gender=body.match(/^(?:性别|Gender) (.+)$/m)?.[1]
+    const age=Number(body.match(/^(?:当时年龄|Age then) (\d+)$/m)?.[1])
+    return {id:'G'+item.number,number:item.number,author:String(item.user.login),title:m[3],window:m[1],kind:kinds[i],
+      channel:channels[labelIndex(wireSections,section)]||channels[i],age:isAge(age)&&age>=18?age:null,
+      gender:genders[labelIndex(wireGenders,gender)]||genders[0],body,comments:Number(item.comments)||0,
       heat:Number(item.reactions?.total_count)||0,date:Number.isFinite(Date.parse(item.created_at))?day(new Date(item.created_at)):''}
   }
+  // END WIRE
+
   function validate(obj,data) {
     const fail=()=>{throw Error('备份格式有误。当前记录未被替换。')}
     const must=b=>{if(!b)fail()}
@@ -210,6 +224,7 @@
     must(arr(s.rituals,x=>dict(x)&&uid(x.id)&&num(x.w,6)&&num(x.m,5)&&date(x.date)&&txt(x.text)&&txt(x.act)))
     must(arr(s.cards,x=>dict(x)&&uid(x.id)&&num(x.w,6)&&num(x.m,5)&&date(x.date)&&txt(x.trigger)))
     must(dict(s.missions)&&Object.entries(s.missions).every(([k,x])=>date(k)&&dict(x)&&x.date===k&&validWindow(x.window)&&num(x.theme,4)&&[24,30].includes(x.reward)&&
+      (!Object.hasOwn(x,'recipe')||(dict(x.recipe)&&num(x.recipe.round,3)&&typeof x.recipe.mustCheck==='boolean'&&typeof x.recipe.catchup==='boolean'))&&
       arr(x.steps,y=>txt(y))&&x.steps.length===3&&arr(x.checked,y=>typeof y==='boolean')&&x.checked.length===3&&txt(x.note)&&txt(x.care)))
     must(dict(s.done)&&Object.entries(s.done).every(([k,id])=>date(k)&&validWindow(id)&&s.missions[k]?.window===id&&s.missions[k].checked.every(Boolean)))
     must(num(s.theme,4)&&(s.focus===''||validWindow(s.focus))&&(s.gift===''||date(s.gift))&&txt(s.alias,32)&&txt(s.reminder,5)&&/^([01]\d|2[0-3]):[0-5]\d$/.test(s.reminder))
@@ -217,7 +232,7 @@
     return s
   }
   const api={phases,kinds,channels,genders,states,themes,day,move,delta,phase,rank,shortlist,chooseStory,picksForReading,storyRank,termsMatch,themeFor,
-    fresh,validWindow,validIssue,validDay,isAge,streak,xp,mission,complete,careCard,calendar,issueTitle,bodyFor,risk,fromIssue,validate}
+    fresh,validWindow,validIssue,validDay,isAge,streak,xp,mission,stepText,complete,careCard,calendar,issueTitle,bodyFor,risk,fromIssue,validate}
   if(typeof module!=='undefined'&&module.exports) module.exports=api
   else root.LifeEngine=api
 })(globalThis)

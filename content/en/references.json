@@ -1,0 +1,116 @@
+{
+  "https://www.who.int/publications/i/item/9789240003927": {
+    "org": "World Health Organization",
+    "title": "Doing What Matters in Times of Stress",
+    "scope": "A practical illustrated guide to managing stress, available in several languages.",
+    "url": "https://www.who.int/publications/i/item/9789240003927"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response": {
+    "org": "World Health Organization",
+    "title": "Mental health",
+    "scope": "Background and options for support.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/menopause": {
+    "org": "World Health Organization",
+    "title": "Menopause",
+    "scope": "Individual experiences and available support.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/menopause"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/infertility": {
+    "org": "World Health Organization",
+    "title": "Infertility",
+    "scope": "Causes and care. This overview cannot predict individual outcomes.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/infertility"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity": {
+    "org": "World Health Organization",
+    "title": "Physical activity",
+    "scope": "General guidance for different ages and groups.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/oral-health": {
+    "org": "World Health Organization",
+    "title": "Oral health",
+    "scope": "Background information. Discuss individual needs with a dental professional.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/oral-health"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/blindness-and-visual-impairment": {
+    "org": "World Health Organization",
+    "title": "Blindness and vision impairment",
+    "scope": "Vision problems and eye care services.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/deafness-and-hearing-loss": {
+    "org": "World Health Organization",
+    "title": "Deafness and hearing loss",
+    "scope": "Hearing care and support.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/low-back-pain": {
+    "org": "World Health Organization",
+    "title": "Low back pain",
+    "scope": "Daily effects and care tailored to individuals.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/low-back-pain"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)": {
+    "org": "World Health Organization",
+    "title": "Cardiovascular diseases",
+    "scope": "Risk factors and symptoms that need prompt care.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+  },
+  "https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health": {
+    "org": "World Health Organization",
+    "title": "Ageing and health",
+    "scope": "Differences between individuals, surroundings and care.",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/ageing-and-health"
+  },
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/": {
+    "org": "Consumer Financial Protection Bureau (US)",
+    "title": "An essential guide to building an emergency fund",
+    "scope": "A US budgeting example. Products and local arrangements vary.",
+    "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+  },
+  "https://consumer.ftc.gov/articles/how-avoid-scam": {
+    "org": "Federal Trade Commission (US)",
+    "title": "How to avoid a scam",
+    "scope": "Pressure to pay and impersonation. Use the official channels where you live.",
+    "url": "https://consumer.ftc.gov/articles/how-avoid-scam"
+  },
+  "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202510/t20251015_4224742.html": {
+    "org": "Beijing Municipal Government (reprint)",
+    "title": "China’s national civil service recruitment notice for 2026",
+    "scope": "A past example in Chinese showing eligibility, dates and roles. Use the official notice for the round you enter.",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202510/t20251015_4224742.html"
+  },
+  "https://guangdong.chinatax.gov.cn/gdsw/qysw_tzgg/2019-06/28/content_b56f4d0bde9c4ca1980efcd11781ee67.shtml": {
+    "org": "Guangdong Provincial Tax Service",
+    "title": "Taxpayer services in Guangdong",
+    "scope": "Background in Chinese. Verify current requirements with your own tax authority.",
+    "url": "https://guangdong.chinatax.gov.cn/gdsw/qysw_tzgg/2019-06/28/content_b56f4d0bde9c4ca1980efcd11781ee67.shtml"
+  },
+  "https://chinajob.mohrss.gov.cn/c/2026-10-08/614816.shtml": {
+    "org": "China Employment",
+    "title": "A public recruitment campaign in China",
+    "scope": "An example in Chinese. Check current vacancies, dates and eligibility separately.",
+    "url": "https://chinajob.mohrss.gov.cn/c/2026-10-08/614816.shtml"
+  },
+  "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue": {
+    "org": "GitHub Docs",
+    "title": "Creating an issue",
+    "scope": "Sign in and confirm the final submission on GitHub.",
+    "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue"
+  },
+  "https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam": {
+    "org": "GitHub Docs",
+    "title": "Reporting abuse or spam",
+    "scope": "Use the menu on the original post or comment.",
+    "url": "https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam"
+  },
+  "https://docs.github.com/en/communities/maintaining-your-safety-on-github/blocking-a-user-from-your-personal-account": {
+    "org": "GitHub Docs",
+    "title": "Blocking a user",
+    "scope": "Manage account blocking on GitHub separately from hiding items on this device.",
+    "url": "https://docs.github.com/en/communities/maintaining-your-safety-on-github/blocking-a-user-from-your-personal-account"
+  }
+}

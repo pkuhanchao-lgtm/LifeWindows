@@ -1,0 +1,244 @@
+{
+  "emergency": [
+    {
+      "here": "Set your feet where they feel comfortable. Notice the colors around you.",
+      "name": "Rising anxiety",
+      "next": "Choose one small thing, or ask someone to sit with you.",
+      "now": "I feel anxious. The decision can wait.",
+      "title": "Get your bearings"
+    },
+    {
+      "here": "Find a comfortable support. Feel the chair beneath you.",
+      "name": "Shame or guilt",
+      "next": "Separate the particular mistake from your judgment of yourself.",
+      "now": "I feel guilty about something. I can take my time looking back.",
+      "title": "Ease the self-blame"
+    },
+    {
+      "here": "If it feels safe, let your hands relax. Look at something still.",
+      "name": "Feeling offended",
+      "next": "When you feel ready, name the boundary you want to keep.",
+      "now": "I am angry. I can pause this conversation.",
+      "title": "Protect a boundary"
+    },
+    {
+      "here": "Notice where you are. Put your safety first.",
+      "name": "Hurt by family",
+      "next": "If you want company, try someone you trust.",
+      "now": "Those words hurt. I can step away.",
+      "title": "Step back from hurtful words"
+    },
+    {
+      "here": "Think of a small thing you did today.",
+      "name": "Being compared",
+      "next": "Close a message that makes you tense. Pick something you care about.",
+      "now": "Being compared hurts. I have my own pace.",
+      "title": "Put down the comparison"
+    },
+    {
+      "here": "Look for a familiar object nearby.",
+      "name": "Loneliness",
+      "next": "Send a simple greeting, or write it down for now.",
+      "now": "I would like some company for a while.",
+      "title": "Reach for company"
+    },
+    {
+      "here": "Notice where your body touches the bed or chair. Let sleep come in its own time.",
+      "name": "Can’t sleep",
+      "next": "Leave one task for tomorrow. If sleep remains difficult, seek professional help.",
+      "now": "I am awake. I can still rest.",
+      "title": "Give your mind a rest"
+    },
+    {
+      "here": "Stay where you feel safe. Give yourself some space.",
+      "name": "Tearful",
+      "next": "Have some water or ask someone you trust to sit beside you.",
+      "now": "I feel sad. It is okay to cry.",
+      "title": "Room for tears"
+    }
+  ],
+  "gifts": [
+    {
+      "name": "Slow down today",
+      "body": "Some replies can wait until after a meal."
+    },
+    {
+      "name": "Make room for feelings",
+      "body": "Try saying, “I’d like you to listen for a bit.”"
+    },
+    {
+      "name": "It is okay to be angry",
+      "body": "You can step out of this argument."
+    },
+    {
+      "name": "Keep a little care for yourself",
+      "body": "Reserve an evening you need never explain."
+    },
+    {
+      "name": "Tomorrow can wait",
+      "body": "Write down one thing tonight. Decide tomorrow."
+    }
+  ],
+  "moods": [
+    {
+      "hint": "Stay with this steadiness for a moment.",
+      "name": "Calm"
+    },
+    {
+      "hint": "Give your body time to slow down.",
+      "name": "Anxious"
+    },
+    {
+      "hint": "You can put some of the load down.",
+      "name": "Hurt"
+    },
+    {
+      "hint": "Your boundaries deserve respect.",
+      "name": "Angry"
+    },
+    {
+      "hint": "Take your time noticing what you feel.",
+      "name": "Numb"
+    }
+  ],
+  "week": [
+    {
+      "actions": [
+        "Say “I’m here” to yourself.",
+        "Pour a cup of warm water.",
+        "Relax your shoulders for ten seconds."
+      ],
+      "end": "Naming the hurt is worth taking seriously.",
+      "prompt": "Write one sentence telling your younger self you are on their side.",
+      "title": "Acknowledge the hurt"
+    },
+    {
+      "actions": [
+        "Let go of a reply you never wanted to send.",
+        "Tell yourself “I can say no.”",
+        "Put down your phone for five minutes."
+      ],
+      "end": "This conversation can pause.",
+      "prompt": "Protect a little time. Which messages could wait?",
+      "title": "Hold a boundary"
+    },
+    {
+      "actions": [
+        "If comfortable, try three breaths, four counts in and six out.",
+        "Rest a hand on your arm.",
+        "Spend twenty seconds by a window."
+      ],
+      "end": "Caring for yourself takes time too.",
+      "prompt": "What do you need most right now? One word is enough.",
+      "title": "Find some comfort"
+    },
+    {
+      "actions": [
+        "Change “I can’t” to “I’m learning.”",
+        "Change “I’m too much trouble” to “I deserve care.”",
+        "Try “I have always been worthy.”"
+      ],
+      "end": "You can learn at your own pace.",
+      "prompt": "Rewrite the criticism you repeat most often in fairer words.",
+      "title": "Rephrase an old belief"
+    },
+    {
+      "actions": [
+        "Write “That hurt.”",
+        "Let a feeling stand without an explanation.",
+        "Name an old hurt."
+      ],
+      "end": "You can understand both sides.",
+      "prompt": "How did you explain the other person’s actions? What support did you need then?",
+      "title": "Make room for your side"
+    },
+    {
+      "actions": [
+        "Unfollow an account that makes you anxious.",
+        "Write down a strength you value in yourself.",
+        "Skip asking how everyone else did today."
+      ],
+      "end": "Today’s progress is yours.",
+      "prompt": "Remember a time someone compared you to another person. What standard would you choose today?",
+      "title": "Step away from comparisons"
+    },
+    {
+      "actions": [
+        "Choose a small treat.",
+        "Turn down one unnecessary demand.",
+        "Sit down for an unhurried meal."
+      ],
+      "end": "Leave a little time for yourself.",
+      "prompt": "If you could put yourself first in one small way, what would you choose?",
+      "title": "Take a turn for yourself"
+    }
+  ],
+  "wounds": [
+    {
+      "act": "Ask yourself what you want first.",
+      "comfort": "If someone were ready to listen, how would you answer “Have you been tired lately?”",
+      "example": "Be sensible. Don’t make trouble for the family.",
+      "name": "Always the responsible one",
+      "new": "You can let someone take care of you today.",
+      "reply": "I hear what you expect. I need to consider how I am doing first.",
+      "wish": "Today you can let one responsibility go."
+    },
+    {
+      "act": "Note one small thing you did well.",
+      "comfort": "I saw how many times you tried.",
+      "example": "Why are you upset? Everyone else can do better.",
+      "name": "Constant criticism",
+      "new": "One judgment can’t tell my whole story.",
+      "reply": "You can disagree with me. Please let me speak for myself.",
+      "wish": "Today you can stop explaining away those judgments."
+    },
+    {
+      "act": "If you want to, name this feeling.",
+      "comfort": "You can finish what you were saying here.",
+      "example": "Stop crying. Everyone goes through it.",
+      "name": "Feelings dismissed",
+      "new": "Your feelings are real. You deserve attention before you reach a breaking point.",
+      "reply": "This feels uncomfortable. I want to finish what I was saying.",
+      "wish": "Today your sadness needs no proof."
+    },
+    {
+      "act": "Mute a source of constant comparisons for a while.",
+      "comfort": "You have a pace of your own.",
+      "example": "Look at their children. Now look at you.",
+      "name": "Being compared",
+      "new": "I am willing to move at my own pace.",
+      "reply": "Please stop comparing me. I’m going at my own pace.",
+      "wish": "You can opt out of the comparison today."
+    },
+    {
+      "act": "Make a small decision yourself.",
+      "comfort": "You can choose this time. I’m here if you need help.",
+      "example": "Listen to us. You don’t know any better.",
+      "name": "Choices made for you",
+      "new": "Your life belongs to you. Love can leave room for your own identity.",
+      "reply": "Thank you for the advice. I’d like to make this decision myself.",
+      "wish": "Give yourself one small decision today."
+    },
+    {
+      "act": "Try “I can choose” in place of “I must.”",
+      "comfort": "I will support you and respect your choice.",
+      "example": "After everything we’ve done for you, how can you say no?",
+      "name": "Guilt as pressure",
+      "new": "I can feel grateful and keep my right to decide.",
+      "reply": "I appreciate what you’ve done. I still need to keep this boundary.",
+      "wish": "Today you can love them and keep your boundaries."
+    }
+  ],
+  "rounds": [
+    "Notice what happened",
+    "Find fairer words",
+    "Try it somewhere safe",
+    "Reflect on what helped"
+  ],
+  "deepen": [
+    "Record a recent moment.",
+    "What would you tell a friend? Try saying it to yourself.",
+    "Pick a person or a moment to practice with. You can stop at any time.",
+    "Compare today with the first week and choose one small thing to continue."
+  ]
+}

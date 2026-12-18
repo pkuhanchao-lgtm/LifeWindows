@@ -1,5 +1,7 @@
 # 把你走过的路留给后来的人
 
+[English participation guide](en/participate.md) · [Write a story in English](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W022/2) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W022)
+
 最有价值的投稿，往往是一个别人难以从外面看见的条件。比如“我能接受降薪，是因为那半年不用付房租”。这句话能让读者知道两个人的选择为什么不一样。
 
 ## 只想指出一句行不通的话

@@ -15,12 +15,12 @@ async function until(predicate,label){
   }
   throw Error('Timeout '+label)
 }
-function start(t,{route='home',store,offline=false,fetchResult,dontSave=false}={}){
+function start(t,{route='home',store,en=false,offline=false,fetchResult,dontSave=false}={}){
   const errors=[],calls=[],downloads=[],copies=[]
   const vc=new VirtualConsole()
   vc.on('jsdomError',e=>errors.push(e.detail?.message||e.message))
-  const dom=new JSDOM(html(offline?'downloads/LifeWindows.html':'index.html'),{
-    url:'https://example.test/LifeWindows/#'+route,
+  const dom=new JSDOM(html(offline?(en?'downloads/LifeWindows-en.html':'downloads/LifeWindows.html'):(en?'en/index.html':'index.html')),{
+    url:'https://example.test/LifeWindows/'+(offline?'downloads/LifeWindows'+(en?'-en':'')+'.html':en?'en/':'')+'#'+route,
     virtualConsole:vc,runScripts:'dangerously',pretendToBeVisual:true,
     beforeParse(w){
       Object.assign(w,{structuredClone,TextEncoder,TextDecoder,Blob,scrollTo:()=>{}})
@@ -360,4 +360,132 @@ test('reader feedback works offline with blocked storage, clipboard fallback and
     assert.equal(w.document.querySelector('#reviewIssue'),null)
   }
   assert.equal(calls.length,0)
+})
+
+test('English and Chinese search, journals, actions and drafts share a stable record without translating reader text',async t=>{
+  const a=start(t,{en:true})
+  assert.equal(a.doc.documentElement.lang,'en')
+  assert.equal(a.doc.title,'Is Now the Right Time?')
+  a.fill('age','31');a.fill('gender','Woman');a.act('tag','switch');a.act('tag','parenting');a.submit('finder')
+  await until(()=>a.all('.result').length===3,'English results')
+  const ids=['#W022','#W084','#W028']
+  assert.deepEqual(a.all('.result h2 a').map(e=>e.hash),ids)
+  assert.deepEqual(a.state().profile.situations,['转行','育儿'])
+  await a.routeTo('W022')
+  assert.equal(a.get('header .langSwitch').href,'https://example.test/LifeWindows/#W022')
+  const diary='Private: my words 女 Goal switch. <script>NO</script>'
+  a.fill('diary',diary);a.submit('privateNote');a.act('mark','W022:0');a.act('bookmark','W022')
+  assert.equal(a.state().status.W022,'目标')
+  a.act('share','W022')
+  assert.match(a.get('#copytext').value,/LifeWindows\/en\/#W022/)
+  assert.doesNotMatch(a.get('#copytext').value,/Private|parenting|Woman|女/)
+  a.act('close');a.act('focus')
+  await until(()=>a.all('#missionNote').length,'Focus')
+  a.all('[data-check]')[0].click();a.fill('missionNote','Keep these exact words.')
+  await a.routeTo('write/W085/1')
+  a.fill('ctitle','An old photo');a.fill('cscene','One evening with my aunt');a.fill('cchoice','I asked who took it')
+  a.fill('cafter','She showed me another picture');a.fill('cg','Man');a.fill('ca','29');a.act('draft')
+  const id=a.state().drafts[0].id
+  assert.equal(a.get('header .langSwitch').hash,'#write/draft/'+id)
+  assert.equal(a.state().drafts[0].kind,'抓住了')
+  assert.equal(a.state().drafts[0].gender,'男')
+  const b=start(t,{route:'write/draft/'+id,store:JSON.stringify(a.state())})
+  assert.equal(b.get('#warning').textContent,'')
+  assert.equal(b.get('#ctitle').value,'An old photo')
+  assert.equal(b.get('#channel').value,'翻盘局')
+  b.fill('cask','写下老照片背后的故事。')
+  await b.routeTo('action')
+  assert.equal(b.get('#missionNote').value,'Keep these exact words.')
+  assert(b.all('[data-check]')[0].checked)
+  assert.match(b.all('.task')[1].textContent,/第一行/)
+  await b.routeTo('W022')
+  assert.equal(b.state().notes[0].text,diary)
+  assert.equal(b.get('header .langSwitch').href,'https://example.test/LifeWindows/en/#W022')
+  const c=start(t,{en:true,route:'write/draft/'+id,store:JSON.stringify(b.state())})
+  assert.equal(c.get('#cask').value,'写下老照片背后的故事。')
+  assert.equal(c.get('#cg').value,'Man')
+  assert.equal(c.get('#channel').value,'Turning points')
+  await c.routeTo('home')
+  assert.equal(c.get('#gender').value,'Woman')
+  assert.equal(c.get('[data-id="parenting"]').getAttribute('aria-pressed'),'true')
+  assert.equal(a.calls.length+b.calls.length+c.calls.length,0)
+})
+
+test('every English route, correction and language link works offline with no requests',async t=>{
+  const {w,get,all,act,fill,calls}=start(t,{en:true,offline:true})
+  const en=require('../skills/life-windows/assets/guide.en.json')
+  for(const route of [...en.windows.map(x=>x.id),...en.stories.map(x=>x.id),...new Set(en.stories.map(x=>'pair/'+x.window)),
+    'home','results','care','action','stories','stories/wall','explore','guide','quiz','write/W085/2','me/settings',
+    'me/notes','me/goals','me/drafts','me/revisits','me/saved','me/trail','me/care','me/action',...en.windows.map(x=>'review/'+x.id)]){
+    w.history.replaceState(null,'','#'+route)
+    w.dispatchEvent(new w.HashChangeEvent('hashchange'))
+    const text=get('main').textContent
+    assert.doesNotMatch(text,/undefined|NaN|[\u3400-\u9fff]|No matching page|Life Windows/,route)
+    assert.equal(get('header .langSwitch').href,'https://example.test/LifeWindows/downloads/LifeWindows.html#'+route)
+    assert.equal(new Set(all('[id]').map(x=>x.id)).size,all('[id]').length,route)
+    for(const e of all('label[for]'))assert.ok(w.document.getElementById(e.htmlFor),route)
+    if(route.startsWith('review/')){
+      const k=route.slice(7),entry=en.windows.find(x=>x.id===k)
+      assert(get('#reviewQuote').textContent.includes(entry.step))
+      assert.equal(all('#reviewWin option').length,108)
+      assert.equal(all('#reviewSlot option').length,6)
+      assert.equal(all('[data-a=critique]').length,4)
+      const link=new URL(get('#reviewIssue').href)
+      assert(link.searchParams.get('body').includes('/LifeWindows/en/#'+k))
+      assert(link.searchParams.get('title').startsWith('['+k+'][Correction]'))
+      assert(link.href.length<3000)
+    }
+  }
+  fill('reviewReply','MY PRIVATE DRAFT');act('critique',2);fill('reviewSlot','cost')
+  for(const el of all('a'))assert.doesNotMatch(decodeURIComponent(el.href),/MY PRIVATE DRAFT/)
+  assert.doesNotMatch(w.localStorage.getItem(KEY)||'',/MY PRIVATE DRAFT/)
+  assert.equal(get('footer a[download]').getAttribute('href'),'https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip')
+  assert.equal(calls.length,0)
+})
+
+test('English preview copies only public prose, Chinese reader parses the same post and vice versa',async t=>{
+  const a=start(t,{en:true,route:'write/W085/2'})
+  a.fill('ctitle','The photo on the shelf');a.fill('cscene','I was packing a box.')
+  a.fill('cchoice','I asked about the picture.');a.fill('cafter','We kept the album.')
+  a.fill('cask','Will you call me at me@example.test?');a.submit('compose')
+  assert.match(a.get('#dt').textContent,/privacy/)
+  a.act('close');a.fill('cask','What would you ask?');a.submit('compose')
+  assert(a.get('#send').disabled)
+  a.get('#consent').click();a.act('send')
+  await until(()=>a.all('.dialog-state a').length,'GitHub link')
+  const url=new URL(a.get('.dialog-state a').href)
+  assert.equal(url.searchParams.get('title'),'[W085][Still deciding] The photo on the shelf')
+  assert.equal(url.searchParams.has('body'),false)
+  assert.match(a.copies[0],/Section Dilemmas/)
+  assert.doesNotMatch(a.copies[0],/Age then|Gender|example.test/)
+  const post={title:url.searchParams.get('title'),body:a.copies[0],user:{login:'reader'},number:55}
+  const b=start(t,{route:'stories/W085',fetchResult:()=>({ok:true,status:200,json:async()=>[post]})})
+  assert.equal(b.calls.length,0);b.act('load')
+  await until(()=>b.all('a[href="#G55"]').length,'reading an English issue in Chinese')
+  assert.match(b.get('a[href="#G55"]').textContent,/正纠结/)
+  const c=start(t,{en:true,route:'stories/W085',fetchResult:()=>({ok:true,status:200,json:async()=>[
+    {...post,title:'[W085][抓住了] 家里的老照片',body:'栏目 翻盘局\n当时年龄 29\n性别 男\n一段亲历 <img src=x>'}]})})
+  c.act('load');await until(()=>c.all('a[href="#G55"]').length,'reading a Chinese issue in English')
+  assert.match(c.get('a[href="#G55"]').textContent,/Went for it/)
+  assert.match(c.get('a[href="#G55"]').textContent,/家里的老照片/)
+  assert.equal(c.all('main img').length,0)
+  assert.equal(a.calls.length,0)
+})
+
+test('encrypted backup from English is accepted in Chinese and the other way around',async t=>{
+  const pass='offline-test-phrase-123'
+  for(const en of [true,false]){
+    const a=start(t,{en,route:'me/notes'})
+    a.fill('diaryMe','Same words in both languages 人生');a.submit('newNote')
+    await a.routeTo('me/settings')
+    a.act('encrypted');a.fill('pass',pass);a.fill('pass2',pass);a.submit('encrypt')
+    await until(()=>a.downloads.length,'save encrypted')
+    const raw=await a.downloads[0].text()
+    assert.doesNotMatch(raw,/Same words/)
+    const b=start(t,{en:!en,route:'me/settings'})
+    await b.loadFile(raw);b.fill('pass',pass);b.submit('unlock')
+    await until(()=>b.get('#dt').textContent===(en?'导入前请核对':'Check before importing'),'recover backup')
+    assert.match(b.get('dialog').textContent,en?/1 篇日记/:/1 journal entr/)
+    assert.equal(b.w.localStorage.getItem(KEY),null,'Preview does not overwrite existing data')
+  }
 })

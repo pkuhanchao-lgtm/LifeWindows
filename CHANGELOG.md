@@ -1,5 +1,11 @@
 # 更新记录
 
+## 英文全本 · 2026 年 12 月 18 日
+
+- 新增 [Is Now the Right Time?](README.en.md) 和[英文互动版](https://pkuhanchao-lgtm.github.io/LifeWindows/en/)。全站、查询、日记、故事、挑错、转岗三问和两张分享卡均有英文入口。保留 LifeWindows 仓库与旧地址。
+- 两种语言的选题与排序规则一致。英文公开投稿和中文公开投稿进入同一社区，保留作者的文字。固定选项随界面切换，备份可以跨语言恢复。
+- 英文 PDF、EPUB、Anki 卡片、命令行查询与中英离线包同步提供。[参与和修订说明](en/participate.md#edits)
+
 ## 读者挑错与选题 · 2026 年 12 月 18 日
 
 - 108 条建议都能从互动版、GitHub 正文、PDF 和 EPUB 跳到相应的挑错页。[只回一句](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4) 或[投票选下一期](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions/3)。

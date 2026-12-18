@@ -3,11 +3,15 @@
 ## 想直接用
 
 - [在线版](https://pkuhanchao-lgtm.github.io/LifeWindows/)支持手机和电脑。第一次查询默认显示 28 岁，请改为自己想看的年龄。输入一到三种处境，再看建议先做的事。点开任何窗口，就能继续到故事、目标、复盘和补救。
-- [离线互动版 ZIP](https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip)解压后只有一个 `LifeWindows.html`。把它保存在固定位置，用支持 JavaScript 的浏览器打开。手机的文件预览可能限制脚本或持久保存，建议使用在线版并按需添加至主屏幕。
+- [离线互动版 ZIP](https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip)解压后包含中文版 `LifeWindows.html` 和英文版 `LifeWindows-en.html`。把两个文件放在同一目录，用支持 JavaScript 的浏览器打开。手机的文件预览可能限制脚本或持久保存，建议使用在线版并按需添加至主屏幕。
 - [PDF 手册](../downloads/LifeWindows.pdf)适合打印。第 3 页按处境选题，第 4 页挑故事，第 79–80 页是空白练习。篇名、目录和页脚均可点。第 81–82 页有核查资料。
 - [EPUB 电子书](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.epub)适合在电子书阅读器中调字号。将文件导入支持 EPUB 3 的应用，从目录选处境。
 - [108 张 Anki 文本卡](../downloads/LifeWindows.tsv)用 UTF-8 保存。选择下载原文件，在桌面版 Anki 里导入，以制表符分隔，三列分别映射为正面、背面和标签。每一张的正面写信号，背面有起步、补救和链接。
 - 仓库本身也可直接读。[按年龄](../book/age.md)、[按处境](../book/README.md)、[按故事](../stories/README.md)都能开始。[Issues](https://github.com/pkuhanchao-lgtm/LifeWindows/issues) 收录带窗口编号的公开投稿和编辑提问。手机上点“筛选”可以切换排序、来源、栏目、年龄和视角。点“加载公开投稿”后才会联网获取这些内容。[自由讨论区](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions)用于交流与问答，不会自动收录到故事广场。
+
+## 两种语言共用编号
+
+[Is Now the Right Time? 英文首页](../README.en.md)提供英文互动版、108 篇正文、22 种处境、年龄表、45 篇虚构示范、转岗问句、公开投稿说明及下载。相同编号对应同一选择。在线切换语言时沿用该浏览器中的已存记录，个人文字保持原样。在不同文件间切换时，浏览器可能使用独立存储，换文件前请先备份。
 
 ## 把记录带走
 
@@ -21,6 +25,7 @@
 
 ```sh
 node skills/life-windows/scripts/lookup.cjs --list
+node skills/life-windows/scripts/lookup.cjs --en --age 31 --tag switch --tag parenting
 node skills/life-windows/scripts/lookup.cjs --age 31 --tag 转行 --tag 育儿 --gender 女
 node skills/life-windows/scripts/lookup.cjs --find 父母
 node skills/life-windows/scripts/lookup.cjs --id W085
@@ -38,6 +43,8 @@ node skills/life-windows/scripts/lookup.cjs --age 42 --tag 转行 --due W022=202
 | 位置 | 负责的内容 |
 | --- | --- |
 | [content](../content/) | 108 条窗口、22 种处境、示范故事、自我照顾和核查资料的原始 JSON |
+| [content/en](../content/en/) | 按固定编号维护英文正文，界面采用构建期短语表，读者的文字保持原样 |
+| [tools/english.py](../tools/english.py) | 组合英文数据并编译界面，缺少翻译时中止构建 |
 | [app](../app/) | 网页组件、样式、排序、日期处理、帖子解析、本机备份验证和离线缓存 |
 | [tools/build.py](../tools/build.py) | 组装网页、脚本哈希、离线文件、技能资料、原生读本、投稿模板和 EPUB |
 | [tools/readers.py](../tools/readers.py) | 手册、按年龄索引、同题故事、6 个故事模板、资料页和 TSV |
@@ -67,6 +74,7 @@ python3 -m venv .venv
 .venv/bin/python tools/qr.py
 python3 tools/build.py
 .venv/bin/python tools/printbook.py --body dist/fonts/noto-420.ttf --bold dist/fonts/noto-700.ttf
+.venv/bin/python tools/print_en.py
 ```
 
 分享卡上的二维码仅使用公开链接，换域名时应先更新二维码矩阵。PDF 与其他产物分开构建。窗口、故事或资料改变后，请同时重建 PDF 并检查印刷页。若改变条目数量，需同步修改索引、校验、模板编号、页码说明和相应测试。

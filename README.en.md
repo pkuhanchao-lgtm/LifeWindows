@@ -1,20 +1,67 @@
-# 人生窗口期 · Life Windows
+# Is Now the Right Time?
 
-**Which decisions deserve my attention right now, and what can I still do if I waited too long?**
+**A practical guide to 108 life decisions. What can you try today? What can wait? What if you’ve already missed your chance?**
 
-[Open the interactive guide](https://pkuhanchao-lgtm.github.io/LifeWindows/) · [Browse the 108 windows](book/README.md) · [Read three sides of one choice](stories/README.md) · [简体中文](README.md)
+[**Find my next steps ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/en/) · [Read by age](en/book/age.md) · [Browse 22 situations](en/book/README.md) · [Compare stories](en/stories/README.md) · [简体中文](README.md)
 
-Life Windows is a Chinese-language field guide and private journal for people facing a decision. It grew out of the iPhone app [重养日记](https://apps.apple.com/cn/app/id6767187881). The guide, interface and example stories are in Simplified Chinese. This page is a short introduction for English readers.
+[![Is Now the Right Time? Two paths to the coast seen through an open window.](assets/cover-en.jpg)](https://pkuhanchao-lgtm.github.io/LifeWindows/en/)
 
-### Try one question
+You have until Friday to accept a transfer. You’ve wanted the job for two years. You’ve also heard the team works until ten before a launch, and your child starts preschool next week.
 
-Next time you call a parent or a relative, pick a photograph and ask, “Who was standing behind the camera?” If you can no longer ask them, invite someone else to fill in one detail. Leave anything uncertain blank. Three fictional voices explore [this choice](stories/W085.md), including a person who postponed a call, someone who asked one more question and someone wondering whether to move home.
+**What would you ask before saying yes?** [Try three questions you can actually ask your manager](https://pkuhanchao-lgtm.github.io/LifeWindows/en/transfer.html). If you’ve faced this choice, [leave a sentence about what happened next](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/2). English and Chinese replies are welcome.
 
-### Use the guide
+## Start with a decision
 
-1. Enter an age, optionally a gender and up to three current situations. A verified date you enter takes priority. Age ranges are editorial browsing aids. Gender only changes story matching. See the [method](docs/method.md).
-2. Pick one experiment that takes five to fifteen minutes. Each topic includes a fallback. You can set a goal, keep a journal and revisit it later.
-3. Read an [example trio](stories/README.md) or opt in to loading [public reader posts](https://github.com/pkuhanchao-lgtm/LifeWindows/issues). All 45 built-in examples are fiction. Public posts and comments are associated with a GitHub account. Adults only. Please omit identifying details.
-4. Tell us what you missed, seized or are still deciding. Use a [story template](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new/choose) and an existing ID, for example `[W022][正纠结] Can I switch careers while raising a child?`. For general questions, join [Discussions](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions). We welcome English contributions and translation corrections.
+Choose your age and up to three things going on in your life. The [interactive guide](https://pkuhanchao-lgtm.github.io/LifeWindows/en/) suggests three topics and explains the match. Add a deadline you’ve checked and it comes first. Gender is optional and affects which stories you see first. All 108 topics are open to everyone.
 
-[Download the offline ZIP](https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip), extract it and open `LifeWindows.html` in a browser. Notes and drafts stay in local browser storage, unencrypted by default. Keep encrypted backups. Nothing is sent to GitHub Issues automatically. See [privacy](PRIVACY.md), [contributing](CONTRIBUTING.md) and [development](docs/usage.md).
+| What’s on your mind? | One thing to try | Three fictional perspectives |
+| --- | --- | --- |
+| Should I change careers? | [Try the first line of a real task](en/book/02-work.md#w022) | [A certificate and a surprise](en/stories/W022.md) |
+| Can I handle a gap in pay? | [List the bills that can’t wait](en/book/03-money.md#w041) | [What a small reserve made possible](en/stories/W041.md) |
+| Do we buy our first home? | [Compare renting and buying on one page](en/book/03-money.md#w043) | [The trip home from work](en/stories/W043.md) |
+| Are we ready to live together? | [Talk through an ordinary weekday](en/book/05-family.md#w082) | [The empty milk carton](en/stories/W082.md) |
+| Are we ready to talk about children? | [Ask what “later” means](en/book/04-health.md#w066) | [Two meanings of “later”](en/stories/W066.md) |
+| What would I do after retiring? | [Try a Wednesday in retirement](en/book/02-work.md#w040) | [Life after the last day at work](en/stories/W040.md) |
+
+[Take a three-question quiz](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#quiz) · [Search all 108 topics](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#explore) · [How the suggestions work](en/method.md)
+
+## Have a minute?
+
+Pick an old family photograph. Next time you call someone who was there, ask **“Who was behind the camera?”**
+
+If you can no longer ask, start with someone who remembers a detail. Note who remembers what. It’s fine to leave a name blank.
+
+| Same photograph, different choices | Fictional examples |
+| --- | --- |
+| Missed it | [I put off answering a 47-second voice message until the weekend](en/stories/W085.md#s001) |
+| Went for it | [That was the first time Mum told me she had skipped school too](en/stories/W085.md#s002) |
+| Still deciding | [Half the pay back home or one more trip a month?](en/stories/W085.md#s003) |
+
+**What are you glad you asked while you could?** [Write your version](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W085/1) or [read public replies](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue+in%3Atitle+W085).
+
+## Add the part only you know
+
+- **Tell one true story.** [A missed chance](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W022/0) · [A chance you took](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W022/1) · [Still deciding](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W022/2) · [Letting go](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W022/3) · [An update](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W022/4) · [Find a buddy](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W022/5). Choose a different topic in the form. A month later, come back and say what changed.
+- **Challenge a sentence.** We asked people changing careers to make a full-page sample in 15 minutes. We cut that down to a first line. [Is that still too much?](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W022) Give us a counterexample, a missing condition or a better source in the [feedback thread](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4).
+- **Choose the next follow-up.** [Vote on GitHub](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions/3). The four options, in order, are buying a first home, moving in together, family photos and a Wednesday in retirement. [Read the English participation guide](en/participate.md).
+
+The [45 examples](en/stories/README.md) are fiction. [Reader posts](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#stories) load from public GitHub issues only when you request them. Contributions stay in the language the author used.
+
+> [!IMPORTANT]
+> Public participation is for adults. Your GitHub account and words will be visible. Leave out names, workplaces, contact details, information about children and other people’s private details. [Keep a private entry instead](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#me/notes).
+
+## Come back when you have time
+
+[Self-care](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#care) offers a one-minute pause, a three-minute reflection and [28 prompts](en/book/care.md). [Today](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#action) lets you change the three steps, schedule a reminder or record the outcome. [My journal](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#me) keeps notes, check-ins, goals, bookmarks and drafts together.
+
+You can read, search and write privately without signing in. Local records are unencrypted in this browser by default. On the website, switch languages to continue on the same topic. Your writing stays in your own words. [Export an encrypted backup](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#me/settings) before changing devices or clearing site data. [Privacy and removal](en/participate.md#privacy)
+
+## Take a copy
+
+[Offline reader in both languages](https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip) · [English PDF](downloads/LifeWindows-en.pdf) · [English EPUB](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows-en.epub) · [108 Anki cards](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows-en.tsv) · [Build and command-line guide](en/method.md#tools)
+
+Unzip the archive and open `LifeWindows-en.html` in a browser. Keep both HTML files together to switch languages. Local file storage varies by browser. Back up before moving files. Public posts and external links need an internet connection.
+
+This project grew out of the Chinese iPhone journal [重养日记](https://apps.apple.com/cn/app/id6767187881). Age ranges are editorial browsing aids. Check actual dates and eligibility with the relevant organization. Seek qualified advice on personal health, financial or legal questions. [Sources and limits](en/sources.md)
+
+If a question helped, **star the repository** to find it again or share just that topic with someone who could use it. Thanks to [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) for the idea of a guide you can read and help correct right on GitHub.

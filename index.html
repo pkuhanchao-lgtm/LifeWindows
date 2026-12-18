@@ -12,10 +12,16 @@
 <meta property="og:type" content="website">
 <meta property="og:image:alt" content="人生窗口期，海边的两条路和一扇打开的窗">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'sha256-XD9Bjukm9G1rAlLJCZ1qidmN42snXuNNNz8xhsVuB9A=' 'sha256-8IqCR8oz9aSDtYn/n0/SAQwEo7JtBb1yjH+ckz2SU74='; style-src 'unsafe-inline'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'sha256-GLpWs5EnHE28rgUsVYuhVDA9NN3aR2oofi/UYOaQ0V0=' 'sha256-PnVtYOXW1ulGiCMSDt+TKn5kZQQQGyai8eGZkL/Nsjs='; style-src 'unsafe-inline'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'">
 <title>人生窗口期</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%230d4241'/%3E%3Cpath d='M12 45V13H48V45M28 14v35M13 31h34' fill='none' stroke='%23fff4d6' stroke-width='4'/%3E%3Ccircle cx='38' cy='23' r='5' fill='%23ff6335'/%3E%3C/svg%3E">
 <link rel="manifest" href="./manifest.webmanifest">
+<link rel="canonical" href="https://pkuhanchao-lgtm.github.io/LifeWindows/">
+<link rel="alternate" hreflang="zh-Hans" href="https://pkuhanchao-lgtm.github.io/LifeWindows/">
+<link rel="alternate" hreflang="en" href="https://pkuhanchao-lgtm.github.io/LifeWindows/en/">
+<link rel="alternate" hreflang="x-default" href="https://pkuhanchao-lgtm.github.io/LifeWindows/">
+<meta property="og:url" content="https://pkuhanchao-lgtm.github.io/LifeWindows/">
+<meta property="og:locale" content="zh_CN">
 <style>/* Ink, rice paper, persimmon and the colour of the sea. */
 :root{
   --dark:#102f2f;--ink:#153633;--teal:#005b53;--mint:#e1efe8;--muted:#546c68;--line:#d5ded7;
@@ -329,6 +335,15 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
  .feedfilter .field:nth-child(4),.feedfilter .field:nth-child(6){grid-column:1/4}
  .feedfilter .field:nth-child(5),.feedfilter .field:nth-child(7){grid-column:4/-1}
 }
+
+/* Language switch is always reachable, even on a narrow phone. */
+.langSwitch{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;color:var(--teal);font-size:14px;font-weight:650;min-height:40px;padding:3px 7px;text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.langSwitch:hover{color:var(--rust)}
+@media(min-width:1061px) and (max-width:1190px){#header nav{gap:14px}.actions{gap:8px}.actions .hide-phone{display:none}}
+@media(min-width:841px) and (max-width:940px){.actions .gh{display:none}}
+@media(max-width:600px){.actions .langSwitch{font-size:13px;padding-inline:5px}}
+@media(max-width:405px){.actions .fastwrite{display:none}}
+@media(max-width:340px){#header .bar{gap:5px}}
 </style>
 </head>
 <body>
@@ -460,13 +475,17 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
     const {w,stage,due}=first
     const care=state.rituals[0]
     const old=Object.values(state.missions).filter(m=>m.window===w.id && state.done[m.date]).length
-    const a=due<0 || (stage===3 && due===null)?w.repair:w.step
-    const steps=[
-      [due!==null?'核对截止时间、负责方和变更办法。':'写下目前最符合自己的一个细节。',a,'留下一条完成的证据，约一个复查日期。'],
+    const recipe={round:old%3,mustCheck:due!==null,catchup:due<0||(stage===3&&due===null)}
+    const steps=stepText(w,recipe)
+    return {date:today,window:w.id,theme:themeFor(w),reward:(stage===0||first.mark==='目标')?30:24,steps,recipe,checked:[false,false,false],care:care?.act||'',note:''}
+  }
+  function stepText(w,recipe){
+    const a=recipe.catchup?w.repair:w.step
+    return [
+      [recipe.mustCheck?'核对截止时间、负责方和变更办法。':'写下目前最符合自己的一个细节。',a,'留下一条完成的证据，约一个复查日期。'],
       ['重读上次留下的结果，圈出还不确定的一点。','找一个可信渠道，向它核实这一点。','把“原以为”和“现在知道”各写一句。'],
       ['写下如果暂时不行动会怎样。','为这件事找一个代价更小的替代方案。','选择继续、暂停或换路，为决定留一句理由。']
-    ][old%3]
-    return {date:today,window:w.id,theme:themeFor(w),reward:(stage===0||first.mark==='目标')?30:24,steps,checked:[false,false,false],care:care?.act||'',note:''}
+    ][recipe.round]
   }
   function complete(s,m,today=day()){
     if(m.date!==today || m.checked.length!==3 || !m.checked.every(x=>x===true)||s.done[today])return false
@@ -505,22 +524,32 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
     return lines.join('\n')
   }
   function risk(txt) {
-    return /(?:\+?\d[\s.()-]*){7,}|[\w.+-]+@[\w.-]+\.[a-z]+|https?:\/\/|www\.|微信号|加微信|手机号|联系电话|身份证号|QQ号|(?:sk-|gh[pousr]_)[a-z0-9]{12,}|@\w+|(?:^|\n)\s*###\s|\!\[|\]\(|<\w+[^>]*>/i.test(txt)
+    return /(?:\+?\d[\s.()-]*){7,}|[\w.+-]+@[\w.-]+\.[a-z]+|https?:\/\/|www\.|WeChat ID|add me on WeChat|微信号|加微信|手机号|联系电话|身份证号|QQ号|(?:sk-|gh[pousr]_)[a-z0-9]{12,}|@\w+|(?:^|\n)\s*###\s|\!\[|\]\(|<\w+[^>]*>/i.test(txt)
   }
+  // Shared public schema. Parse the labels readers published, then map to the active view.
+  // BEGIN WIRE
+  const wireKinds=[['错过了','抓住了','正纠结','已释怀','在行动','找搭子'],['Missed it','Went for it','Still deciding','Let go','Trying it','Find a buddy']]
+  const wireSections=[['意难平','翻盘局','选择题','避坑局','行动局','找搭子','共情墙'],['Regrets','Turning points','Dilemmas','Pitfalls','Progress','Find a buddy','Listening']]
+  const wireGenders=[['未透露','女','男','非二元','自定义'],['Unspecified','Woman','Man','Nonbinary','Other']]
+  const labelIndex=(sets,value)=>Math.max(...sets.map(set=>set.indexOf(value)))
   function fromIssue(item) {
     if(!item||item.state==='closed'||item.pull_request||!validIssue(String(item.number))||!/^[a-zA-Z0-9-]{1,55}$/.test(item.user?.login||''))return null
-    const m=/^\[(W\d{3})\]\[(错过了|抓住了|正纠结|已释怀|在行动|找搭子)\]\s*(.{1,120})$/u.exec(String(item.title||'').replace(/[【［]/g,'[').replace(/[】］]/g,']'))
+    const title=String(item.title||'').replace(/[【［]/g,'[').replace(/[】］]/g,']')
+    const m=/^\[(W\d{3})\]\[([^\]\r\n]{1,28})\]\s*(.{1,120})$/u.exec(title)
     if(!m||!validWindow(m[1]))return null
-    if(!String(item.body||'').trim())return null
+    const i=labelIndex(wireKinds,m[2])
+    if(i<0||!String(item.body||'').trim())return null
     const body=String(item.body||'').slice(0,8000).replace(/\r/g,'').replace(/<!--[\s\S]*?(?:-->|$)/g,'').replace(/^当时年龄 选填整数$|^性别 选填.+$/gm,'').replace(/\n{3,}/g,'\n\n').trim()
-    const channel=body.match(/^栏目 (.+)$/m)?.[1]
-    const gender=body.match(/^性别 (.+)$/m)?.[1]
-    const age=Number(body.match(/^当时年龄 (\d+)$/m)?.[1])
-    return {id:'G'+item.number,number:item.number,author:String(item.user.login),title:m[3],window:m[1],kind:m[2],
-      channel:channels.includes(channel)?channel:channels[kinds.indexOf(m[2])],age:isAge(age)&&age>=18?age:null,
-      gender:genders.includes(gender)?gender:genders[0],body,comments:Number(item.comments)||0,
+    const section=body.match(/^(?:栏目|Section) (.+)$/m)?.[1]
+    const gender=body.match(/^(?:性别|Gender) (.+)$/m)?.[1]
+    const age=Number(body.match(/^(?:当时年龄|Age then) (\d+)$/m)?.[1])
+    return {id:'G'+item.number,number:item.number,author:String(item.user.login),title:m[3],window:m[1],kind:kinds[i],
+      channel:channels[labelIndex(wireSections,section)]||channels[i],age:isAge(age)&&age>=18?age:null,
+      gender:genders[labelIndex(wireGenders,gender)]||genders[0],body,comments:Number(item.comments)||0,
       heat:Number(item.reactions?.total_count)||0,date:Number.isFinite(Date.parse(item.created_at))?day(new Date(item.created_at)):''}
   }
+  // END WIRE
+
   function validate(obj,data) {
     const fail=()=>{throw Error('备份格式有误。当前记录未被替换。')}
     const must=b=>{if(!b)fail()}
@@ -551,6 +580,7 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
     must(arr(s.rituals,x=>dict(x)&&uid(x.id)&&num(x.w,6)&&num(x.m,5)&&date(x.date)&&txt(x.text)&&txt(x.act)))
     must(arr(s.cards,x=>dict(x)&&uid(x.id)&&num(x.w,6)&&num(x.m,5)&&date(x.date)&&txt(x.trigger)))
     must(dict(s.missions)&&Object.entries(s.missions).every(([k,x])=>date(k)&&dict(x)&&x.date===k&&validWindow(x.window)&&num(x.theme,4)&&[24,30].includes(x.reward)&&
+      (!Object.hasOwn(x,'recipe')||(dict(x.recipe)&&num(x.recipe.round,3)&&typeof x.recipe.mustCheck==='boolean'&&typeof x.recipe.catchup==='boolean'))&&
       arr(x.steps,y=>txt(y))&&x.steps.length===3&&arr(x.checked,y=>typeof y==='boolean')&&x.checked.length===3&&txt(x.note)&&txt(x.care)))
     must(dict(s.done)&&Object.entries(s.done).every(([k,id])=>date(k)&&validWindow(id)&&s.missions[k]?.window===id&&s.missions[k].checked.every(Boolean)))
     must(num(s.theme,4)&&(s.focus===''||validWindow(s.focus))&&(s.gift===''||date(s.gift))&&txt(s.alias,32)&&txt(s.reminder,5)&&/^([01]\d|2[0-3]):[0-5]\d$/.test(s.reminder))
@@ -558,12 +588,12 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
     return s
   }
   const api={phases,kinds,channels,genders,states,themes,day,move,delta,phase,rank,shortlist,chooseStory,picksForReading,storyRank,termsMatch,themeFor,
-    fresh,validWindow,validIssue,validDay,isAge,streak,xp,mission,complete,careCard,calendar,issueTitle,bodyFor,risk,fromIssue,validate}
+    fresh,validWindow,validIssue,validDay,isAge,streak,xp,mission,stepText,complete,careCard,calendar,issueTitle,bodyFor,risk,fromIssue,validate}
   if(typeof module!=='undefined'&&module.exports) module.exports=api
   else root.LifeEngine=api
 })(globalThis)
 </script>
-<script>/* Life Windows · Offline reader and writing desk. No trackers or remote scripts. */
+<script>/* LifeWindows · Offline reader and writing desk. No trackers or remote scripts. */
 ;(function () {
 'use strict'
 
@@ -624,10 +654,46 @@ let live=[],page=1,net='idle',netError='',comments={},topIndex=0
 let query,changes,filters,feed,compose,wizard,kit,emergencyTimer,careSel={w:0,m:1,trigger:''},draftMemo={}
 const active=()=>decodeURIComponentSafe(location.hash.substring(1)||'home')
 function decodeURIComponentSafe(t){try{return decodeURIComponent(t)}catch{return 'home'}}
+// Both editions keep the existing storage schema. Only these finite labels may change.
+// Never process free text, drafts, diary entries, links or identifiers as translation keys.
+const en=document.documentElement.lang==='en'
+const storedLabels=/* LABEL_MAP */{}
+const displayLabels=Object.fromEntries(Object.entries(storedLabels).map(([a,b])=>[b,a]))
+function localizeRecord(value,intoStorage=false){
+  if(!en)return value
+  const table=intoStorage?storedLabels:displayLabels
+  const map=x=>typeof x==='string'&&Object.hasOwn(table,x)?table[x]:x
+  const s=structuredClone(value)
+  if(s?.profile&&typeof s.profile==='object'){
+    s.profile.gender=map(s.profile.gender)
+    if(Array.isArray(s.profile.situations))s.profile.situations=s.profile.situations.map(map)
+  }
+  if(s?.status&&typeof s.status==='object'&&!Array.isArray(s.status))
+    s.status=Object.fromEntries(Object.entries(s.status).map(([k,t])=>[k,map(t)]))
+  if(Array.isArray(s?.drafts))for(const d of s.drafts){
+    if(d&&typeof d==='object')for(const k of ['gender','kind','channel'])d[k]=map(d[k])
+  }
+  return s
+}
+const portableRecord=s=>localizeRecord(s,true)
+function languageURL(){
+  const file=location.protocol==='file:'||location.pathname.endsWith('.html')&&location.pathname.includes('/downloads/')
+  const base=file?(en?'./LifeWindows.html':'./LifeWindows-en.html'):(en?'../':'./en/')
+  let route=active()
+  // Only pass known routes. Never forward query strings, free text or an arbitrary fragment.
+  if(!/^(?:(?:home|results|quiz|care|action|guide|explore)|(?:W|S)\d{3}|G[1-9]\d{0,8}|(?:stories|review|pair)(?:\/(?:W\d{3}|wall))?|me(?:\/[a-zA-Z]{1,20})?|write(?:\/W\d{3}(?:\/[0-5](?:\/(?:wall|lesson))?)?)?)$/.test(route))route='home'
+  if(navAnchor()==='write'&&compose?.id&&state.drafts.some(d=>d.id===compose.id)&&!file&&!volatile&&!stale&&!broken)route='write/draft/'+compose.id
+  return base+'#'+route
+}
+function languageLink(){
+  const code=en?'zh-CN':'en',text=en?'中文':'English'
+  return `<a class="langSwitch" href="${h(languageURL())}" lang="${code}" hreflang="${code}">${text}</a>`
+}
+
 function read(){
   let raw
   try{raw=localStorage.getItem(KEY)}catch{volatile=true}
-  if(raw){try{state=E.validate(JSON.parse(raw),data)}catch{broken=true}}
+  if(raw){try{state=E.validate(localizeRecord(JSON.parse(raw)),data)}catch{broken=true}}
 }
 read()
 function save(){
@@ -636,7 +702,7 @@ function save(){
     const raw=localStorage.getItem(KEY)
     if((raw?JSON.parse(raw).revision:0)!==state.revision){stale=true;notice();return false}
     E.validate(state,data)
-    localStorage.setItem(KEY,JSON.stringify({...state,revision:state.revision+1}))
+    localStorage.setItem(KEY,JSON.stringify(portableRecord({...state,revision:state.revision+1})))
     state.revision++
     return true
   }catch{volatile=true;notice()}
@@ -680,10 +746,10 @@ function frame(at){
   const selected=E.validWindow(at)||['explore','results','quiz','review'].includes(at)?'home':/^([SG]\d+|write|stories|pair)$/.test(at)?'stories':at
   $('#header').innerHTML=`<div class="bar"><a href="#home" class="wordmark"><span class="mark">${ic('windows',25)}<b></b></span>人生窗口期</a>
     <nav aria-label="主导航">${navs.map(([key,icon,text])=>`<a href="#${key}" ${selected===key?'aria-current="page"':''}>${ic(icon,19)}${text}</a>`).join('')}</nav>
-    <div class="actions"><a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
+    <div class="actions">${languageLink()}<a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
   notice()
   $('#foot').innerHTML=`<div class="bar wrap"><div><b>人生窗口期</b><div class="fine">年龄仅供索引。决定之前，先看自己的条件。</div></div>
-    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${link('review','读者挑错','textlink')}${out(GH+'/issues/new/choose','其他反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
+    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${languageLink()}${link('review','读者挑错','textlink')}${out(GH+'/issues/new/choose','其他反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
 }
 const rows=()=>E.rank(data,state),best=()=>E.shortlist(rows(),state)
 const dueLabel=w=>state.profile.deadline?.window===w.id?'个人期限 '+state.profile.deadline.date:''
@@ -1113,7 +1179,7 @@ function collectDraft(quiet){
   c.date=now()
   if(!quiet||[c.title,c.scene,c.choice,c.after,c.ask].some(t=>t.trim())||state.drafts.some(x=>x.id===c.id)){
     state.drafts=[{...c},...state.drafts.filter(x=>x.id!==c.id)]
-    const ok=save();$('#draftstate').textContent=ok?'已在本机保存草稿，尚未发布。':'当前只能暂存，请备份。'
+    const ok=save();if(ok)$$('.langSwitch').forEach(l=>l.setAttribute('href',languageURL()));$('#draftstate').textContent=ok?'已在本机保存草稿，尚未发布。':'当前只能暂存，请备份。'
     if(!quiet)toast(ok?'草稿已保存':'请先导出备份')
   }
 }
@@ -1210,7 +1276,12 @@ function stats(){
     <div class="stats"><div><b>${E.streak(state)}</b><small>连续天数</small></div><div><b>${Object.keys(state.done).length}</b><small>完成天数</small></div><div><b>${x}</b><small>成长值</small></div></div>
     <progress value="${x%100}" max="100"></progress><small>本级已完成 ${x%100} / 100</small></div>`
 }
-function currentMission(){return state.missions[now()]||E.mission(data,state)}
+function currentMission(){
+  const m=state.missions[now()]
+  if(!m)return E.mission(data,state)
+  // Rebuild only the guide's own prompts. Keep edited steps and earlier records exactly as saved.
+  return m.custom||!m.recipe?m:{...m,steps:E.stepText(win(m.window),m.recipe)}
+}
 function action(){
   const m=currentMission(),w=win(m.window),r=state.rituals[0],complete=!!state.done[now()]
   const storyBeats=[
@@ -1368,7 +1439,7 @@ async function unlock(obj,pass){
 }
 let pendingBackup
 function loadBackup(obj){
-  pendingBackup=E.validate(obj,data)
+  pendingBackup=E.validate(localizeRecord(obj),data)
   openBox('导入前请核对',`<div class="stack"><p>备份包含 ${pendingBackup.notes.length} 篇日记、${pendingBackup.drafts.length} 份故事草稿、${Object.keys(pendingBackup.done).length} 天已完成的行动。</p><p>导入会覆盖本机现有内容。请先备份当前记录。</p><div class="flex">${btn('backup','备份当前记录')}${btn('restore','确认覆盖并导入','','btn danger')}</div></div>`)
 }
 async function importFile(file){
@@ -1383,7 +1454,7 @@ async function importFile(file){
   }catch{toast('备份格式有误，当前记录未改变。')}
 }
 function replaceStored(next){
-  try{localStorage.setItem(KEY,JSON.stringify({...next,revision:Date.now()}));location.reload()}
+  try{localStorage.setItem(KEY,JSON.stringify(portableRecord({...next,revision:Date.now()})));location.reload()}
   catch{warn('本机空间不足或浏览器不允许写入，当前记录未改变。')}
 }
 function shareText(t,url=''){
@@ -1408,17 +1479,23 @@ function poster(id){
   ctx.font='bold 59px serif';ctx.fillStyle='#fff8e8';ctx.fillText('人生窗口期',76,113)
   ctx.fillStyle='#ff7543';ctx.beginPath();ctx.arc(930,94,42,0,2*Math.PI);ctx.fill()
   const lines=(t,y,px,color,max,bold=false)=>{
-    ctx.font=(bold?'bold ':'')+px+'px '+(bold?'serif':'sans-serif');ctx.fillStyle=color
-    let line='',n=0
-    for(const ch of t){
-      if(ctx.measureText(line+ch).width>914){
-        if(n>=max-1){line=line.slice(0,-1)+'…';break}
-        ctx.fillText(line,76,y);line='';n++;y+=px*1.48
+    const words=en?(t.match(/\S+\s*/g)||[]):Array.from(t)
+    const width=y>1058?685:914
+    let rows=[]
+    do{
+      ctx.font=(bold?'bold ':'')+px+'px '+(bold?'serif':'sans-serif')
+      rows=['']
+      for(const word of words){
+        const last=rows.length-1
+        if(rows[last]&&ctx.measureText((rows[last]+word).trimEnd()).width>width)rows.push(word)
+        else rows[last]+=word
       }
-      line+=ch
-    }
-    ctx.fillText(line,76,y)
-    return y+px*1.5
+      if(rows.length<=max||px<=18)break
+      px-=2
+    }while(true)
+    ctx.fillStyle=color
+    for(const line of rows.slice(0,max)){ctx.fillText(line.trimEnd(),76,y,width);y+=px*1.42}
+    return y
   }
   lines(w?w.id+'   /   '+w.area:s?s.window+'   /   '+s.kind+' · 虚构示范':'重养自己   /   今天的一句话',292,35,'#ae4226',1)
   const y=lines(w?.title||s?.title||a.headline,434,70,'#123f3b',3,true)
@@ -1552,6 +1629,11 @@ document.addEventListener('change',e=>{
   }else if(t.dataset.check!==undefined)freshDay()
 })
 document.addEventListener('click',async e=>{
+  if(e.target.closest('.langSwitch')){
+    const writing=['reviewReply','diary','diaryMe','response','trigger'].some(id=>v(id).trim())||
+      (!!$('#compose')&&(volatile||stale||broken||location.protocol==='file:')&&['ctitle','cscene','cchoice','cafter','cask'].some(id=>v(id).trim()))
+    if(writing&&!window.confirm(en?'Some text will not carry over. Switch languages anyway?':'有些文字不会随语言一起切换，请先保存或复制。仍要切换吗？')){e.preventDefault();return}
+  }
   if(e.target.closest('.skip')){e.preventDefault();$main.focus();return}
   const b=e.target.closest('[data-a]');if(!b)return
   const a=b.dataset.a,id=b.dataset.id,j=+id
@@ -1688,7 +1770,7 @@ document.addEventListener('click',async e=>{
     case 'delMission':delete state.done[id];delete state.missions[id];closeBox();save();reloadSame();break
     case 'dropPost':state.posts=state.posts.filter(s=>s!==id);save();reloadSame();break
     case 'backup':{
-      const raw=broken?localStorage.getItem(KEY):JSON.stringify(state)
+      const raw=broken?localStorage.getItem(KEY):JSON.stringify(portableRecord(state))
       if(raw)download(new Blob([raw],{type:'application/json'}),'LifeWindows-PRIVATE-'+now()+'.json')
       break
     }
@@ -1767,7 +1849,7 @@ document.addEventListener('submit',async e=>{
       if(v('pass')!==v('pass2'))return warn('两次口令不一致')
       if(broken)return warn('请先导出旧文件。')
       const button=f.querySelector('button');button.disabled=true
-      try{const enc=await lock(JSON.stringify(state),v('pass'));if(!f.isConnected)return
+      try{const enc=await lock(JSON.stringify(portableRecord(state)),v('pass'));if(!f.isConnected)return
         download(new Blob([JSON.stringify(enc)],{type:'application/json'}),'LifeWindows-LOCKED-'+now()+'.json')
         closeBox();toast('已生成加密备份')
       }catch{warn('无法加密，请使用支持 Web Crypto 的安全环境。')}finally{button.disabled=false}
@@ -1786,8 +1868,8 @@ window.addEventListener('keydown',e=>{
     e.preventDefault();go('explore');requestAnimationFrame(()=>$('#search')?.focus())
   }
 })
-if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&['/LifeWindows/','/LifeWindows/index.html'].includes(location.pathname)){
-  navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{})
+if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&['/LifeWindows/','/LifeWindows/index.html','/LifeWindows/en/','/LifeWindows/en/index.html'].includes(location.pathname)){
+  navigator.serviceWorker.register(en?'../sw.js':'./sw.js',{scope:en?'../':'./'}).catch(()=>{})
 }
 render(true)
 

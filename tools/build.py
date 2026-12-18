@@ -46,48 +46,80 @@ def validate():
     for r in R:
         assert r['url'].startswith('https://') and set(r['windows'])<=byid.keys()
 
-def build_site():
-    qr=json.loads(read('assets/qr.json'))
-    assert qr['base']==WEB and set(qr['codes'])==set(byid)|{s['id'] for s in S}|{'care'}
-    packed=json.dumps({**data,'qr':qr['codes']},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    html=read('app/template.html').replace('/* STYLE */',read('app/ui.css')).replace('/* DATA */',packed)
+import english
+
+def build_site(is_en=False):
+    suffix='-en' if is_en else ''
+    folder='en/' if is_en else ''
+    url=WEB+folder
+    local=english.translate(data) if is_en else data
+    def source(part):
+        s=read('app/'+part)
+        return english.compile_text(s,english.portable_labels(data),WEB) if is_en else s
+    qr=json.loads(read('assets/qr'+suffix+'.json'))
+    assert qr['base']==url and set(qr['codes'])==set(byid)|{s['id'] for s in S}|{'care'}
+    packed=json.dumps({**local,'qr':qr['codes']},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    css=read('app/ui.css')+('\n'+read('app/en.css') if is_en else '')
+    html=source('template.html').replace('/* STYLE */',css).replace('/* DATA */',packed)
     for tag,part in [('ENGINE','engine.js'),('APP','app.js')]:
-        js=read('app/'+part)
+        js=source(part)
         assert '</script' not in js.lower()
         html=html.replace('/* '+tag+' */',js)
     assert '%%COVER%%' in html
-    img=base64.b64encode((ROOT/'assets/cover.jpg').read_bytes()).decode()
-    # The copy in the standalone file is embedded so the reader can move one file anywhere.
+    cover='assets/cover'+suffix+'.jpg'
+    img=base64.b64encode((ROOT/cover).read_bytes()).decode()
     offline=html.replace('%%COVER%%','data:image/jpeg;base64,'+img).replace('<!-- MANIFEST -->','')
-    site=html.replace('%%COVER%%','./assets/cover.jpg').replace('<!-- MANIFEST -->','<link rel="manifest" href="./manifest.webmanifest">')
+    head=f"""<link rel="manifest" href="./manifest.webmanifest">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="zh-Hans" href="{WEB}">
+<link rel="alternate" hreflang="en" href="{WEB}en/">
+<link rel="alternate" hreflang="x-default" href="{WEB}">
+<meta property="og:url" content="{url}">
+<meta property="og:locale" content="{'en_US' if is_en else 'zh_CN'}">"""
+    site=html.replace('%%COVER%%',('../' if is_en else './')+cover).replace('<!-- MANIFEST -->',head)
     def secure(s):
         js=re.findall(r'<script>(.*?)</script>',s,flags=re.S)
         assert len(js)==2
         hashes=["'sha256-"+base64.b64encode(hashlib.sha256(code.encode('utf-8')).digest()).decode()+"'" for code in js]
         return s.replace('%%SCRIPT_HASHES%%',' '.join(hashes))
     site,offline=secure(site),secure(offline)
-    write('index.html',site)
-    write('downloads/LifeWindows.html',offline)
-    # A raw HTML link can show source text in browsers. Ship the same file in a
-    # deterministic one-file archive so the offline reader has a download target.
+    write(folder+'index.html',site)
+    write('downloads/LifeWindows'+suffix+'.html',offline)
+    return site,offline
+
+def build_both():
+    zh,offline=build_site()
+    en,offline_en=build_site(True)
+    manifest=json.loads(read('manifest.webmanifest'))
+    manifest.update(name=english.meta['title'],short_name=english.meta['short'],lang='en')
+    manifest['icons'][0]['src']='../assets/icon.svg'
+    document=json.dumps(manifest,ensure_ascii=False,indent=2)+'\n'
+    write('en/manifest.webmanifest',document)
     package=BytesIO()
-    entry=ZipInfo('LifeWindows.html',(2026,12,18,0,0,0))
-    entry.create_system=3
-    entry.external_attr=0o100644 << 16
-    entry.compress_type=ZIP_STORED
     with ZipFile(package,'w') as z:
-        z.writestr(entry,offline.encode('utf-8'))
+        for name,body in [('LifeWindows.html',offline),('LifeWindows-en.html',offline_en)]:
+            entry=ZipInfo(name,(2026,12,18,0,0,0))
+            entry.create_system=3
+            entry.external_attr=0o100644 << 16
+            entry.compress_type=ZIP_STORED
+            z.writestr(entry,body.encode('utf-8'))
     write('downloads/LifeWindows-offline.zip',package.getvalue())
-    rev=hashlib.sha256((offline+site+read('app/sw.template.js')+read('manifest.webmanifest')+read('assets/icon.svg')).encode()).hexdigest()[:16]
+    rev=hashlib.sha256((offline+offline_en+zh+en+document+read('app/sw.template.js')+read('manifest.webmanifest')+read('assets/icon.svg')).encode()).hexdigest()[:16]
     write('sw.js',read('app/sw.template.js').replace('@@REV@@',rev))
 
 if __name__=='__main__':
     validate()
-    build_site()
+    build_both()
     write('skills/life-windows/scripts/engine.cjs', read('app/engine.js'))
     write('skills/life-windows/assets/guide.json',json.dumps({k:v for k,v in data.items() if k!='care'},ensure_ascii=False,separators=(',',':'))+'\n')
+    translated=english.translate(data)
+    write('skills/life-windows/scripts/engine.en.cjs',english.compile_text(read('app/engine.js'),english.portable_labels(data),WEB))
+    write('skills/life-windows/assets/guide.en.json',json.dumps({k:v for k,v in translated.items() if k!='care'},ensure_ascii=False,separators=(',',':'))+'\n')
+    from english_readers import make as english_readers
+    english_readers(translated,files,write,WEB+'en/',GH)
     from readers import make
     make(data,files,write,WEB,GH)
     from ebook import make as ebook
     write('downloads/LifeWindows.epub',ebook())
-    print(f'{len(W)} windows · {len(T)} situations · {len(S)} example stories')
+    write('downloads/LifeWindows-en.epub',ebook(translated))
+    print(f'{len(W)} topics · {len(T)} situations · {len(S)} example stories · Chinese and English')

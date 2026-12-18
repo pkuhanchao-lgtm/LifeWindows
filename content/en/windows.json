@@ -1,0 +1,974 @@
+{
+  "W001": {
+    "original": "Intensive training",
+    "title": "Finish a piece of work you can show",
+    "signal": "You have saved a dozen courses. When someone asks for a sample, you have nothing to show.",
+    "cost": "Another course could cost you a chance to learn from someone who uses your work.",
+    "step": "Pick a small piece you admire. Recreate one detail for practice and save your first attempt.",
+    "repair": "Practice can fit into ten minutes a day. Save a version of the same exercise each week. Ask someone in the field to point out one weakness.",
+    "question": "Who gave you the first useful criticism of your work? How much time did it save you?"
+  },
+  "W002": {
+    "original": "Speaking in public",
+    "title": "Speak up for the first time",
+    "signal": "You spot the problem during the meeting. Your opening sentence comes to you on the way out.",
+    "cost": "When others always speak for you, fewer people hear your judgment or get to challenge it.",
+    "step": "Record a 40-second voice note with your conclusion, one piece of evidence and the help you need.",
+    "repair": "Ask for one minute in a meeting of three people, or add your conclusion to the agenda first.",
+    "question": "When did speaking up change how people saw you? What were you afraid of?"
+  },
+  "W003": {
+    "original": "Learning to work with AI",
+    "title": "Hand one repetitive task to AI",
+    "signal": "It is the third time this week you have sorted material into the same format by hand.",
+    "cost": "Trying tools at random can add checks and rework, and may expose confidential files.",
+    "step": "Invent five rows of data. Compare what you did by hand with the tool’s output, row by row.",
+    "repair": "Try a low-risk task such as spotting typos or sorting public information. Review the result yourself.",
+    "question": "Which step first saved you time? How long did it take to check for errors?"
+  },
+  "W004": {
+    "original": "Choosing an education path",
+    "title": "Start with the jobs a degree could lead to",
+    "signal": "Applications are due soon. All you have is a list of schools ranked by reputation.",
+    "cost": "It can take years to learn that the daily work behind a prestigious qualification makes you unhappy.",
+    "step": "Find two jobs you might want. Mark the qualifications each actually requires and any work samples accepted in their place.",
+    "repair": "Already graduated? Check the real entry requirements. Compare the cost of extra classes, an internship and a related role.",
+    "question": "What requirement surprised you after graduation? Who could have told you sooner?"
+  },
+  "W005": {
+    "original": "Sustained reading",
+    "title": "Give a book another chance",
+    "signal": "Your bookmark has stayed on the same page for months. You reach for summaries when you need answers.",
+    "cost": "A conclusion alone can leave you unable to explain why it holds in a new setting.",
+    "step": "Read two pages with a question in mind. Close the book and write down one point you disagree with.",
+    "repair": "It is fine to leave a book unfinished. Start with a chapter that bears on something you are doing now.",
+    "question": "Which book changed the way you work even though you never finished it?"
+  },
+  "W006": {
+    "original": "Making independent decisions",
+    "title": "Make one choice for yourself",
+    "signal": "You wait for family approval before you move, take a job or live on your own.",
+    "cost": "A rushed confrontation can cost you support. Hiding a decision for months can make the conversation harder.",
+    "step": "Make two columns. List the consequences you will carry and the help you still need from family.",
+    "repair": "Start with a small, safe decision. Check your budget, a place to stay or a trusted source of support first.",
+    "question": "When you first made the final call, what responsibility caught you by surprise?"
+  },
+  "W007": {
+    "original": "Managing strong emotions",
+    "title": "Leave a pause before you reply",
+    "signal": "Criticism makes you want to send a long message and then reread it all evening.",
+    "cost": "One message you cannot take back can turn a disagreement into a lasting sense of distrust.",
+    "step": "Keep your message in drafts. Try starting with “What I heard was … Can I check …?”",
+    "repair": "If you spoke harshly, name the sentence you regret. Say what you actually need in clearer words.",
+    "question": "What are you glad you never sent? What did you say instead?"
+  },
+  "W008": {
+    "original": "Developing visual judgment",
+    "title": "Learn what catches your eye",
+    "signal": "You know something looks wrong but cannot tell what needs to change.",
+    "cost": "Following every trend can leave you redoing the same piece over and over.",
+    "step": "Look at two works on the same subject. Cover the names and write down where your eye goes first.",
+    "repair": "Practice on the nearest sign, note or table setting. Change one color or one gap at a time.",
+    "question": "When did you start trusting your own eye?"
+  },
+  "W009": {
+    "original": "Focused attention",
+    "title": "Get back a stretch of uninterrupted time",
+    "signal": "Messages break your concentration every few minutes. By evening you cannot name a thing you finished.",
+    "cost": "Picking a task back up takes time. Your longer tasks may keep slipping into the night.",
+    "step": "Put your phone out of reach for ten minutes. Finish one thing you can point to.",
+    "repair": "If interruptions are inevitable, jot down where you stopped and what comes next. Start with that line when you return.",
+    "question": "Who interrupts you most often? What arrangement has worked for both of you?"
+  },
+  "W010": {
+    "original": "Critical thinking",
+    "title": "Check before you share or sign",
+    "signal": "A claim makes you want to forward it, pay up or change your plans right away.",
+    "cost": "A secondhand account can leave out whom the original statement actually covers.",
+    "step": "Find the date, speaker and exact wording of the original. Mark any missing conditions.",
+    "repair": "If you have already shared it, post a correction in the same place. Be specific about what changed.",
+    "question": "What detail changed your mind the last time you reconsidered something?"
+  },
+  "W011": {
+    "original": "Learning from rejection",
+    "title": "Risk one small no",
+    "signal": "You have rewritten the application, pitch or invitation ten times. Nobody else has seen it.",
+    "cost": "Until you send it, you cannot tell whether the sticking point is price, timing or the idea itself.",
+    "step": "Give it to someone you trust. Ask just one question, “At what sentence did you want to stop reading?”",
+    "repair": "Keep the useful parts of a rejected proposal. Change one thing and try again.",
+    "question": "When did being turned down send you in a better direction?"
+  },
+  "W012": {
+    "original": "Waiting before acting",
+    "title": "Put a night between the impulse and the order",
+    "signal": "Anxiety sends you shopping for a course or new equipment, or pushes you toward a major decision.",
+    "cost": "The discount may end today. You could be paying for the decision for much longer.",
+    "step": "Move the purchase to tomorrow’s calendar. Write down the specific problem it would solve this week.",
+    "repair": "If you paid already, check the written terms for changes and returns before deciding whether to continue.",
+    "question": "Which purchase are you happiest you skipped after sleeping on it?"
+  },
+  "W013": {
+    "original": "Reusable work",
+    "title": "Make one task easier to repeat",
+    "signal": "Every new request starts with a blank file.",
+    "cost": "The better you get at your job, the more time you may spend answering the same questions.",
+    "step": "Turn three common steps from your last project into a blank template. Remove all client details.",
+    "repair": "Start with the question you have heard twice this week. The rest of the system can wait.",
+    "question": "What was the first template you made? Who ended up using it?"
+  },
+  "W014": {
+    "original": "Thinking in probabilities",
+    "title": "Keep a way back",
+    "signal": "You can imagine only the best or the worst outcome. Comparing two choices feels impossible.",
+    "cost": "If everything depends on one outcome, a small surprise can force you to start over.",
+    "step": "Write down a best, ordinary and worst case. Give each a response you could afford.",
+    "repair": "Scale back your initial commitment. Pick one sign that could prove your assumption wrong within a week.",
+    "question": "What small experiment saved you from making a much bigger commitment?"
+  },
+  "W015": {
+    "original": "Living with less",
+    "title": "Make room at home",
+    "signal": "Packing for a move, you realize you have moved some of the same unused things several times.",
+    "cost": "Every unused object still takes space and time to store, find and carry.",
+    "step": "Sort just one drawer. Put a review date on anything you are unsure about.",
+    "repair": "Try boxing things up for a while. Set documents, medication and other people’s belongings aside untouched.",
+    "question": "Which was harder to let go of, the object or the time in your life it stood for?"
+  },
+  "W016": {
+    "original": "Seeking other perspectives",
+    "title": "Listen outside your circle",
+    "signal": "Every recommendation in your feed points to the same decision.",
+    "cost": "A dozen similar opinions may trace back to one source. Repetition can magnify a blind spot.",
+    "step": "Find someone who chose the other option. Note the biggest difference between their circumstances and yours.",
+    "repair": "Trace your earlier sources back to the start. Include one thoughtful opposing view next time.",
+    "question": "Whose objection once saved you a lot of trouble?"
+  },
+  "W017": {
+    "original": "Combining disciplines",
+    "title": "Connect two parts of your experience",
+    "signal": "You have picked up several skills, but on your résumé they look unrelated.",
+    "cost": "Starting entirely from scratch can hide a problem you already understand better than a newcomer.",
+    "step": "Describe a small task that needs two of your skills. Sketch what the finished result would look like.",
+    "repair": "Look for a handoff between teams at work. Write one explanation both teams could use.",
+    "question": "Which apparent detour turned into one of your strengths?"
+  },
+  "W018": {
+    "original": "Talking about mortality",
+    "title": "Ask about one wish while there is time",
+    "signal": "Someone always cuts off an important family conversation because talking about it feels like bad luck.",
+    "cost": "In a crisis it may be much harder to hear what the person actually wants.",
+    "step": "Ask whether they would like to talk about one small detail of how they hope to live in the future.",
+    "repair": "Respect a no. You can start by writing down your own preferences and whom you would like contacted.",
+    "question": "What did you dread saying but feel relieved to have said?"
+  },
+  "W019": {
+    "original": "Self-awareness",
+    "title": "Hear what you need on a busy day",
+    "signal": "You spend the day organizing things for everyone else. Only at home do you notice what you missed.",
+    "cost": "A list of tasks can crowd out the rest or help you actually need.",
+    "step": "Look around with your eyes open. Write one word for how you feel and another for what you need.",
+    "repair": "If sitting still feels wrong, try walking, drawing a line or writing one sentence.",
+    "question": "When did you realize you needed someone to take over for a little while?"
+  },
+  "W020": {
+    "original": "Recognizing patterns",
+    "title": "Find what keeps happening in your field",
+    "signal": "Whenever you hear that a change is unprecedented, you feel like scrapping your whole plan.",
+    "cost": "Two events can look alike even when the conditions behind an old solution have changed.",
+    "step": "Compare two reports from different years in your field. Note one recurring pattern and one new condition.",
+    "repair": "Ask someone who lived through the last change what they misjudged. Add a fallback to your plan.",
+    "question": "What piece of advice used to work but no longer does?"
+  },
+  "W021": {
+    "original": "Taking time off to experiment",
+    "title": "Set a review date before you quit",
+    "signal": "You want to prepare for an opportunity full time, but have not decided when to stop.",
+    "cost": "With only a start date, all the pressure can arrive at once as your savings run low.",
+    "step": "Circle the first review date on your calendar. Write down one result you need to see by then.",
+    "repair": "If you have left already, check how you will cover the next round of living expenses. Shrink the experiment to a week.",
+    "question": "How did you decide whether to keep going for another week or start applying for jobs?"
+  },
+  "W022": {
+    "original": "Changing fields",
+    "title": "Try a real task before switching careers",
+    "signal": "You envy people in another field, but you have never seen what they do on an ordinary Tuesday.",
+    "cost": "You could spend six months getting certified and then discover that the daily work is the part you dislike most.",
+    "step": "Pick a routine task from a job listing. Write the first line of a sample. If you get stuck, note what you need.",
+    "repair": "If your finances allow, try a related project first. Get feedback on a skill you already have before deciding how far to move.",
+    "question": "What small detail made you switch careers or decide to stay?"
+  },
+  "W023": {
+    "original": "Who makes decisions at work",
+    "title": "Find out who signs off",
+    "signal": "Everyone agreed in the meeting. On delivery day, a new set of requirements appeared.",
+    "cost": "Two weeks of work in the wrong direction can strain a relationship more than an early question.",
+    "step": "Confirm three things in writing. Who will use it? Who signs off? When should they see the first draft?",
+    "repair": "Find the first version where expectations diverged. Give the remaining choices to the person who can decide.",
+    "question": "Who had more say over the outcome than you expected?"
+  },
+  "W024": {
+    "original": "Learning from senior colleagues",
+    "title": "Ask someone experienced a precise question",
+    "signal": "You want someone’s advice but feel you have nothing equally valuable to offer.",
+    "cost": "If the first call is an urgent one, they may have little time to understand your situation.",
+    "step": "Read something they have made. Ask a question only someone who had read it would think to ask.",
+    "repair": "If you get no reply, try an open Q&A. After trying the advice, report one specific result.",
+    "question": "What was the shortest helpful reply you ever got?"
+  },
+  "W025": {
+    "original": "Your first paid side project",
+    "title": "Put a boundary around the first order",
+    "signal": "Someone asks, “Can you make me one?” You are waiting to feel ready.",
+    "cost": "Without a price, scope and delivery date, the first job can turn into endless revisions.",
+    "step": "Draft a three-line quote covering the deliverable, due date and number of revisions included.",
+    "repair": "Check the terms of your main job and the rights to any materials. Start with a small request you are free to decline.",
+    "question": "After counting conversations and revisions, what did that first payment really buy you?"
+  },
+  "W026": {
+    "original": "Building a public portfolio",
+    "title": "Put a piece of work online",
+    "signal": "You want a portfolio but cannot settle on a name or a platform.",
+    "cost": "While you polish your bio, people still cannot see a problem you have solved.",
+    "step": "Choose a problem you can discuss without exposing anyone. Describe what happened, what you changed and how you checked the result.",
+    "repair": "An account can come back after a long gap. Start with an old lesson that is still useful.",
+    "question": "What did you think no one would read, only to find a stranger using it?"
+  },
+  "W027": {
+    "original": "Exploring a second career",
+    "title": "Try a new direction while work is steady",
+    "signal": "The job is secure. The thought of doing it for five more years is harder to bear.",
+    "cost": "If you wait until you have to leave, you may have room for fewer experiments.",
+    "step": "Think of a favor people kept asking you for over the last six months. Describe it as a service someone outside your circle could understand.",
+    "repair": "Low on energy? Ask to sit in on one session. Keep just one small experiment a week.",
+    "question": "What did you start by accident that gave you a second option later?"
+  },
+  "W028": {
+    "original": "Transferable skills",
+    "title": "Describe your work without company jargon",
+    "signal": "Away from internal systems, you struggle to explain what you bring to a job.",
+    "cost": "A résumé full of platform names and titles can leave employers guessing what you can do on your own.",
+    "step": "Remove internal terms from one project description. Explain the difference between before and after to someone outside your field.",
+    "repair": "Use invented data to demonstrate your thinking. Leave employer and client files where they belong.",
+    "question": "Which skill from your last job is still helping you solve problems?"
+  },
+  "W029": {
+    "original": "Early leadership",
+    "title": "Lead a project without redoing every task",
+    "signal": "Someone puts you in charge. When something goes wrong, your first instinct is to redo the work yourself.",
+    "cost": "Others miss a chance to practice judgment. The next round of decisions may still have to wait for you.",
+    "step": "Choose one task. Describe a good result, the decisions others can make and when to ask for help.",
+    "repair": "Start with one small handoff. In the debrief, discuss what was delivered and which information was missing.",
+    "question": "What surprised you the first time you handed a task over completely?"
+  },
+  "W030": {
+    "original": "Understanding business models",
+    "title": "Follow a sale from request to support",
+    "signal": "People praise the product, but you cannot say who would keep paying for it.",
+    "cost": "Confusing the user, buyer and payer can leave you unsure whom to serve first.",
+    "step": "Trace the last order. Mark who asked, who approved, who paid and who handles problems after delivery.",
+    "repair": "No orders yet? Work backward from something you bought yourself. List the costs each party took on.",
+    "question": "Which impressive-looking order changed your mind once you ran the numbers?"
+  },
+  "W031": {
+    "original": "A stalled promotion",
+    "title": "Ask what the next level requires",
+    "signal": "You have had two strong reviews. Every promotion conversation ends with “a little longer.”",
+    "cost": "Treating a vague promise as a date can cost you an internal transfer or a job elsewhere.",
+    "step": "Ask for a short conversation. “Which result could I show that would demonstrate I’m ready for the next level?”",
+    "repair": "If the requirements keep changing, keep a written record and compare one outside role.",
+    "question": "What did you hear in a conversation that told you whether there was room to grow?"
+  },
+  "W032": {
+    "original": "Testing a business idea",
+    "title": "Meet a potential customer before you spend",
+    "signal": "You are ready to rent space, hire or stock up. You have yet to meet a real customer.",
+    "cost": "Once fixed costs are in place, changing direction after weak demand gets expensive.",
+    "step": "Ask a potential user what they did the last time this problem came up and how long it took.",
+    "repair": "If you have invested already, pause new commitments. Look closely at the customer most eager to come back.",
+    "question": "What did a customer say that overturned your most confident assumption?"
+  },
+  "W033": {
+    "original": "Finding a mentor",
+    "title": "Get someone to look at your actual work",
+    "signal": "You have been stuck for weeks. All the advice you get sounds generic.",
+    "cost": "A sweeping question can get you someone’s entire life story and very little you can use.",
+    "step": "Send a willing reviewer a sample stripped of identifying details. Circle the one thing you are unsure about.",
+    "repair": "Try a peer review group. Ask a colleague which step they found hardest to follow.",
+    "question": "Which specific edit made you remember the person who suggested it?"
+  },
+  "W034": {
+    "original": "Your first management role",
+    "title": "Help the team deliver",
+    "signal": "Since the promotion, your meetings run late. Your team is still waiting for you to assign work.",
+    "cost": "The habits that made you good at your old job can hide problems in the team.",
+    "step": "Ask a colleague, “Where could I remove an obstacle for you this week?”",
+    "repair": "Agree again on which decisions each person can make. Give everyone a way to raise concerns.",
+    "question": "What took you longest to let go of as a new manager?"
+  },
+  "W035": {
+    "original": "Independent consulting",
+    "title": "Define the advice you can offer",
+    "signal": "Peers ask your advice all the time. You wonder whether you could make a living from it.",
+    "cost": "A casual offer to take a look can turn into indefinite responsibility.",
+    "step": "Write down the problem you can address, what you will deliver and the results you cannot promise.",
+    "repair": "Walk people through a public example and ask for feedback. Check the scope of any professional qualifications the work requires.",
+    "question": "Which request did you turn down that made a client trust you more?"
+  },
+  "W036": {
+    "original": "Recovering from a layoff",
+    "title": "What do you need on the day you lose a job?",
+    "signal": "A notice about your role arrives with a rush of documents and dates.",
+    "cost": "Missing a document or a point of contact in the confusion can make the next steps harder.",
+    "step": "Organize only notices and personal records you are entitled to keep. List dates to verify and the official places to ask.",
+    "repair": "If a date has passed, ask the relevant local office what can still be filed. Keep paperwork and job hunting on separate lists.",
+    "question": "What do you wish someone had reminded you to do on your last day at your desk?"
+  },
+  "W037": {
+    "original": "Sustainable independent work",
+    "title": "Make a first sale repeatable",
+    "signal": "The first clients have arrived, but every quote and explanation starts from zero.",
+    "cost": "Looking only at the invoice can hide time spent on calls, support and gaps between jobs.",
+    "step": "List every hour on your last job from first inquiry through follow-up. Circle the longest part.",
+    "repair": "Change one part of delivery. On your next order, record whether it saved time.",
+    "question": "Which free extra ended up taking nearly all your time?"
+  },
+  "W038": {
+    "original": "An industry downturn",
+    "title": "How long can you wait out a slump?",
+    "signal": "Openings are dwindling. You cannot tell a temporary lull from a change in demand.",
+    "cost": "Waiting forever can close off nearby fields. Leaving in haste can waste hard-won experience.",
+    "step": "Compare three job ads from different dates. Mark the specific tasks employers still need.",
+    "repair": "Set a date to reassess. Apply for one related role to see what response you get.",
+    "question": "Which sign finally helped you decide to stay or go?"
+  },
+  "W039": {
+    "original": "Leaving a long-held role",
+    "title": "Plan your first week away from a familiar job",
+    "signal": "A change is coming. Nearly everyone you see and everything in your calendar belongs to one company.",
+    "cost": "Losing a job title can also interrupt friendships and the rhythm of your day.",
+    "step": "Make one plan for the first Wednesday after you leave. Pick a time and someone to meet.",
+    "repair": "Start a routine with an old friend or a community activity. A new title can wait.",
+    "question": "What small part of your old routine did you miss most?"
+  },
+  "W040": {
+    "original": "Planning life after work",
+    "title": "Try a Wednesday in retirement",
+    "signal": "Every retirement conversation is about money. You have no picture of an ordinary weekday.",
+    "cost": "If everyone assumes you are always available, chores, childcare and time alone can collide.",
+    "step": "Plan a weekday without a commute. Leave time both to yourself and with someone else.",
+    "repair": "If you have retired, experiment for a week. Keep the one thing you want to do again the next day.",
+    "question": "Which part of the day proved harder to fill than you expected?"
+  },
+  "W041": {
+    "original": "A first savings milestone",
+    "title": "Give yourself a little breathing room",
+    "signal": "Your pay goes straight to bills. Anything unexpected means asking someone for a loan.",
+    "cost": "Someone else’s impressive savings target can make your own first step feel pointless.",
+    "step": "List three things you must pay for this week. What would a small reserve cover?",
+    "repair": "Start again with one amount you can regularly put aside. If income varies, sort payments by due date first.",
+    "question": "When did a modest amount in reserve let you say no?"
+  },
+  "W042": {
+    "original": "Spending priorities",
+    "title": "Decide what is worth paying for",
+    "signal": "Every attempt to save starts with cutting your favorite thing. The automatic charges go unnoticed.",
+    "cost": "Effort spent denying yourself something you enjoy can leave unused services running for months.",
+    "step": "Review last week’s transactions. Find one you would happily repeat and one you would cancel.",
+    "repair": "Check one automatic renewal. Confirm when a change takes effect and which records you need to keep.",
+    "question": "What do you spend more on now with no regrets?"
+  },
+  "W043": {
+    "original": "A first home",
+    "title": "Is this the time to buy your first home?",
+    "signal": "The sales office wants a payment. You have yet to discuss what a job change would mean for your family.",
+    "cost": "A deposit, commute and monthly payments can all narrow your next set of choices.",
+    "step": "On one sheet, compare renting with buying. For each, list the costs you would still owe during a gap in income.",
+    "repair": "If you have signed, take the written terms to a qualified local professional. Check options for changes, withdrawal, handover and fees.",
+    "question": "A year after moving in, what do you most wish you had tried on viewing day?"
+  },
+  "W044": {
+    "original": "Household resilience",
+    "title": "What if one income stops next month?",
+    "signal": "The entire household relies on one payment arriving on time.",
+    "cost": "If you wait for a surprise bill, there may be little time to compare options or ask for help.",
+    "step": "Sort next month’s unavoidable expenses by date. Circle the first shortfall.",
+    "repair": "Find the contacts for service providers and support you can use. Pause before taking on unfamiliar commitments.",
+    "question": "What surprise made you look closely at the household bills for the first time?"
+  },
+  "W045": {
+    "original": "Assumptions about compounding",
+    "title": "Look behind the long-term projection",
+    "signal": "A chart shows an impressive balance years from now. You cannot tell which numbers are guaranteed.",
+    "cost": "The final total can hide the effect of withdrawals, fees and losses along the way.",
+    "step": "Recalculate with a zero return and a stretch when you cannot add money. Compare the results.",
+    "repair": "Start with income and spending you can reliably track today. Past shortfalls need not set your appetite for risk.",
+    "question": "Which tempting number lost its appeal after you redid the calculation?"
+  },
+  "W046": {
+    "original": "Income without daily work",
+    "title": "How much still comes in when you log off?",
+    "signal": "People call it passive income. You spend every evening answering messages.",
+    "cost": "If you overlook maintenance and platform changes, a break from work may mean a break in income.",
+    "step": "Imagine a week offline. Name three things someone else would have to cover.",
+    "repair": "Write a reusable guide for one of them. Check how much work it actually removes.",
+    "question": "When you came back from your first vacation, what had stopped in your absence?"
+  },
+  "W047": {
+    "original": "Getting a handle on debt",
+    "title": "When every bill seems due at once",
+    "signal": "You lose track of the next due date or use new debt to pay old bills.",
+    "cost": "Checking terms at the last minute leaves less time to negotiate or correct a mistake.",
+    "step": "Use official statements to list dates, amounts due and contact options. Put them in date order.",
+    "repair": "If you see a gap, contact the provider directly about your options. Be wary of paid middlemen and anyone asking for verification codes.",
+    "question": "When was opening a bill harder or easier than you had imagined?"
+  },
+  "W048": {
+    "original": "A first million",
+    "title": "What would a million change in your life?",
+    "signal": "Your goal is a big round number. What you would change when you reach it remains unclear.",
+    "cost": "Chasing a birthday deadline can push you into commitments you never wanted.",
+    "step": "Finish “With that money I could …” Check the actual cost of the first item.",
+    "repair": "Set aside other people’s milestones. Start tracking one change you personally care about.",
+    "question": "When did higher earnings fail to give you the freedom you expected?"
+  },
+  "W049": {
+    "original": "Exposure to large obligations",
+    "title": "Read the worst case before signing",
+    "signal": "Someone asks you to borrow jointly, guarantee a loan or put more money in. “Just a formality,” they say.",
+    "cost": "A single signature can restrict future choices if responsibilities and exit terms are unclear.",
+    "step": "Keep a copy of the proposed terms. Mark what you would owe, for how long and how you could leave.",
+    "repair": "If you have signed, list your questions against the original document. Check promptly with a qualified local legal professional.",
+    "question": "Which question felt awkward to ask then but mattered a great deal later?"
+  },
+  "W050": {
+    "original": "Managing money across borders",
+    "title": "Plan for spending in another currency",
+    "signal": "You are moving away. Income and expenses are starting to come in different currencies.",
+    "cost": "Exchange rates can distract from fees, transfer times and local requirements.",
+    "step": "Trace one actual living expense. Use official information to list each step and all the charges.",
+    "repair": "If you already have accounts in multiple places, list the purpose and deadlines of each. Check complex questions with professionals in the relevant places.",
+    "question": "Which charge surprised you when you first used money away from home?"
+  },
+  "W051": {
+    "original": "Living on income beyond a salary",
+    "title": "Could you live on fewer paid hours?",
+    "signal": "You want to work half as much. Your estimate uses only an average month.",
+    "cost": "Large repairs, gaps in earnings and care costs rarely arrive in equal installments.",
+    "step": "Take last year’s most expensive month. See how far the income you can count on would stretch.",
+    "repair": "Test the proposed budget for a month. Then see which commitments you can change and which you cannot.",
+    "question": "What expense changed first when you cut your hours?"
+  },
+  "W052": {
+    "original": "Tax filing and records",
+    "title": "File on your own for the first time",
+    "signal": "Income comes from several places. The paperwork is spread across platforms.",
+    "cost": "If you gather records at the deadline, you may have little time to reconcile differences.",
+    "step": "List your sources of income and missing documents on one page. Check current requirements with the relevant tax authority.",
+    "repair": "If a notice slipped past you, start with the authority’s own contact channels. Keep your logins and codes private.",
+    "question": "Which small document saved you the most time later?"
+  },
+  "W053": {
+    "original": "Adjusting to lower income",
+    "title": "What can pause when earnings fall?",
+    "signal": "Your income has fallen. Rent, courses and subscriptions are still coming out at the old rate.",
+    "cost": "Avoiding a difficult conversation can leave one person carrying the entire adjustment.",
+    "step": "Pick a service about to renew. Compare what it costs to pause, cancel or replace it.",
+    "repair": "Agree on one change the household can live with. Set a date to look at the bills together again.",
+    "question": "What did you insist on keeping when you cut back?"
+  },
+  "W054": {
+    "original": "Retirement records",
+    "title": "Check one part of your work history",
+    "signal": "You have worked in several places or had career breaks, but have never seen the whole record.",
+    "cost": "If you discover gaps when you need to file, older documents may take longer to find.",
+    "step": "Check one period through your local pension or social insurance authority. Compare it with your own timeline.",
+    "repair": "For a discrepancy, note the months and employer involved. Ask the agency how to supply supporting records.",
+    "question": "What period seemed unforgettable until someone asked you to prove it?"
+  },
+  "W055": {
+    "original": "Digital assets",
+    "title": "Take stock of what you own online",
+    "signal": "A store, domain, digital work or account has begun to generate income or expenses.",
+    "cost": "A forgotten renewal or recovery process can interrupt sales, access to work or customer contact.",
+    "step": "Record one account’s purpose, renewal date and official recovery page. Leave out passwords and keys.",
+    "repair": "Check ownership and recovery options through each official provider. Verify any local rules before a transaction.",
+    "question": "What did you have to lose online before you realized its value?"
+  },
+  "W056": {
+    "original": "Recognizing scams",
+    "title": "When someone insists you transfer money now",
+    "signal": "A caller demands secrecy, screen sharing or payment before you hang up.",
+    "cost": "Using a contact channel they control can lead straight back to the same people.",
+    "step": "Stop and hang up. Look up a number independently in the official app or on your card and check the request.",
+    "repair": "If you already paid, contact the payment provider and local police promptly. Keep the records and avoid anyone charging to get your money back.",
+    "question": "What detail made you stop and check through another channel?"
+  },
+  "W057": {
+    "original": "Family money and future wishes",
+    "title": "Start a money conversation with your wishes",
+    "signal": "Relatives want to plan your finances for you. Few ask how you want to live.",
+    "cost": "Conflicting expectations can tangle care arrangements with decisions about money.",
+    "step": "List three decisions you want to keep making yourself. Discuss one with someone you trust.",
+    "repair": "If you feel pressured, pause. Seek independent professional advice before deciding whether to sign.",
+    "question": "What do you wish your family would ask before planning your future?"
+  },
+  "W058": {
+    "original": "Unexpected medical expenses",
+    "title": "A medical bill takes the family by surprise",
+    "signal": "You are taking a relative to an appointment. You are unsure what is covered and what paperwork to keep.",
+    "cost": "When only one person knows the process, the next person helping may have to repeat several trips.",
+    "step": "Check one step with the hospital or insurer. Write down where to go, what to bring and whom to call.",
+    "repair": "After a visit, ask what you can supply later and by when. Getting care comes before sorting receipts.",
+    "question": "Which piece of paper or phone call helped you through the busiest day?"
+  },
+  "W059": {
+    "original": "Simple household accounts",
+    "title": "Put the household bills on one page",
+    "signal": "There are so many cards, subscriptions and installments that you lose track of which payment comes from where.",
+    "cost": "Small recurring charges on different dates make it hard to see how much is available.",
+    "step": "For the next seven days, list regular charges, dates and what each one covers. Leave card numbers out.",
+    "repair": "If the old records are a mess, start today. At the end of the month, look into the biggest discrepancy.",
+    "question": "What surprised you most when you added up your regular expenses for the first time?"
+  },
+  "W060": {
+    "original": "A handover for family finances",
+    "title": "Leave a list someone could find",
+    "signal": "Only one person in the household knows where important documents are kept or whom to call.",
+    "cost": "Someone stepping in at short notice may spend the most urgent hours looking for a file.",
+    "step": "Make a secure index of document types, storage locations and authorized contacts. Keep it somewhere safe.",
+    "repair": "Start with the document used most often. For formal authority or estate documents, check with a qualified local professional.",
+    "question": "Which document was hardest to find when you stepped in for someone?"
+  },
+  "W061": {
+    "original": "Considering orthodontic care",
+    "title": "Is a dental assessment still worth asking for?",
+    "signal": "Chewing is uncomfortable, or you would like to change the alignment of your teeth. You worry that you have missed your chance.",
+    "cost": "Deciding from a photo or your age alone can overlook dental health and the time and cost of follow-up visits.",
+    "step": "Write down what most affects daily life. Ask a dental professional about assessment, alternatives and follow-up.",
+    "repair": "Adults can bring previous records to a consultation. Separate what would improve function from what you would prefer visually.",
+    "question": "If you could do the consultation again, which three questions would you bring?"
+  },
+  "W062": {
+    "original": "Changes in a child’s vision",
+    "title": "Your child says the board is blurry",
+    "signal": "Your child keeps mentioning the board at school, or a previous eye exam called for a follow-up.",
+    "cost": "Assuming it is all down to habits may delay an assessment.",
+    "step": "Note when you first noticed a change. Find the last exam record and ask an eye care professional what to do next.",
+    "repair": "You can still ask if the old report is missing. Start keeping dated records with this visit.",
+    "question": "What first alerted you that your child was having trouble seeing?"
+  },
+  "W063": {
+    "original": "Changes in hair growth",
+    "title": "When hair loss is on your mind",
+    "signal": "Recent shedding worries you. You have spent hours comparing products.",
+    "cost": "Switching products without knowing the cause can cost money and make changes harder to interpret.",
+    "step": "Make a timeline of the changes and products you have used. Take it to a dermatology appointment.",
+    "repair": "If you have tried several approaches, review the list with a professional. Avoid changing medication based on a post.",
+    "question": "What misconception do you wish someone had cleared up before your appointment?"
+  },
+  "W064": {
+    "original": "Protecting sleep",
+    "title": "What keeps taking your bedtime?",
+    "signal": "You are exhausted, but the minutes before bed are the only part of the day that feels like yours.",
+    "cost": "Moving the alarm earlier leaves the same demands on your time.",
+    "step": "Think through the last half hour before bed yesterday. Move one task to an earlier part of today.",
+    "repair": "For shift work or childcare, discuss a handoff. If the problem persists or affects your days, seek professional support.",
+    "question": "How did you make room for some time of your own during the day?"
+  },
+  "W065": {
+    "original": "Neck and back discomfort",
+    "title": "Describe what hurts after a long day",
+    "signal": "Discomfort keeps returning after long stretches of sitting, lifting or caring for someone.",
+    "cost": "Pushing through a generic exercise video can obscure your own circumstances and triggers.",
+    "step": "Note when the discomfort started, the movement most affected and the setting at work. Bring those details to a professional.",
+    "repair": "If work or daily life is affected, seek care promptly. Ask about activity that fits your assessment.",
+    "question": "Which change at work made the day a little easier?"
+  },
+  "W066": {
+    "original": "Deciding whether to have children",
+    "title": "When should we talk about children?",
+    "signal": "Someone is pressing you for a date. You and your partner still have questions about your wishes, health and care arrangements.",
+    "cost": "Another person’s timetable can leave your own wishes and the division of care until last.",
+    "step": "Each write down whether you want children, what care you could take on and which health questions to bring to a professional.",
+    "repair": "An age range cannot tell you about your fertility. Seek timely professional advice if you have concerns. Choosing no children remains an option.",
+    "question": "Did the answer change once you talked seriously about who would provide the care?"
+  },
+  "W067": {
+    "original": "Understanding heart health",
+    "title": "Ask about your cardiovascular risk",
+    "signal": "A number on a report is unfamiliar, or heart health has come up in the family.",
+    "cost": "Focusing on one number can leave out other information a clinician needs.",
+    "step": "Gather dated reports and a medication list. Write down the questions you want to ask a health professional.",
+    "repair": "You can start with a professional assessment. In a medical emergency, seek emergency help immediately.",
+    "question": "What conversation helped you understand the line on the report that worried you most?"
+  },
+  "W068": {
+    "original": "Menopause",
+    "title": "Find support through changes in menopause",
+    "signal": "Changes in your body or sleep have you wondering how to work, rest and ask for help.",
+    "cost": "Embarrassment can keep practical adjustments and support out of the conversation.",
+    "step": "Record the change that affects your life most and how long it has lasted. Take it to an appointment.",
+    "repair": "You can raise the subject at any age. Try asking someone close to you for one specific kind of help.",
+    "question": "What do you wish colleagues or family had understood sooner?"
+  },
+  "W069": {
+    "original": "Weight and well-being",
+    "title": "Look beyond the scale",
+    "signal": "Every shift in weight leads to a tougher plan that is hard to sustain.",
+    "cost": "When eating and movement feel like punishment, it can be hard to talk about how you feel.",
+    "step": "Add one observation unrelated to weight this week, such as how you feel after a walk.",
+    "repair": "If concerns about weight keep returning, consider individual support from a qualified professional.",
+    "question": "What change did you notice without looking at a number?"
+  },
+  "W070": {
+    "original": "Maintaining strength",
+    "title": "Stay able to do the things that matter",
+    "signal": "Groceries, stairs or getting out of a chair take more effort than they used to.",
+    "cost": "Putting every change down to age can hide something worth assessing separately.",
+    "step": "Name an everyday movement you want to keep doing independently. Ask a professional about appropriate training.",
+    "repair": "Discuss adjustments that fit what you can do today. Have significant changes or discomfort assessed first.",
+    "question": "What small daily task do you still want to do yourself many years from now?"
+  },
+  "W071": {
+    "original": "Digestive health",
+    "title": "Gather clues about recurring discomfort",
+    "signal": "The symptoms keep returning, but at the appointment you cannot remember when they began.",
+    "cost": "Changing your diet repeatedly on the strength of anecdotes can make it harder to tell what changed together.",
+    "step": "Note the timing, what was happening that day and any recent changes. Bring this to a health professional.",
+    "repair": "Seek care promptly for recurring problems. Even an incomplete record is worth bringing.",
+    "question": "What kind of note helped you explain the problem in just a few minutes?"
+  },
+  "W072": {
+    "original": "Posture and comfort",
+    "title": "Notice how sitting and standing feel",
+    "signal": "You want to correct something in the mirror, or you keep feeling uncomfortable at work.",
+    "cost": "Trying to match a picture of ideal posture can distract from the movement that actually bothers you.",
+    "step": "Write down when you feel least comfortable. Could the desk, chair or a frequently used object be easier to reach?",
+    "repair": "Have persistent pain or difficulty moving assessed before deciding what to adjust.",
+    "question": "When did you realize that changing your surroundings would help more than trying harder?"
+  },
+  "W073": {
+    "original": "Skin changes and appearance",
+    "title": "Separate a skin concern from a sales pitch",
+    "signal": "A before-and-after photo sends you shopping for a whole range of products, or a change in your skin concerns you.",
+    "cost": "Treating an advertised result as a personal obligation can add pressure.",
+    "step": "Write down discomfort, personal preferences and advertising claims separately. Prepare questions about the first list.",
+    "repair": "Keep a list of products you have tried. Seek care promptly for unusual changes or persistent discomfort.",
+    "question": "Which purchase could have waited?"
+  },
+  "W074": {
+    "original": "Staying active",
+    "title": "Find a way to move that you want to repeat",
+    "signal": "You start big every time and stop a few days later.",
+    "cost": "An ambitious routine may leave you with nothing manageable in a busy week.",
+    "step": "Choose an activity you enjoy and can comfortably do. Put the next occasion on your calendar.",
+    "repair": "After a long break, reassess your starting point. Seek professional advice first if you have health concerns or discomfort.",
+    "question": "What brought you back, the activity itself, the company or the place?"
+  },
+  "W075": {
+    "original": "Bone health",
+    "title": "Find out what matters for your bones",
+    "signal": "You heard that there is a point when it is too late. Now you are searching for supplements.",
+    "cost": "Buying on age or advertising alone can overlook your history and current medication.",
+    "step": "List past fractures and products you take. Ask a health professional whether an assessment makes sense.",
+    "repair": "Even if you paid little attention before, you can start by discussing daily activity and your home environment.",
+    "question": "What everyday experience first drew your attention to bone health?"
+  },
+  "W076": {
+    "original": "Changes in energy",
+    "title": "Ask for help with changes in energy",
+    "signal": "An age chart has you worrying about fluctuations in your energy.",
+    "cost": "Settling on one cause early can leave other possibilities unexplored.",
+    "step": "Describe what you noticed, when it happened and the impact. Leave the diagnosis open.",
+    "repair": "Take your notes to a professional. Avoid experimenting with hormones from unverified sources.",
+    "question": "If someone offered to take one task off your hands, which would you choose?"
+  },
+  "W077": {
+    "original": "Continuity of care",
+    "title": "Keep track of follow-up visits",
+    "signal": "You have a long-term care plan or have just changed cities, clinics or caregivers.",
+    "cost": "Scattered reports make the next step hard to explain when someone new takes over.",
+    "step": "On your latest care instructions, mark questions to confirm, the next visit and the contact details.",
+    "repair": "If you missed an appointment, contact the clinic to rearrange it. Speak to your clinician before changing a dose or stopping medication.",
+    "question": "What kind of record helped the next caregiver take over?"
+  },
+  "W078": {
+    "original": "Recovering from past distress",
+    "title": "When an old experience still affects today",
+    "signal": "Certain situations make it hard to settle again. You have no wish to retell the details.",
+    "cost": "Pressure to go public or reconcile can leave your boundaries overlooked again.",
+    "step": "Skip the history. Write “Next time I want to be able to pause …” Choose one safe source of support.",
+    "repair": "You can stop this exercise at any time. Seek qualified support for continuing distress and immediate help if you are in danger.",
+    "question": "Without telling the story, how would you like someone to respond so you feel respected?"
+  },
+  "W079": {
+    "original": "Hearing and vision",
+    "title": "When it takes effort to hear or see",
+    "signal": "You often ask people to repeat themselves, turn up the volume or enlarge text.",
+    "cost": "Pulling back from conversations to hide a difficulty can mean missing important information.",
+    "step": "Describe the situation that bothers you most. Ask a hearing or eye care professional about assessment.",
+    "repair": "Adjust captions or text size on your devices. Seek urgent medical attention for sudden, significant changes.",
+    "question": "What small setting helped you rejoin an activity you had been avoiding?"
+  },
+  "W080": {
+    "original": "Joint comfort and movement",
+    "title": "Can you keep a hobby when a joint hurts?",
+    "signal": "One painful movement has you considering giving up an entire hobby.",
+    "cost": "Pushing through or stopping completely on the strength of an online tip may miss your needs.",
+    "step": "Break the activity into movements. Mark where the trouble starts and ask a health professional about it.",
+    "repair": "Revisit the pace, setting and supports. Include both safety and what you love about the activity in the plan.",
+    "question": "What did you think you would have to give up before you found a different way to do it?"
+  },
+  "W081": {
+    "original": "Boundaries in relationships",
+    "title": "Can you say no in this relationship?",
+    "signal": "To avoid disappointing someone, you cancel your plans or keep disagreements to yourself.",
+    "cost": "If small differences stay hidden, it can be hard to see how the two of you repair conflict.",
+    "step": "Choose a small disagreement that feels safe. Write down your preference and where you could compromise.",
+    "repair": "If speaking up could put you at risk, seek safe support first. You do not have to confront anyone alone.",
+    "question": "When did voicing a different opinion change how you saw your partner?"
+  },
+  "W082": {
+    "original": "Choosing a life together",
+    "title": "Before you move in together",
+    "signal": "You have discussed the wedding, the lease or the move. You have yet to talk about who does what on an ordinary day.",
+    "cost": "You may agree on the big decisions while one person quietly keeps track of all the small tasks.",
+    "step": "Each sketch an ordinary Wednesday. Compare who cooks, who cleans up and who has time to spare.",
+    "repair": "Already living together? Swap a few chores for a week. Use the time each took to reopen the conversation.",
+    "question": "What did you take for granted that surprised you once you shared a home?"
+  },
+  "W083": {
+    "original": "Close friendships",
+    "title": "When friendship is down to an occasional like",
+    "signal": "You need to talk something over. After scrolling through your contacts you still have no idea whom to call.",
+    "cost": "If you reach out only when you need something, the whole relationship can become a series of requests.",
+    "step": "Recall something you did together. Send an old friend a note that asks for nothing.",
+    "repair": "Leave space if they do not reply. You could also try a local activity that meets regularly.",
+    "question": "The last time you reconnected with an old friend, who said what first?"
+  },
+  "W084": {
+    "original": "Time with children",
+    "title": "While they still want to tell you about their day",
+    "signal": "When your child starts talking, you often say, “As soon as I finish this.”",
+    "cost": "Once conversations shrink to homework and schedules, it can be harder to hear what they wanted to share.",
+    "step": "Put your phone out of reach for ten minutes. Let your child choose something to do and follow their lead.",
+    "repair": "You can start today. Keep one small promise and let them decide whether to talk.",
+    "question": "What small thing did you later learn your child had wanted you to see?"
+  },
+  "W085": {
+    "original": "Time with parents",
+    "title": "Who can still tell your parents’ stories?",
+    "signal": "Every call covers meals and health. Right after you hang up, a question about the past comes to mind.",
+    "cost": "By the next call, the person who knows the story may have forgotten some of the names.",
+    "step": "Pick an old photograph. Ask, “Who was behind the camera that day?”",
+    "repair": "If you can no longer ask them, invite a relative or friend to fill in one memory. Mark details that are uncertain.",
+    "question": "What small question do you wish you had asked in time? Which one are you glad you asked?"
+  },
+  "W086": {
+    "original": "Finding distance in a family",
+    "title": "Do you want to be closer to family again?",
+    "signal": "Every visit begins with tension and ends with the feeling that you could have been more understanding.",
+    "cost": "Treating forgiveness as the only possible ending can keep you in an unsafe relationship.",
+    "step": "Write down a comfortable length, a topic and a way to leave the next conversation.",
+    "repair": "Keeping your distance is an option. Put safety first and talk to someone who respects your decision.",
+    "question": "How did you find a distance that allowed both contact and safety?"
+  },
+  "W087": {
+    "original": "Planning care with a relative",
+    "title": "Who will ask the questions when someone gets sick?",
+    "signal": "Treatment plans, visits and updates to relatives are falling to one person.",
+    "cost": "If nobody has asked the person what they want, relatives may be left guessing at a critical moment.",
+    "step": "With their permission, ask whom they want present and which questions they want to raise with the care team.",
+    "repair": "If care has already begun, ask the team to explain current options and local procedures. Record the person’s wishes separately.",
+    "question": "Which task did you divide up early that left you free to sit with them later?"
+  },
+  "W088": {
+    "original": "Single life and support",
+    "title": "Build a support network for living alone",
+    "signal": "You enjoy your independence. A move, an illness or an emergency still gives you pause.",
+    "cost": "Rushing into a relationship to meet a timetable may leave the support you actually need unaddressed.",
+    "step": "List three situations. For each, name a person or established service you could ask for help.",
+    "repair": "Start with one mutual agreement. Ask the other person first, then make a backup plan.",
+    "question": "What do you most wish you had arranged before living on your own?"
+  },
+  "W089": {
+    "original": "Boundaries with extended family",
+    "title": "When both families want to help",
+    "signal": "Parents offer support and start making decisions about your schedule, spending or parenting.",
+    "cost": "Unspoken boundaries can turn good intentions into ongoing friction.",
+    "step": "Each partner can name one kind of welcome help and one decision to keep. Talk about how you will explain it.",
+    "repair": "Try a new arrangement in one situation. The rest of the family history can wait.",
+    "question": "Which small household rule eased an argument between generations?"
+  },
+  "W090": {
+    "original": "Growing a family",
+    "title": "Before another child arrives",
+    "signal": "You are discussing another child. The care plan keeps coming back to “We’ll figure it out.”",
+    "cost": "Assuming someone will always be free can take time from the children and caregivers already here.",
+    "step": "Put a pickup clash and a sick day onto a weekly calendar. Write down who could take over.",
+    "repair": "If the child has arrived, start with the hardest stretch of the day. Tackle other arrangements later.",
+    "question": "Who was missing from the original plan but ended up doing the most?"
+  },
+  "W091": {
+    "original": "After children leave home",
+    "title": "The first month with a quieter house",
+    "signal": "There are fewer rides to give and meals to make. Your evenings feel surprisingly long.",
+    "cost": "Filling all that time by checking up on your child can make both of you uneasy.",
+    "step": "Agree on a way to stay in touch that suits you both. Reserve a regular activity of your own.",
+    "repair": "If you rarely speak these days, try a greeting that does not require an immediate reply.",
+    "question": "What did you rediscover for yourself after your child left home?"
+  },
+  "W092": {
+    "original": "Life after separation or bereavement",
+    "title": "When a shared life ends",
+    "signal": "After a separation or the death of a partner, practical tasks arrive alongside a rush of feelings.",
+    "cost": "Trying to sort every possession and arrangement at once can force choices you are not ready to make.",
+    "step": "Name one thing that has to happen today and one thing you could ask someone to do beside you.",
+    "repair": "Give yourself room to change your mind. Verify important paperwork separately and seek professional support when needed.",
+    "question": "During the hardest week, what did someone do that helped without intruding?"
+  },
+  "W093": {
+    "original": "Friendship across generations",
+    "title": "Make a friend of a different age",
+    "signal": "Your friends’ schedules, jobs and views are starting to resemble one another.",
+    "cost": "A circle with similar experiences may have few answers to a problem none of you has seen.",
+    "step": "Pick a public event around a shared interest. Bring one specific question you would like to ask.",
+    "repair": "Start by showing each other how you do something. Neither of you needs to take the role of teacher.",
+    "question": "What did a friend much older or younger than you change your mind about?"
+  },
+  "W094": {
+    "original": "Family history",
+    "title": "Keep the story behind an object",
+    "signal": "Packing up, you find that only one relative remembers where something came from.",
+    "cost": "Photographs and objects can lose their meaning when the next generation receives them without context.",
+    "step": "With permission, write down a person, an event and an approximate year for one old object.",
+    "repair": "Record what you know. Separate guesses from firsthand memories and ask before sharing images.",
+    "question": "If you could write a label for only one family object, which would it be?"
+  },
+  "W095": {
+    "original": "Help from grandparents",
+    "title": "Agree on what grandparents can take on",
+    "signal": "A few days of help have slowly become an everyday expectation.",
+    "cost": "Taking family help for granted can leave little room for grandparents’ health and plans.",
+    "step": "Ask everyone to mark when they are unavailable first. Find the gaps together.",
+    "repair": "Arrange one definite break or shift change this week. Make it clear anyone can reopen the conversation.",
+    "question": "When did saying “I really can’t today” change the family schedule?"
+  },
+  "W096": {
+    "original": "Shared family expenses and property",
+    "title": "Separate family expenses from ownership",
+    "signal": "Some relatives paid bills and others gave time. Months later, everyone remembers a different total.",
+    "cost": "Mixing care contributions with ownership can make disputes harder to untangle.",
+    "step": "List expenses already incurred on one page and open questions on another. Review them only with people entitled to take part.",
+    "repair": "Keep original records. If there is a dispute, consult a qualified local professional before drawing conclusions from a group chat.",
+    "question": "Which single record would have prevented the most misunderstanding?"
+  },
+  "W097": {
+    "original": "Supporting a partner in later life",
+    "title": "Learn one of your partner’s routines",
+    "signal": "One of you handles the bills. The other keeps in touch with people. Each knows little about the other’s tasks.",
+    "cost": "If one person is temporarily unable to manage, the other may struggle to step in.",
+    "step": "Walk each other through a routine. Show the official channels and how to ask for help, keeping credentials private.",
+    "repair": "If it is becoming hard for you both, arrange for a trusted person or established service to take over one task.",
+    "question": "What did you understand only after doing one of your partner’s everyday tasks?"
+  },
+  "W098": {
+    "original": "Living with a pet",
+    "title": "Before you bring a pet home",
+    "signal": "You would love to bring an animal home. Late shifts, trips and a possible move are still open questions.",
+    "cost": "A last-minute gap in care can leave both you and the animal in a difficult spot.",
+    "step": "Plan for three days away. Check who is willing to help and what it would cost.",
+    "repair": "Already have a pet? Add a backup contact and the details of your usual vet.",
+    "question": "How did an ordinary workday with a pet differ from what you had imagined?"
+  },
+  "W099": {
+    "original": "Growing older alone",
+    "title": "Make it easier to ask for help",
+    "signal": "You have lived independently for years. You wonder who would notice if you needed help.",
+    "cost": "Looking for support for the first time in a crisis can mean fewer choices.",
+    "step": "Find the contact for one local community service. Agree on a way to check in with someone you trust.",
+    "repair": "If earlier connections have faded, a regular activity in a familiar place can help you meet people nearby.",
+    "question": "What independence matters most to you, and what help would you welcome?"
+  },
+  "W100": {
+    "original": "China’s civil service exams",
+    "title": "Should you sit the exam this year?",
+    "signal": "Announcements are everywhere, but you have yet to find a role you actually want.",
+    "cost": "Last year’s age, subject or location requirements may send you down the wrong path this year.",
+    "step": "Open the current official notice and list of positions. Mark the eligibility requirements, deadline and workplace.",
+    "repair": "If you missed this round, ask about the next one and other hiring routes. Set a date to review your preparation.",
+    "question": "What new piece of information made you keep preparing or decide to stop?"
+  },
+  "W101": {
+    "original": "Age concerns at work",
+    "title": "Will I find a job after 35?",
+    "signal": "A colleague’s comment about “people your age” has made you question whether you have any choices left.",
+    "cost": "Treating a rumored cutoff as universal can make you give up before you get any real feedback.",
+    "step": "Choose three jobs you would like. Separate written requirements from guesses and from results you can demonstrate.",
+    "repair": "If you have been turned down, review a sample with a peer. Treat the next application as a chance to get feedback.",
+    "question": "When did age affect a choice you made? Which assumption proved wrong?"
+  },
+  "W102": {
+    "original": "Work after automation",
+    "title": "When AI changes your job",
+    "signal": "A new tool drafts in minutes what once took your department half a day.",
+    "cost": "Comparing speed alone can hide the work of checking, explaining and taking responsibility.",
+    "step": "List three tasks from yesterday. Mark where a tool can help and where a human must check. Build a sample with no sensitive data.",
+    "repair": "If the role has changed, show your judgment in a work sample. Test it against an actual opening.",
+    "question": "Which step did you think could never be replaced? Which one became more important?"
+  },
+  "W103": {
+    "original": "Timing a housing decision",
+    "title": "Buy now or rent for another year?",
+    "signal": "Your family’s opinion shifts with each week’s housing news.",
+    "cost": "Predictions about prices can drown out the lasting costs of moving, travel and care.",
+    "step": "Pick one property for sale and one for rent. Compare travel time, monthly costs and what it would take to move out in a year.",
+    "repair": "If you already own a home, revisit how you use it. Take specific transaction and contract questions to a qualified professional.",
+    "question": "Was price really what made you buy that home or walk away?"
+  },
+  "W104": {
+    "original": "Short videos and attention",
+    "title": "Stop after the first video",
+    "signal": "You meant to take a quick break. When you look up it is past bedtime or time to leave.",
+    "cost": "If taking a break makes you feel guilty, the same app may remain your only easy escape.",
+    "step": "Recall what you were doing before you last opened the app. Move the easiest shortcut one screen farther away.",
+    "repair": "Next time, note one trigger. Give yourself an equally easy alternative for that moment.",
+    "question": "What was the first thing you picked up again when you put your phone down?"
+  },
+  "W105": {
+    "original": "Independence in a relationship",
+    "title": "How much should you give up for love?",
+    "signal": "A move, resignation or break from school depends entirely on someone else keeping a promise.",
+    "cost": "One hard-to-reverse choice could put your income, home and support at risk together.",
+    "step": "If the plan changed next month, where would you live, whom would you call and what would you live on? Write it down.",
+    "repair": "Even after a move, you can rebuild contacts and resources of your own. Put safety first if you face control or threats.",
+    "question": "What once seemed like a required sacrifice until you learned you could negotiate?"
+  },
+  "W106": {
+    "original": "Marriage and parenthood",
+    "title": "No marriage, no children, or still deciding?",
+    "signal": "Repeated questions make it hard to distinguish your own wishes from everyone else’s expectations.",
+    "cost": "A promise made to end an argument can make an honest change of mind harder later.",
+    "step": "Consider marriage, raising children and companionship separately. Write your answer today and when you might revisit each.",
+    "repair": "You can reopen an earlier agreement. If your wishes differ, discuss boundaries and give each other room to disagree.",
+    "question": "When did you finally get to say your whole answer? How did others respond?"
+  },
+  "W107": {
+    "original": "Boundaries in paid support work",
+    "title": "Set limits when listening is part of the job",
+    "signal": "People pay for your time, community or writing. Their messages now fill the evening.",
+    "cost": "Without clear hours and responsibilities, companionship can be mistaken for a professional service.",
+    "step": "Write down when you are available, what you offer and where you will direct needs beyond your experience.",
+    "repair": "Reserve time offline again. For crises or medical concerns, encourage prompt help from qualified services.",
+    "question": "What did you fear losing the first time you signed off on time? What actually happened?"
+  },
+  "W108": {
+    "original": "Recovering from a public mistake",
+    "title": "Correct a mistake in public",
+    "signal": "Someone points out an error in an old post. Your first impulse is to delete every reply.",
+    "cost": "Concentrating on defending yourself can let the error spread and draw in people who had nothing to do with it.",
+    "step": "Separate the facts you can check, the original words to correct and the people or places affected.",
+    "repair": "Post a dated correction where the claim appeared. Protect personal information. If threatened, keep evidence and seek help.",
+    "question": "When did a sincere correction make you willing to trust someone again?"
+  }
+}

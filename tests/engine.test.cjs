@@ -151,3 +151,47 @@ test('the self-contained skill gives the same answers and fails safely on invali
   assert.equal(cli('--age','62','--due','W004=2026-12-18').picks[0].id,'W004')
   assert.notEqual(spawnSync(process.execPath,[file,'--age','99.8']).status,0)
 })
+
+test('the same 101 ages and 22 situations rank all 108 decisions identically in both editions',()=>{
+  const en=require('../skills/life-windows/scripts/engine.en.cjs')
+  const source=require('../skills/life-windows/assets/guide.en.json')
+  for(let age=0;age<=100;age++)for(let i=-1;i<data.situations.length;i++){
+    const a=E.fresh(),b=en.fresh()
+    for(const [s,language,engine] of [[a,data,E],[b,source,en]]){
+      s.profile.age=age
+      if(i>=0)s.profile.situations=[language.situations[i].id]
+      s.profile.gender=engine.genders[age%5]
+    }
+    const ar=E.rank(data,a,d),br=en.rank(source,b,d)
+    assert.deepEqual(ar.map(r=>r.w.id),br.map(r=>r.w.id),[age,i].join(' '))
+    const x=E.shortlist(ar,a),y=en.shortlist(br,b)
+    assert.deepEqual(x.map(r=>r.w.id),y.map(r=>r.w.id))
+    assert.deepEqual(E.picksForReading(data.stories,a.profile,ar,x).map(r=>r.id),en.picksForReading(source.stories,b.profile,br,y).map(r=>r.id))
+  }
+})
+
+test('both public story formats accept all six kinds and keep the author’s original words',()=>{
+  const en=require('../skills/life-windows/scripts/engine.en.cjs')
+  for(const [from,to] of [[E,en],[en,E]])for(let i=0;i<6;i++){
+    const s={window:'W022',title:'An ordinary Tuesday',kind:from.kinds[i],channel:from.channels[i],age:51,gender:from.genders[2],scene:'Original words unchanged. 亲历',choice:'Held off.',after:'I am still deciding.',ask:'What would you do?'}
+    const post=to.fromIssue({number:89,state:'open',user:{login:'participant'},title:from.issueTitle(s),body:from.bodyFor(s)})
+    assert.equal(post.age,51)
+    assert.equal(post.kind,to.kinds[i])
+    assert.equal(post.channel,to.channels[i])
+    assert.equal(post.gender,to.genders[2])
+    assert.match(post.body,/Original words unchanged. 亲历/)
+  }
+})
+
+test('English lookup supports ordinary searches, direct stories, date priority and a clear validation error',()=>{
+  const src=join(__dirname,'../skills/life-windows/scripts/lookup.cjs')
+  const run=(...args)=>JSON.parse(execFileSync(process.execPath,[src,'--en',...args,'--json'],{encoding:'utf8'}))
+  assert.equal(run('--list').length,22)
+  for(const [q,id] of [['parents','W085'],['housing','W043'],['career change','W022'],['laid off','W036']])
+    assert.ok(run('--find',q).some(x=>x.id===id),q)
+  const x=run('--age','31','--tag','Changing careers','--tag','parenting')
+  assert.deepEqual(x.picks.map(w=>w.id),['W022','W084','W028'])
+  assert.equal(run('--age','30','--due','W099=2026-12-01').picks[0].id,'W099')
+  assert(run('--id','W085').examples.every(s=>s.fiction&&s.url.includes('/en/#S')))
+  assert.match(spawnSync(process.execPath,[src,'--en','--age','-1'],{encoding:'utf8'}).stderr,/Age must/)
+})

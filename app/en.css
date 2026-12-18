@@ -1,0 +1,83 @@
+/* English type and navigation share the original color and spacing system. */
+:root{--serif:Georgia,"Times New Roman",serif}
+body{line-height:1.55}
+h1,h2,h3,.lede,.essay p,.feature p,.storytext p{overflow-wrap:break-word;word-break:normal}
+h1,h2,h3,.feature h2,.leadstory h2{text-wrap:balance}
+p{text-wrap:pretty}
+#header .wordmark{letter-spacing:-.035em;font-size:24px}
+#header nav{gap:clamp(15px,1.6vw,27px)}
+#header nav a{font-size:14px}
+.eyebrow{letter-spacing:.035em}
+.pill,.btn,.textlink{overflow-wrap:normal;word-break:normal}
+.chips .pill,.seg .pill{font-size:14px}
+.seg{flex-wrap:wrap}.seg .pill{white-space:nowrap}
+.flex,.line,.queryactions,.network,.meta,.crumbs{flex-wrap:wrap}
+.line>*,.network>*,.layout>*,.rowend,.pagehead>*,.indexrow>*,.pair>*,.teaser>*,.chips>*,.stats>*{min-width:0}
+.essay .prose,.storytext>p,.essay>p{line-height:1.72}
+.finder h1{font-size:clamp(33px,3.05vw,44px)}
+.finder .line:first-child{gap:6px}.finder .line .small{font-size:13px}
+.tiny,.fine,.ageGender .fine,.meta{letter-spacing:0}
+.feature h2,.feature h3{line-height:1.2}
+@media(min-width:841px) and (max-width:1180px){
+  #header nav svg,.actions .hide-phone{display:none}
+  #header nav{gap:14px}.actions{gap:6px}#header .wordmark{font-size:21px;gap:7px}
+  .queryactions .big{font-size:16px}.finder,.feature{padding:21px}
+}
+@media(min-width:841px) and (max-width:960px){
+  .actions .gh{display:none}
+  .finder h1{font-size:31px}
+  .finder .eyebrow{font-size:11px}
+}
+@media(max-width:840px){
+  #header nav a{font-size:12px}
+  .finder h1{font-size:38px}
+}
+@media(max-width:600px){
+  #header .wordmark{font-size:clamp(18px,5.3vw,23px);gap:7px}
+  .actions .fastwrite{display:none}
+  .finder h1{font-size:clamp(27px,7.6vw,35px)}
+  .queryactions{gap:10px}
+  .queryactions .big{padding-inline:14px}
+  .feature .line{gap:5px}
+  .feature .eyebrow,.feature .textlink{font-size:12px}
+  .line h2{font-size:21px}
+  .storytext>p{line-height:1.68}
+  .seg{gap:5px}.seg .pill{padding-inline:10px;font-size:13px}
+  .chips .pill{padding-inline:10px;font-size:13px}
+  .line{align-items:baseline}
+  .score .line,.top,.feature .line{align-items:center}
+  .indexrow{flex-wrap:wrap;align-items:start}
+}
+@media(max-width:389px){
+  #header .bar{gap:4px}
+  #header nav a{font-size:11px}
+  #header .wordmark{gap:5px}
+  .finder .line .eyebrow,.finder .line .small{font-size:11px}
+  .feature{padding-inline:15px}
+  .seg .pill{font-size:12px;padding-inline:8px}
+  .queryactions .big{font-size:14px}
+  .queryactions .textlink{font-size:13px}
+}
+@media(max-width:350px){
+  #header nav a{font-size:10.5px}
+  .ageGender{grid-template-columns:2fr 3fr}
+  .queryactions .big{width:100%}
+  .queryactions{justify-content:center}
+  .seg .pill{padding-inline:7px}
+}
+
+@media(max-width:400px){
+  #header .wordmark{font-size:clamp(16px,5vw,20px)}
+  #header .langSwitch{padding-inline:3px}
+  .ageGender{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+  .ageinput #age{padding-left:11px}
+  .ageinput>span{right:9px}
+  .ageGender select{padding-inline:10px}
+}
+@media(max-width:350px){
+  #header .wordmark .mark{width:25px;height:25px}
+  #header .wordmark .mark svg{width:18px}
+  #header .wordmark .mark b{top:6px;right:6px}
+  .actions .find{min-width:34px;width:34px}
+  .ageGender .fine{display:inline;font-size:10px}
+}
