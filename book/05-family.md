@@ -1,0 +1,503 @@
+# 关系/家庭
+
+[项目首页](../README.md)　[按处境找](../book/README.md)　[按年龄找](../book/age.md)　[故事广场](../stories/README.md)
+
+年龄来自原 App 的选题索引。具体时间以你的实际条件和有效通知为准。已经过了参考年龄，也可以直接读「换条路」。
+
+公开投稿仅限成年人，登录 GitHub 后会显示账号。请避开个人信息。也可在互动版里[只写私人日记](https://pkuhanchao-lgtm.github.io/LifeWindows/#me/notes)。
+
+[W081 一段关系里能不能说“不”](#w081)　/　[W082 决定一起生活之前](#w082)　/　[W083 朋友开始只剩点赞](#w083)　/　[W084 孩子还愿意讲一天的小事](#w084)　/　[W085 父母的故事还能问谁](#w085)　/　[W086 要不要和家里重新靠近](#w086)　/　[W087 家人生病前，谁来替他问清楚](#w087)　/　[W088 一个人生活的支持网](#w088)　/　[W089 两边父母都想帮忙](#w089)　/　[W090 家里再多一个孩子之前](#w090)　/　[W091 孩子离家后的第一个月](#w091)　/　[W092 一段共同生活结束后](#w092)　/　[W093 交一个年龄不同的朋友](#w093)　/　[W094 把家里的故事留下来](#w094)　/　[W095 祖辈来帮忙，怎样分工](#w095)　/　[W096 家人之间的费用和财产](#w096)　/　[W097 晚年两个人怎样相互照应](#w097)　/　[W098 迎接一只宠物之前](#w098)　/　[W099 年纪大了，一个人怎么安排](#w099)　/　[W105 为一段感情放弃多少合适](#w105)　/　[W106 不婚、不育，还是暂时没想好](#w106)
+
+---
+
+<a id="w081"></a>
+
+## W081　一段关系里能不能说“不”
+
+> 为了不让对方失望，你开始取消自己的约定或隐藏不同意见。
+
+**再等等会怎样？** 小分歧从没被说出来，以后更难看清两个人怎样修复冲突。
+
+**今天先用 10 分钟。** 挑一个安全、具体的小分歧，写下你的偏好和可以商量的部分。
+
+**换条路。** 如果表达意见会带来威胁，先找安全支持，不需要独自当面对质。
+
+**问问经历过的人。** 哪一次说出不同意见后，你真正看清了对方？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W081)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW081%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW081%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW081%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[一段共同生活结束后](../book/05-family.md#w092)　[从家里拿回一次选择](../book/01-learning.md#w006)
+
+原题《亲密关系试错期》 · 参考 18–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W081) · [返回目录](README.md)
+
+---
+
+<a id="w082"></a>
+
+## W082　决定一起生活之前
+
+> 已经商量婚礼、租房或搬家，却没谈平常由谁做什么。
+
+**再等等会怎样？** 大事能达成一致，日常里仍可能有一方持续承担隐形劳动。
+
+**今天先用 15 分钟。** 两个人各写一份普通周三的时间表，对照谁做饭、谁收尾、谁有空。
+
+**换条路。** 已共同生活也可试换一周分工，用具体耗时重新谈。
+
+**问问经历过的人。** 一起过日子后，哪件你以为理所当然的事最让你意外？
+
+[对照读三种选择](../stories/W082.md)
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W082)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW082%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW082%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW082%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[想不想生，什么时候谈](../book/04-health.md#w066)　[要不要和家里重新靠近](../book/05-family.md#w086)
+
+原题《核心伴侣筛选期》 · 参考 25–32 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W082) · [返回目录](README.md)
+
+---
+
+<a id="w083"></a>
+
+## W083　朋友开始只剩点赞
+
+> 想找人商量一件事，翻了很久通讯录也不知道该找谁。
+
+**再等等会怎样？** 每次都等到需要帮忙才开口，关系容易只剩请求。
+
+**今天先用 5 分钟。** 想起一件共同经历，给一位旧友发一条没有任务的问候。
+
+**换条路。** 对方不回复就留出空间，也可从固定参加一次线下活动开始。
+
+**问问经历过的人。** 你最后一次和老朋友重新说上话，是谁先说了什么？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W083)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW083%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW083%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW083%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[让 AI 接走一件重复的事](../book/01-learning.md#w003)　[听见圈子外的声音](../book/01-learning.md#w016)
+
+原题《核心人脉结网期》 · 参考 28–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W083) · [返回目录](README.md)
+
+---
+
+<a id="w084"></a>
+
+## W084　孩子还愿意讲一天的小事
+
+> 孩子主动跟你说话时，你常说“等我忙完”。
+
+**再等等会怎样？** 等到只剩作业和安排，可能更难听见孩子真正想分享的事。
+
+**今天先用 10 分钟。** 把手机放远十分钟，让孩子选一个活动，你跟着做。
+
+**换条路。** 今天才开始也可以。先兑现一次短约定，让孩子决定要不要聊。
+
+**问问经历过的人。** 后来你才知道，孩子当时最想让你看的一件小事是什么？
+
+[对照读三种选择](../stories/W084.md)
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W084)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW084%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW084%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW084%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[睡觉时间总被谁拿走](../book/04-health.md#w064)　[两边父母都想帮忙](../book/05-family.md#w089)
+
+原题《育儿黄金陪伴期》 · 参考 25–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W084) · [返回目录](README.md)
+
+---
+
+<a id="w085"></a>
+
+## W085　父母的故事还能问谁
+
+> 每次通话都在问吃了没、身体怎样，挂了又想起一件旧事。
+
+**再等等会怎样？** 等到下次再问，讲故事的人也许已经记不清那些名字了。
+
+**今天先用 5 分钟。** 找一张旧照片，问一句“拍照那天，站在镜头后面的是谁？”
+
+**换条路。** 不能再问本人时，可以找亲友补一段记忆，标明哪些细节还不确定。
+
+**问问经历过的人。** 你最后悔没来得及问的一件小事，或者最庆幸问过的一句话是什么？
+
+[对照读三种选择](../stories/W085.md)
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W085)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW085%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW085%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW085%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[和家人谈钱，先谈意愿](../book/03-money.md#w057)　[留一张找得到的家庭清单](../book/03-money.md#w060)
+
+[世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
+
+原题《父母深度陪伴倒计时》 · 参考 30–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W085) · [返回目录](README.md)
+
+---
+
+<a id="w086"></a>
+
+## W086　要不要和家里重新靠近
+
+> 每次回家前都紧张，回去后又觉得自己不够体谅。
+
+**再等等会怎样？** 把原谅设为唯一结局，可能让你继续留在不安全的关系里。
+
+**今天先用 10 分钟。** 写下下一次联系可接受的时长、话题和离开的方式。
+
+**换条路。** 保持距离也可以。找能尊重你决定的人商量，优先保障安全。
+
+**问问经历过的人。** 你是怎么找到一个既有来往又能保护自己的距离的？
+
+[对照读三种选择](../stories/W086.md)
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W086)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW086%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW086%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW086%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[想不想生，什么时候谈](../book/04-health.md#w066)　[决定一起生活之前](../book/05-family.md#w082)
+
+[世界卫生组织《压力下如何自助》](https://www.who.int/publications/i/item/9789240003927)
+
+原题《原生家庭和解期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W086) · [返回目录](README.md)
+
+---
+
+<a id="w087"></a>
+
+## W087　家人生病前，谁来替他问清楚
+
+> 治疗、陪诊和家属沟通开始集中在一个人身上。
+
+**再等等会怎样？** 本人意愿没人问过，关键时刻亲属可能只能凭自己的理解猜。
+
+**今天先用 15 分钟。** 征得本人同意后，问他希望谁在场、有哪些问题想跟医疗团队谈。
+
+**换条路。** 事情已发生就请团队解释现有选择和当地程序，把本人意见单独记录。
+
+**问问经历过的人。** 哪一项早一点分好的工，让你在最忙的时候有空陪着对方？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W087)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW087%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW087%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW087%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[和家人谈钱，先谈意愿](../book/03-money.md#w057)　[家里突然需要一笔医疗费](../book/03-money.md#w058)
+
+[世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
+
+原题《父母临终关怀预备期》 · 参考 45–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W087) · [返回目录](README.md)
+
+---
+
+<a id="w088"></a>
+
+## W088　一个人生活的支持网
+
+> 生活很自在，但一想到搬家、生病或紧急情况就有点心虚。
+
+**再等等会怎样？** 为了赶进度仓促进入关系，未必能补上实际需要的支持。
+
+**今天先用 10 分钟。** 列出三种情境，分别写下可以求助的人或正规服务。
+
+**换条路。** 从一项互助约定开始，先征得对方同意，再建立备用方案。
+
+**问问经历过的人。** 一个人住以后，你最想提前安排好的是什么？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W088)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW088%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW088%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW088%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[从家里拿回一次选择](../book/01-learning.md#w006)　[不婚、不育，还是暂时没想好](../book/05-family.md#w106)
+
+[美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
+
+原题《高质量单身增值期》 · 参考 22–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W088) · [返回目录](README.md)
+
+---
+
+<a id="w089"></a>
+
+## W089　两边父母都想帮忙
+
+> 长辈提供支持，也开始替小家庭决定作息、花费或育儿方式。
+
+**再等等会怎样？** 没说清哪些忙需要、哪些事自己定，善意也可能变成长期摩擦。
+
+**今天先用 15 分钟。** 先和伴侣各写一项欢迎的帮助与一项保留的决定，再讨论怎么表达。
+
+**换条路。** 选一个具体场景试行新分工，不必在一次谈话里清算多年旧账。
+
+**问问经历过的人。** 哪一条很小的家规，减少了两代人之间的争执？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W089)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW089%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW089%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW089%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[想不想生，什么时候谈](../book/04-health.md#w066)　[决定一起生活之前](../book/05-family.md#w082)
+
+原题《婆媳/翁婿边界建立期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W089) · [返回目录](README.md)
+
+---
+
+<a id="w090"></a>
+
+## W090　家里再多一个孩子之前
+
+> 正在讨论再要一个孩子，照护安排里反复出现“到时再说”。
+
+**再等等会怎样？** 默认某个人会一直有空，可能压缩现有孩子和照护者的时间。
+
+**今天先用 15 分钟。** 在一周时间表里模拟一次接送冲突和一次孩子生病，写出谁能接手。
+
+**换条路。** 孩子已经到来就先解决最辛苦的一段时间，再改其他安排。
+
+**问问经历过的人。** 哪一个原本没被算进去的人，后来承担了最多的工作？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W090)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW090%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW090%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW090%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[想不想生，什么时候谈](../book/04-health.md#w066)　[不婚、不育，还是暂时没想好](../book/05-family.md#w106)
+
+[世界卫生组织《不孕不育症》](https://www.who.int/zh/news-room/fact-sheets/detail/infertility)
+
+原题《多胎家庭重塑期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W090) · [返回目录](README.md)
+
+---
+
+<a id="w091"></a>
+
+## W091　孩子离家后的第一个月
+
+> 接送和准备饭菜突然少了，晚上不知道该怎么过。
+
+**再等等会怎样？** 把空出来的时间全部用来追问孩子，彼此都可能更不自在。
+
+**今天先用 10 分钟。** 和孩子约一个彼此舒服的联系方式，再给自己留一个固定活动。
+
+**换条路。** 如果已经很少联系，就用一条无需立即回复的问候重新试起。
+
+**问问经历过的人。** 孩子离开后，你重新拾起了哪件属于自己的事？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W091)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW091%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW091%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW091%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[提前试过一个退休周三](../book/02-work.md#w040)　[离开工资以后靠什么生活](../book/03-money.md#w051)
+
+[世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
+
+原题《空巢期心理重建期》 · 参考 50–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W091) · [返回目录](README.md)
+
+---
+
+<a id="w092"></a>
+
+## W092　一段共同生活结束后
+
+> 分开或失去伴侣后，日常事务和一大堆情绪同时涌来。
+
+**再等等会怎样？** 急着一次处理所有物品和安排，可能做出暂时难以承受的决定。
+
+**今天先用 10 分钟。** 只分出今天必须做的一件事和可以请人陪着做的一件事。
+
+**换条路。** 允许自己反复。重要手续单独核对，需要时找专业支持。
+
+**问问经历过的人。** 在你最难的那周，别人做过哪件不打扰却有用的事？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W092)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW092%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW092%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW092%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[一段关系里能不能说“不”](../book/05-family.md#w081)　[从家里拿回一次选择](../book/01-learning.md#w006)
+
+[世界卫生组织《精神卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
+
+原题《中年离异/丧偶重建期》 · 参考 40–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W092) · [返回目录](README.md)
+
+---
+
+<a id="w093"></a>
+
+## W093　交一个年龄不同的朋友
+
+> 身边人的作息、工作和看法越来越像。
+
+**再等等会怎样？** 同一种生活经验很难回答突然出现的新问题。
+
+**今天先用 10 分钟。** 选一个有共同兴趣的公开活动，准备一个愿意向别人请教的具体问题。
+
+**换条路。** 先从互相展示一次做法开始，不必急着承担老师或学生的角色。
+
+**问问经历过的人。** 一位与你年龄相差很大的朋友，改变过你什么看法？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W093)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW093%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW093%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW093%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[提前试过一个退休周三](../book/02-work.md#w040)　[离开工资以后靠什么生活](../book/03-money.md#w051)
+
+原题《忘年交拓展期》 · 参考 35–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W093) · [返回目录](README.md)
+
+---
+
+<a id="w094"></a>
+
+## W094　把家里的故事留下来
+
+> 搬家或整理旧物时，只有一位亲人还知道物件的来历。
+
+**再等等会怎样？** 没有说明的照片和物品，换到下一代手里常常失去上下文。
+
+**今天先用 15 分钟。** 征得同意后，给一件旧物写下一个人、一件事和一个大概年份。
+
+**换条路。** 知道多少记多少，把猜测和亲历分开，未经同意不公开影像。
+
+**问问经历过的人。** 如果家里只能给一件旧物写说明，你会选哪件？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W094)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW094%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW094%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW094%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[和家人谈钱，先谈意愿](../book/03-money.md#w057)　[留一张找得到的家庭清单](../book/03-money.md#w060)
+
+原题《家族文化传承期》 · 参考 45–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W094) · [返回目录](README.md)
+
+---
+
+<a id="w095"></a>
+
+## W095　祖辈来帮忙，怎样分工
+
+> 临时帮几天慢慢变成天天都要到场。
+
+**再等等会怎样？** 把亲情当作默认排班，可能忽略祖辈的身体和个人计划。
+
+**今天先用 15 分钟。** 让每个人先填出自己不能帮忙的时间，再一起找缺口。
+
+**换条路。** 从本周安排一次确定的休息或替班开始，约好随时可以重新讨论。
+
+**问问经历过的人。** 哪一次说出“今天我真的没空”，让全家改了安排？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W095)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW095%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW095%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW095%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[关注骨骼健康，先核对需要](../book/04-health.md#w075)　[成年后还要不要评估牙齿](../book/04-health.md#w061)
+
+[世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
+
+原题《隔代亲情建立期》 · 参考 55–75 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W095) · [返回目录](README.md)
+
+---
+
+<a id="w096"></a>
+
+## W096　家人之间的费用和财产
+
+> 有人出钱、有人出力，几个月后各自记得的账不一样。
+
+**再等等会怎样？** 把照护付出和财产归属混在一起，容易让分歧越来越难核实。
+
+**今天先用 15 分钟。** 分别记一页已发生费用和待讨论事项，仅在有权参与的人之间核对。
+
+**换条路。** 保留原始记录。有争议时先咨询当地合资格专业人士，别凭群聊作结论。
+
+**问问经历过的人。** 当时如果只留下一份记录，哪一份最能减少误会？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W096)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW096%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW096%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW096%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[腾出家里的空间](../book/01-learning.md#w015)　[第一套房要不要现在买](../book/03-money.md#w043)
+
+原题《兄弟姐妹财产分割期》 · 参考 40–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W096) · [返回目录](README.md)
+
+---
+
+<a id="w097"></a>
+
+## W097　晚年两个人怎样相互照应
+
+> 平日里一个人管账、一个人负责联络，彼此都不熟悉另一半的事。
+
+**再等等会怎样？** 一方暂时无法处理日常事务，另一方就可能一时接不上。
+
+**今天先用 10 分钟。** 各自带对方走一遍日常流程，只说明正规渠道和求助方式。
+
+**换条路。** 两个人都吃力时，把一件事交给商量好的亲友或正规服务。
+
+**问问经历过的人。** 你替伴侣做了一次平常的事后，才明白了什么？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W097)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW097%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW097%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW097%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[谈一件总以为来得及的事](../book/01-learning.md#w018)　[被催着马上转账的那几分钟](../book/03-money.md#w056)
+
+[世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
+
+原题《晚年伴侣相依期》 · 参考 65–85 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W097) · [返回目录](README.md)
+
+---
+
+<a id="w098"></a>
+
+## W098　迎接一只宠物之前
+
+> 很想带它回家，却还不知道加班、出差或搬家时怎样照顾。
+
+**再等等会怎样？** 临时找不到照护人，会把人和动物都放进难处。
+
+**今天先用 15 分钟。** 为一次三天不在家做份照护预案，问清接手人的意愿和费用。
+
+**换条路。** 已经养了就先补一个备用联系人和常用动物医院的资料。
+
+**问问经历过的人。** 养宠物以后，哪个普通工作日和你想的完全不同？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W098)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW098%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW098%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW098%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[腾出家里的空间](../book/01-learning.md#w015)　[把家里的账合到一页](../book/03-money.md#w059)
+
+原题《宠物情感寄托期》 · 参考 20–80 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W098) · [返回目录](README.md)
+
+---
+
+<a id="w099"></a>
+
+## W099　年纪大了，一个人怎么安排
+
+> 独自生活很久，开始担心有一天没人知道自己需要帮助。
+
+**再等等会怎样？** 关键时候才去寻找支持，选择可能比平常更少。
+
+**今天先用 15 分钟。** 查清一个附近的社区服务入口，和信任的人商量一种报平安方式。
+
+**换条路。** 原有联系断了，可以从固定地点的一项日常活动重新认识身边人。
+
+**问问经历过的人。** 你最希望保留哪一部分独立，也愿意接受哪一项帮忙？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W099)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW099%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW099%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW099%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[谈一件总以为来得及的事](../book/01-learning.md#w018)　[提前试过一个退休周三](../book/02-work.md#w040)
+
+[世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
+
+原题《孤独终老心理建设期》 · 参考 60–90 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W099) · [返回目录](README.md)
+
+---
+
+<a id="w105"></a>
+
+## W105　为一段感情放弃多少合适
+
+> 搬城、辞职或中断学业的决定，全指望另一人兑现承诺。
+
+**再等等会怎样？** 一项难撤回的改变，可能让自己同时失去收入、住所和支持。
+
+**今天先用 15 分钟。** 写出如果计划下月改变，你会住哪里、联系谁、靠什么生活。
+
+**换条路。** 已经搬去也能重建联系人和独立资源。遇到控制或威胁优先考虑安全。
+
+**问问经历过的人。** 哪一项你曾经以为必须牺牲的东西，后来发现可以商量？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W105)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW105%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW105%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW105%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[从家里拿回一次选择](../book/01-learning.md#w006)　[一段关系里能不能说“不”](../book/05-family.md#w081)
+
+原题《恋爱脑戒断窗口》 · 参考 18–32 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W105) · [返回目录](README.md)
+
+---
+
+<a id="w106"></a>
+
+## W106　不婚、不育，还是暂时没想好
+
+> 面对反复催问，你快分不清自己想要什么和别人期待什么。
+
+**再等等会怎样？** 为了让争论停下来而许下承诺，之后可能更难诚实地改变想法。
+
+**今天先用 10 分钟。** 把婚姻、养育、陪伴三个问题分开，各写下现在的答案和可以再谈的时间。
+
+**换条路。** 过去答应过也可以重新沟通。意愿不同就讨论边界，别把说服当作唯一目标。
+
+**问问经历过的人。** 哪一次你终于能把自己的答案说完整？别人怎么回应？
+
+[看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W106)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW106%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW106%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW106%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
+
+也可以看看　[想不想生，什么时候谈](../book/04-health.md#w066)　[家里再多一个孩子之前](../book/05-family.md#w090)
+
+[世界卫生组织《不孕不育症》](https://www.who.int/zh/news-room/fact-sheets/detail/infertility)
+
+原题《不婚不育选择窗口》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W106) · [返回目录](README.md)
+
+[项目首页](../README.md)　[按处境找](../book/README.md)　[按年龄找](../book/age.md)　[故事广场](../stories/README.md)
