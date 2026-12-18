@@ -1,0 +1,217 @@
+[
+  {
+    "title": "压力下如何自助",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/publications/i/item/9789240003927",
+    "scope": "情绪练习的延伸读物，含简体中文版。",
+    "windows": [
+      "W007",
+      "W019",
+      "W078",
+      "W086",
+      "W104",
+      "W108"
+    ]
+  },
+  {
+    "title": "精神卫生",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response",
+    "scope": "心理健康的背景与支持渠道。",
+    "windows": [
+      "W007",
+      "W064",
+      "W069",
+      "W078",
+      "W092"
+    ]
+  },
+  {
+    "title": "更年期",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/menopause",
+    "scope": "了解更年期的个体差异及可获得的支持。",
+    "windows": [
+      "W068",
+      "W076"
+    ]
+  },
+  {
+    "title": "不孕不育症",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/infertility",
+    "scope": "了解不同成因和就医背景，不能据此预测个人结果。",
+    "windows": [
+      "W066",
+      "W090",
+      "W106"
+    ]
+  },
+  {
+    "title": "身体活动",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity",
+    "scope": "查阅不同年龄及人群的一般活动建议。",
+    "windows": [
+      "W069",
+      "W070",
+      "W074",
+      "W075",
+      "W080"
+    ]
+  },
+  {
+    "title": "口腔卫生",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/oral-health",
+    "scope": "口腔健康背景，具体诊疗由口腔专业人员评估。",
+    "windows": [
+      "W061"
+    ]
+  },
+  {
+    "title": "视力损害和盲症",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/blindness-and-visual-impairment",
+    "scope": "了解视力问题和眼保健服务。",
+    "windows": [
+      "W062",
+      "W079"
+    ]
+  },
+  {
+    "title": "耳聋和听力损失",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+    "scope": "听力保健及支持措施。",
+    "windows": [
+      "W079"
+    ]
+  },
+  {
+    "title": "腰痛",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/low-back-pain",
+    "scope": "了解腰痛对生活的影响和个体化照护。",
+    "windows": [
+      "W065",
+      "W072"
+    ]
+  },
+  {
+    "title": "心血管疾病",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)",
+    "scope": "理解风险因素和需要及时就医的症状。",
+    "windows": [
+      "W067"
+    ]
+  },
+  {
+    "title": "老龄化与健康",
+    "org": "世界卫生组织",
+    "url": "https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health",
+    "scope": "了解个体差异、环境和照护。",
+    "windows": [
+      "W040",
+      "W070",
+      "W077",
+      "W085",
+      "W087",
+      "W091",
+      "W095",
+      "W097",
+      "W099"
+    ]
+  },
+  {
+    "title": "建立应急储备",
+    "org": "美国消费者金融保护局",
+    "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+    "scope": "美国背景的预算练习，具体产品与制度并不通用。",
+    "windows": [
+      "W021",
+      "W036",
+      "W041",
+      "W043",
+      "W044",
+      "W047",
+      "W051",
+      "W053",
+      "W058",
+      "W059",
+      "W088",
+      "W103"
+    ]
+  },
+  {
+    "title": "如何识别骗局",
+    "org": "美国联邦贸易委员会",
+    "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+    "scope": "识别催促付款和冒充身份等手法。求助请走所在地官方渠道。",
+    "windows": [
+      "W010",
+      "W049",
+      "W055",
+      "W056"
+    ]
+  },
+  {
+    "title": "2026 年度中央机关招考公告",
+    "org": "北京市人民政府转载",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202510/t20251015_4224742.html",
+    "scope": "一份往届示例，演示如何找资格、时间和职位表。请另查本人报考当期公告。",
+    "windows": [
+      "W100",
+      "W101"
+    ]
+  },
+  {
+    "title": "纳税服务平台介绍",
+    "org": "国家税务总局广东省税务局",
+    "url": "https://guangdong.chinatax.gov.cn/gdsw/qysw_tzgg/2019-06/28/content_b56f4d0bde9c4ca1980efcd11781ee67.shtml",
+    "scope": "中国大陆税务咨询入口背景，请以属地最新办理要求为准。",
+    "windows": [
+      "W025",
+      "W035",
+      "W037",
+      "W052"
+    ]
+  },
+  {
+    "title": "招聘专项行动",
+    "org": "中国就业网",
+    "url": "https://chinajob.mohrss.gov.cn/c/2026-10-08/614816.shtml",
+    "scope": "一则公开招聘活动示例。实际岗位、期限和资格以最新信息为准。",
+    "windows": [
+      "W004",
+      "W022",
+      "W028",
+      "W036",
+      "W038",
+      "W101",
+      "W102"
+    ]
+  },
+  {
+    "title": "创建 Issue",
+    "org": "GitHub Docs",
+    "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue",
+    "scope": "投稿需先登录并在 GitHub 确认提交。",
+    "windows": []
+  },
+  {
+    "title": "举报滥用或垃圾信息",
+    "org": "GitHub Docs",
+    "url": "https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam",
+    "scope": "在原帖或评论的菜单中举报。",
+    "windows": []
+  },
+  {
+    "title": "屏蔽用户",
+    "org": "GitHub Docs",
+    "url": "https://docs.github.com/en/communities/maintaining-your-safety-on-github/blocking-a-user-from-your-personal-account",
+    "scope": "站内屏蔽与本机隐藏分别管理。",
+    "windows": []
+  }
+]
