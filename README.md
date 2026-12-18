@@ -4,6 +4,12 @@
 
 [**查我的窗口 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**看别人怎么选**](stories/README.md)　·　[**写下我的经历**](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2)　·　[English](README.en.md)
 
+**亲历征集 01　转岗前，哪一句话让你改了主意？**
+
+[带走三句可以问主管的话](https://pkuhanchao-lgtm.github.io/LifeWindows/transfer.html)　·　[在置顶帖回一句](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/2)　·　[读三种选择（虚构示范）](stories/W022.md)
+
+转了，去了才发现什么？没转，后来怎么样了？还在想，最缺哪条信息？成年人登录 GitHub 即可公开回复，账号会显示。请隐去人名、单位和联系方式。
+
 [![人生窗口期，一扇打开的窗，海边两条路](assets/cover.jpg)](https://pkuhanchao-lgtm.github.io/LifeWindows/)
 
 选年龄、性别（可略）和一到三种处境。从 **108 个窗口** 里，先看跟你有关的三件事。每件事都回答四个问题。为什么是现在？再等等会怎样？今天能试哪一步？已经错过，还能怎么办？
@@ -24,7 +30,7 @@
 
 **你最庆幸及时问过谁一句什么话？** [写下那一刻](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/1)　·　[听听读者的回答](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue+in%3Atitle+W085)
 
-**正在讨论**　[转岗只给三天答复，你会先问主管哪句话？](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/2) 这是一道编辑设计的虚构选择题。可以直接留下你会怎么问，也可以到[自由讨论区](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions)聊另一个选择。
+有别的选择想聊？欢迎到[自由讨论区](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions)开一场新讨论。
 
 ## 你最近在想哪件事？
 
