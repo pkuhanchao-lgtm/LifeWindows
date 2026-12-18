@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#103c3b">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'sha256-s+V3/Lxop0/qbM7eURjwKvmanxTsWfYLEEYTbTbHcL8='; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'sha256-olOo6a+YXg+DhvwwoTZJBAqdk+ca8VbSd9BKSbQ6LIc='; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>转岗只给三天，先问清哪件事？ · 人生窗口期</title>
 <meta name="description" content="担心太晚下班、工作和想象不同，还是转过去回不来？三句可以直接问主管的话。也听听当时选择留下的人，后来怎么样了。">
 <link rel="canonical" href="https://pkuhanchao-lgtm.github.io/LifeWindows/transfer.html">
@@ -13,9 +13,12 @@
 <meta property="og:title" content="转岗只给三天，先问清哪件事？">
 <meta property="og:description" content="带走三句能问出口的话，留下一句只有你知道的后来。">
 <meta property="og:url" content="https://pkuhanchao-lgtm.github.io/LifeWindows/transfer.html">
-<meta property="og:image" content="https://pkuhanchao-lgtm.github.io/LifeWindows/assets/cover.jpg">
-<meta property="og:image:alt" content="一扇窗外，海边的两条路。">
+<meta property="og:image" content="https://pkuhanchao-lgtm.github.io/LifeWindows/transfer-preview.png">
+<meta property="og:image:alt" content="转岗只给三天，先问哪一句？下班时间、工作内容、试岗的退路。">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#103c3b;--paper:#fcf8ef;--sand:#ecdcc4;--rust:#a0391d;--t:#456360;--orange:#ff804d;--gold:#ffd698;--rule:#d7d6c9}
@@ -61,7 +64,8 @@ h2{font-size:29px;line-height:1.35}
 .words p:last-child{margin-bottom:0}
 .response .btn{background:var(--ink);color:var(--paper);margin:17px 0 11px;padding:14px 22px;border:0}
 .response small{display:block;color:var(--t);max-width:30em;font-size:14px}
-.tools{justify-content:flex-start;gap:22px}
+.tools{justify-content:flex-start;gap:0 23px;margin-top:5px}
+.tools a,.flyer{font-size:15px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
 .tools button{min-height:44px;font-size:15px;text-decoration:underline;text-underline-offset:4px}
 footer{padding:24px 0 36px;color:var(--t)}
 footer .links{display:flex;flex-wrap:wrap;gap:10px 23px}
@@ -87,7 +91,7 @@ h2{font-size:24px}
 .quote{font-size:22px;margin-bottom:10px}
 .sub{font-size:15px}
 .response{grid-template-columns:1fr;gap:16px;padding:28px 0}
-.response .invite{display:contents}
+.response .invite{display:contents}.response .flyer{margin-top:-12px;justify-self:start}
 .words{grid-row:4;margin:3px 0}
 .response h2,.response p{margin:0}
 .response .btn{margin:0;justify-self:start}
@@ -108,7 +112,7 @@ nav a{font-size:13px}
 body{color:#152f2e;font-size:11pt;background:#fff}
 #page{padding:0}
 header{padding:0 0 8pt}
-#scene,nav,.choice,.btn,.tools,#note,footer,.response small{display:none!important}
+#scene,nav,.choice,.btn,.tools,.flyer,#note,footer,.response small{display:none!important}
 .hero{padding:10pt 0;display:block}
 h1,.response h2,h2{font-size:17pt;margin:2pt 0}
 h1 br{display:none}
@@ -173,7 +177,12 @@ h1 br{display:none}
 <blockquote class="quote">能不能先跟一个小项目，两周后再一起定？如果不合适，我原来的岗位还留着吗？</blockquote>
 <div class="row"><p class="sub">如果可以试做，和两边负责人确认试多久、原来的工作交给谁、到期找谁谈。如果不能，想清楚自己能承担的代价。</p></div></article>
 </div>
-<div class="actions tools" hidden><button id="print" type="button">打印全部三问</button><button id="share" type="button">复制这页的链接</button></div>
+<div class="actions tools">
+<a href="./transfer-card.png" download="人生窗口期-转岗三问.png">保存三问海报</a>
+<button id="send" type="button" hidden>分享给朋友</button>
+<button id="share" type="button" hidden>复制这页的链接</button>
+<button id="print" type="button" hidden>打印全部三问</button>
+</div>
 <p id="note" role="status"></p>
 </section>
 <section id="reply" class="response" aria-labelledby="why">
@@ -183,6 +192,7 @@ h1 br{display:none}
 <p>哪件事让你改了主意？答应过、拒绝过，或者还在犹豫，都可以只说一句。一个月后，欢迎回来补一句「后来」。</p>
 <a class="btn" href="https://github.com/pkuhanchao-lgtm/LifeWindows/issues/2">去 GitHub 原帖回一句 ↗</a>
 <small>公开互动限成年人。回复需要登录，账号和内容可被搜索。请略去人名、单位、联系方式和能识别他人的细节。</small>
+<a class="flyer" download="人生窗口期-转岗亲历征集.png" href="./transfer-story.png">保存亲历征集海报</a>
 </div>
 <div class="words">
 <b>转了</b><p>答应前我问了＿＿＿。去了才发现＿＿＿。</p>
@@ -229,7 +239,20 @@ document.querySelector('#share').addEventListener('click', () => copy(link,
 document.querySelector('#print').addEventListener('click', () => window.print());
 show(0);
 choices.hidden = false;
-document.querySelector('.tools').hidden = false;
+document.querySelector('#print').hidden = false;
+document.querySelector('#share').hidden = false;
+const send = document.querySelector('#send');
+if (typeof navigator.share === 'function') {
+  send.hidden = false;
+  send.addEventListener('click', async () => {
+    note.textContent = '';
+    try {
+      await navigator.share({title:document.title,text:'转岗只给三天，先问哪一句？',url:link});
+    } catch (e) {
+      if (e.name !== 'AbortError') note.textContent = '分享未完成。也可以复制链接，或保存三问海报。';
+    }
+  });
+}
 </script>
 </body>
 </html>
