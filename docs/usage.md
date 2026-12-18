@@ -3,11 +3,11 @@
 ## 想直接用
 
 - [在线版](https://pkuhanchao-lgtm.github.io/LifeWindows/)支持手机和电脑。第一次查询默认显示 28 岁，请改为自己想看的年龄。输入一到三种处境，再看建议先做的事。点开任何窗口，就能继续到故事、目标、复盘和补救。
-- [离线版](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.html)是单独一个 HTML 文件。保存到本机后用支持 JavaScript 的浏览器打开。如果预览器只显示源代码，请下载后再打开。手机的文件预览可能限制脚本或持久保存，建议使用在线版并按需添加至主屏幕。
+- [离线互动版 ZIP](https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip)解压后只有一个 `LifeWindows.html`。把它保存在固定位置，用支持 JavaScript 的浏览器打开。手机的文件预览可能限制脚本或持久保存，建议使用在线版并按需添加至主屏幕。
 - [PDF 手册](../downloads/LifeWindows.pdf)适合打印。第 3 页按处境选题，第 4 页挑故事，第 79–80 页是空白练习。篇名、目录和页脚均可点。第 81–82 页有核查资料。
 - [EPUB 电子书](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.epub)适合在电子书阅读器中调字号。将文件导入支持 EPUB 3 的应用，从目录选处境。
 - [108 张 Anki 文本卡](../downloads/LifeWindows.tsv)用 UTF-8 保存。选择下载原文件，在桌面版 Anki 里导入，以制表符分隔，三列分别映射为正面、背面和标签。每一张的正面写信号，背面有起步、补救和链接。
-- 仓库本身也可直接读。[按年龄](../book/age.md)、[按处境](../book/README.md)、[按故事](../stories/README.md)都能开始。读者的真实经历在 [Issues](https://github.com/pkuhanchao-lgtm/LifeWindows/issues)，没有打包进离线文件。
+- 仓库本身也可直接读。[按年龄](../book/age.md)、[按处境](../book/README.md)、[按故事](../stories/README.md)都能开始。[Issues](https://github.com/pkuhanchao-lgtm/LifeWindows/issues) 收录带窗口编号的公开投稿和编辑提问。手机上点“筛选”可以切换排序、来源、栏目、年龄和视角。点“加载公开投稿”后才会联网获取这些内容。[自由讨论区](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions)用于交流与问答，不会自动收录到故事广场。
 
 ## 把记录带走
 
