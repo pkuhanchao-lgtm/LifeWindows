@@ -2,6 +2,8 @@
 """Build the website and portable reader from authorable files. Python 3.10+, no third-party packages."""
 import base64, hashlib, json, re, sys
 from pathlib import Path
+from io import BytesIO
+from zipfile import ZipFile, ZipInfo, ZIP_STORED
 import os
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,6 +68,16 @@ def build_site():
     site,offline=secure(site),secure(offline)
     write('index.html',site)
     write('downloads/LifeWindows.html',offline)
+    # A raw HTML link can show source text in browsers. Ship the same file in a
+    # deterministic one-file archive so the offline reader has a download target.
+    package=BytesIO()
+    entry=ZipInfo('LifeWindows.html',(2026,12,18,0,0,0))
+    entry.create_system=3
+    entry.external_attr=0o100644 << 16
+    entry.compress_type=ZIP_STORED
+    with ZipFile(package,'w') as z:
+        z.writestr(entry,offline.encode('utf-8'))
+    write('downloads/LifeWindows-offline.zip',package.getvalue())
     rev=hashlib.sha256((offline+site+read('app/sw.template.js')+read('manifest.webmanifest')+read('assets/icon.svg')).encode()).hexdigest()[:16]
     write('sw.js',read('app/sw.template.js').replace('@@REV@@',rev))
 
