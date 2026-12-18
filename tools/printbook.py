@@ -228,6 +228,7 @@ def window_item(w,y):
     x=button(edge+7,y+304,'打开互动版',WEB+'#'+k)
     x=button(x,y+304,'去读投稿',WEB+'#stories/'+k)
     x=button(x,y+304,'记录两种选择','decide')
+    x=button(x,y+304,'帮这条挑错',WEB+'#review/'+k)
     if k in groups:button(x,y+304,'三篇同题故事    '+str(pages['s'+k])+' 页','s'+k,10,rust)
     else:button(x,y+304,'写一篇经历',WEB+'#write/'+k+'/2')
 for area,ws in W_BY_GROUP.items():

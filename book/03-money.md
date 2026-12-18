@@ -32,7 +32,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《人生第一个10万积累》 · 参考 22–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W041) · [返回目录](README.md)
+原题《人生第一个10万积累》 · 参考 22–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W041) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W041) · [返回目录](README.md)
 
 ---
 
@@ -54,7 +54,7 @@
 
 也可以看看　[腾出家里的空间](../book/01-learning.md#w015)　[第一笔能让自己喘口气的储备](../book/03-money.md#w041)
 
-原题《消费观重塑期》 · 参考 20–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W042) · [返回目录](README.md)
+原题《消费观重塑期》 · 参考 20–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W042) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W042) · [返回目录](README.md)
 
 ---
 
@@ -80,7 +80,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《首套房产上车窗口》 · 参考 28–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W043) · [返回目录](README.md)
+原题《首套房产上车窗口》 · 参考 28–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W043) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W043) · [返回目录](README.md)
 
 ---
 
@@ -104,7 +104,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《资产抗风险配置期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W044) · [返回目录](README.md)
+原题《资产抗风险配置期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W044) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W044) · [返回目录](README.md)
 
 ---
 
@@ -126,7 +126,7 @@
 
 也可以看看　[在转发或签字前核实](../book/01-learning.md#w010)　[第一笔副业订单](../book/02-work.md#w025)
 
-原题《复利雪球启动期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W045) · [返回目录](README.md)
+原题《复利雪球启动期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W045) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W045) · [返回目录](README.md)
 
 ---
 
@@ -148,7 +148,7 @@
 
 也可以看看　[第一笔副业订单](../book/02-work.md#w025)　[把经验变成咨询服务](../book/02-work.md#w035)
 
-原题《睡后收入构建期》 · 参考 28–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W046) · [返回目录](README.md)
+原题《睡后收入构建期》 · 参考 28–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W046) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W046) · [返回目录](README.md)
 
 ---
 
@@ -172,7 +172,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《负债杠杆清理期》 · 参考 35–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W047) · [返回目录](README.md)
+原题《负债杠杆清理期》 · 参考 35–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W047) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W047) · [返回目录](README.md)
 
 ---
 
@@ -194,7 +194,7 @@
 
 也可以看看　[在转发或签字前核实](../book/01-learning.md#w010)　[给选择留一条退路](../book/01-learning.md#w014)
 
-原题《第一桶金(100万)突破期》 · 参考 28–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W048) · [返回目录](README.md)
+原题《第一桶金(100万)突破期》 · 参考 28–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W048) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W048) · [返回目录](README.md)
 
 ---
 
@@ -218,7 +218,7 @@
 
 [美国联邦贸易委员会《如何识别骗局》](https://consumer.ftc.gov/articles/how-avoid-scam)
 
-原题《高杠杆风险剥离期》 · 参考 35–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W049) · [返回目录](README.md)
+原题《高杠杆风险剥离期》 · 参考 35–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W049) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W049) · [返回目录](README.md)
 
 ---
 
@@ -240,7 +240,7 @@
 
 也可以看看　[给选择留一条退路](../book/01-learning.md#w014)　[看清长期积累里的假设](../book/03-money.md#w045)
 
-原题《全球资产配置启蒙期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W050) · [返回目录](README.md)
+原题《全球资产配置启蒙期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W050) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W050) · [返回目录](README.md)
 
 ---
 
@@ -264,7 +264,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《被动收入覆盖支出期》 · 参考 40–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W051) · [返回目录](README.md)
+原题《被动收入覆盖支出期》 · 参考 40–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W051) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W051) · [返回目录](README.md)
 
 ---
 
@@ -288,7 +288,7 @@
 
 [国家税务总局广东省税务局《纳税服务平台介绍》](https://guangdong.chinatax.gov.cn/gdsw/qysw_tzgg/2019-06/28/content_b56f4d0bde9c4ca1980efcd11781ee67.shtml)
 
-原题《税务筹划与合规期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W052) · [返回目录](README.md)
+原题《税务筹划与合规期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W052) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W052) · [返回目录](README.md)
 
 ---
 
@@ -312,7 +312,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《大额消费降级适应期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W053) · [返回目录](README.md)
+原题《大额消费降级适应期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W053) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W053) · [返回目录](README.md)
 
 ---
 
@@ -334,7 +334,7 @@
 
 也可以看看　[看清长期积累里的假设](../book/03-money.md#w045)　[有多少收入真的不用你盯](../book/03-money.md#w046)
 
-原题《养老金/信托设立期》 · 参考 45–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W054) · [返回目录](README.md)
+原题《养老金/信托设立期》 · 参考 45–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W054) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W054) · [返回目录](README.md)
 
 ---
 
@@ -358,7 +358,7 @@
 
 [美国联邦贸易委员会《如何识别骗局》](https://consumer.ftc.gov/articles/how-avoid-scam)
 
-原题《数字资产布局期》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W055) · [返回目录](README.md)
+原题《数字资产布局期》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W055) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W055) · [返回目录](README.md)
 
 ---
 
@@ -382,7 +382,7 @@
 
 [美国联邦贸易委员会《如何识别骗局》](https://consumer.ftc.gov/articles/how-avoid-scam)
 
-原题《防诈骗/防收割警惕期》 · 参考 45–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W056) · [返回目录](README.md)
+原题《防诈骗/防收割警惕期》 · 参考 45–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W056) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W056) · [返回目录](README.md)
 
 ---
 
@@ -404,7 +404,7 @@
 
 也可以看看　[留一张找得到的家庭清单](../book/03-money.md#w060)　[把家里的故事留下来](../book/05-family.md#w094)
 
-原题《财富传承心理建设期》 · 参考 55–70 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W057) · [返回目录](README.md)
+原题《财富传承心理建设期》 · 参考 55–70 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W057) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W057) · [返回目录](README.md)
 
 ---
 
@@ -428,7 +428,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《医疗重疾资金储备期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W058) · [返回目录](README.md)
+原题《医疗重疾资金储备期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W058) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W058) · [返回目录](README.md)
 
 ---
 
@@ -452,7 +452,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《极简财务系统建立期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W059) · [返回目录](README.md)
+原题《极简财务系统建立期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W059) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W059) · [返回目录](README.md)
 
 ---
 
@@ -474,7 +474,7 @@
 
 也可以看看　[和家人谈钱，先谈意愿](../book/03-money.md#w057)　[把家里的故事留下来](../book/05-family.md#w094)
 
-原题《家族财富传承规划期》 · 参考 50–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W060) · [返回目录](README.md)
+原题《家族财富传承规划期》 · 参考 50–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W060) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W060) · [返回目录](README.md)
 
 ---
 
@@ -498,6 +498,6 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《房价周期决策窗口》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W103) · [返回目录](README.md)
+原题《房价周期决策窗口》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W103) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W103) · [返回目录](README.md)
 
 [项目首页](../README.md)　[按处境找](../book/README.md)　[按年龄找](../book/age.md)　[故事广场](../stories/README.md)

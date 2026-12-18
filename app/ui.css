@@ -190,6 +190,37 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
 #toast.up{opacity:1;transform:translate(-50%,0)}
 @keyframes breathe{0%,100%{transform:scale(.78)}50%{transform:scale(1)}}
 @keyframes fade{to{height:0;opacity:0;transform:translateY(50px)}}
+/* Reader feedback follows the same quiet type and paper as the guide. */
+.readerInvite{margin-top:24px;background:var(--mint);border:1px solid #cedfd5;border-radius:var(--round);padding:21px var(--space);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.readerInvite h2{margin-top:4px;font-size:clamp(20px,2vw,25px)}
+.readerInvite .flex{gap:17px}
+.readerInvite+.homebase{margin-top:32px}
+.underStep{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px}
+.underStep .textlink{font-size:14px}
+.pickQuote{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(140px,1fr);gap:12px}
+#reviewQuote{background:var(--mint);border-left:4px solid var(--teal);border-radius:3px 12px 12px 3px;padding:17px 21px;font:600 clamp(18px,2vw,22px)/1.7 var(--serif)}
+.review .pill{min-height:41px}
+.review .btn:disabled{color:#47645e;background:#e4eee8;border-color:#d5e3dc;opacity:1}
+.review .chips{gap:8px}
+.review #reviewReply{min-height:96px}
+.reviewSeparate{border-top:1px solid var(--line);padding-top:13px}
+.reviewSeparate .fine,.reviewSeparate .flex{margin-top:8px}
+.revision{background:#fff5e9;border-color:#efddca}
+.revision .eyebrow,.revision del{color:#904427}
+.revision del{font-size:15px;line-height:2.1}
+.revision ins{text-decoration:none;color:#005349;font-weight:620;background:linear-gradient(transparent 68%,#dceadb 68%)}
+@media(max-width:600px){
+ .readerInvite{padding:18px;gap:11px;margin-top:18px}
+ .readerInvite .flex{gap:5px 13px}
+ .readerInvite .btn{min-height:42px;font-size:14px}
+ .pickQuote{grid-template-columns:minmax(0,1fr);gap:9px}
+ .pickQuote .field{gap:4px}
+ #reviewQuote{padding:14px 16px}
+ .review .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .review .flex .btn{padding:10px;font-size:14px;flex:auto;min-height:44px}
+}
+
+
 @media(hover:hover){
  .tile:hover,a.teaser:hover,.btn:not(:disabled):hover,.pill:hover,.phaseTile:hover,.gh:hover,.softbox:hover,.iconbtn:hover,.day:hover{background:#edf5ed;border-color:#6e9d90;color:var(--teal)}
  .btn.primary:hover:not(:disabled),.pill.selected:hover,.day.current:hover{background:#0b4740;color:white}

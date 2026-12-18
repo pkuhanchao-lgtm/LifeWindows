@@ -10,6 +10,8 @@
 
 转了，去了才发现什么？没转，后来怎么样了？还在想，最缺哪条信息？成年人登录 GitHub 即可公开回复，账号会显示。请隐去人名、单位和联系方式。
 
+**读者挑错**　[试写样稿的第一行，15 分钟够吗？](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W022)　·　[只回一句](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4)　·　[投票选下一期](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions/3)　·　[看改了什么](CHANGELOG.md)
+
 [![人生窗口期，一扇打开的窗，海边两条路](assets/cover.jpg)](https://pkuhanchao-lgtm.github.io/LifeWindows/)
 
 选年龄、性别（可略）和一到三种处境。从 **108 个窗口** 里，先看跟你有关的三件事。每件事都回答四个问题。为什么是现在？再等等会怎样？今天能试哪一步？已经错过，还能怎么办？

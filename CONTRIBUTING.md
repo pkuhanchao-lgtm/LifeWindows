@@ -2,6 +2,13 @@
 
 最有价值的投稿，往往是一个别人难以从外面看见的条件。比如“我能接受降薪，是因为那半年不用付房租”。这句话能让读者知道两个人的选择为什么不一样。
 
+## 只想指出一句行不通的话
+
+- 打开任意窗口，点「来挑错」。也可以[直接挑一句](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W022)，选择用时、适用条件、反例或资料问题。愿意写的内容只在当前页暂存。复制之前请隐去身份细节。
+- 一句话可以直接回到[挑错帖](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4)。希望单独跟进，可以在页面下方展开「单独跟进」，打开填写了原句和提问的 GitHub 表单，再粘贴自己的回答。需要成年人登录 GitHub 并自行确认发布。
+- 编辑按「哪一句、少什么条件、如何改」核对。个别反例保留适用条件，事实性纠错优先查原始来源。采纳后在原帖说明并链接[改动记录](CHANGELOG.md)。暂时无法确认的，指出还缺什么材料。未获授权不把读者的故事搬进正文。
+- 想决定下期听谁讲？[投一票](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions/3)，也欢迎留下想追问的一件小事。投票用来选题，故事仍由亲历者自己讲。
+
 ## 第一次讲自己的事
 
 1. 打开[故事广场](https://pkuhanchao-lgtm.github.io/LifeWindows/#stories)或[找一个具体窗口](book/README.md)。没有账号也能先写本机草稿。GitHub 的公开发帖、表情和评论需要 GitHub 账号。

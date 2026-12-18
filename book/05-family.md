@@ -28,7 +28,7 @@
 
 也可以看看　[一段共同生活结束后](../book/05-family.md#w092)　[从家里拿回一次选择](../book/01-learning.md#w006)
 
-原题《亲密关系试错期》 · 参考 18–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W081) · [返回目录](README.md)
+原题《亲密关系试错期》 · 参考 18–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W081) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W081) · [返回目录](README.md)
 
 ---
 
@@ -52,7 +52,7 @@
 
 也可以看看　[想不想生，什么时候谈](../book/04-health.md#w066)　[要不要和家里重新靠近](../book/05-family.md#w086)
 
-原题《核心伴侣筛选期》 · 参考 25–32 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W082) · [返回目录](README.md)
+原题《核心伴侣筛选期》 · 参考 25–32 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W082) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W082) · [返回目录](README.md)
 
 ---
 
@@ -74,7 +74,7 @@
 
 也可以看看　[让 AI 接走一件重复的事](../book/01-learning.md#w003)　[听见圈子外的声音](../book/01-learning.md#w016)
 
-原题《核心人脉结网期》 · 参考 28–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W083) · [返回目录](README.md)
+原题《核心人脉结网期》 · 参考 28–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W083) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W083) · [返回目录](README.md)
 
 ---
 
@@ -98,7 +98,7 @@
 
 也可以看看　[睡觉时间总被谁拿走](../book/04-health.md#w064)　[两边父母都想帮忙](../book/05-family.md#w089)
 
-原题《育儿黄金陪伴期》 · 参考 25–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W084) · [返回目录](README.md)
+原题《育儿黄金陪伴期》 · 参考 25–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W084) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W084) · [返回目录](README.md)
 
 ---
 
@@ -124,7 +124,7 @@
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《父母深度陪伴倒计时》 · 参考 30–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W085) · [返回目录](README.md)
+原题《父母深度陪伴倒计时》 · 参考 30–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W085) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W085) · [返回目录](README.md)
 
 ---
 
@@ -150,7 +150,7 @@
 
 [世界卫生组织《压力下如何自助》](https://www.who.int/publications/i/item/9789240003927)
 
-原题《原生家庭和解期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W086) · [返回目录](README.md)
+原题《原生家庭和解期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W086) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W086) · [返回目录](README.md)
 
 ---
 
@@ -174,7 +174,7 @@
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《父母临终关怀预备期》 · 参考 45–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W087) · [返回目录](README.md)
+原题《父母临终关怀预备期》 · 参考 45–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W087) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W087) · [返回目录](README.md)
 
 ---
 
@@ -198,7 +198,7 @@
 
 [美国消费者金融保护局《建立应急储备》](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/)
 
-原题《高质量单身增值期》 · 参考 22–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W088) · [返回目录](README.md)
+原题《高质量单身增值期》 · 参考 22–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W088) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W088) · [返回目录](README.md)
 
 ---
 
@@ -220,7 +220,7 @@
 
 也可以看看　[想不想生，什么时候谈](../book/04-health.md#w066)　[决定一起生活之前](../book/05-family.md#w082)
 
-原题《婆媳/翁婿边界建立期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W089) · [返回目录](README.md)
+原题《婆媳/翁婿边界建立期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W089) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W089) · [返回目录](README.md)
 
 ---
 
@@ -244,7 +244,7 @@
 
 [世界卫生组织《不孕不育症》](https://www.who.int/zh/news-room/fact-sheets/detail/infertility)
 
-原题《多胎家庭重塑期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W090) · [返回目录](README.md)
+原题《多胎家庭重塑期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W090) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W090) · [返回目录](README.md)
 
 ---
 
@@ -268,7 +268,7 @@
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《空巢期心理重建期》 · 参考 50–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W091) · [返回目录](README.md)
+原题《空巢期心理重建期》 · 参考 50–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W091) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W091) · [返回目录](README.md)
 
 ---
 
@@ -292,7 +292,7 @@
 
 [世界卫生组织《精神卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
 
-原题《中年离异/丧偶重建期》 · 参考 40–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W092) · [返回目录](README.md)
+原题《中年离异/丧偶重建期》 · 参考 40–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W092) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W092) · [返回目录](README.md)
 
 ---
 
@@ -314,7 +314,7 @@
 
 也可以看看　[提前试过一个退休周三](../book/02-work.md#w040)　[离开工资以后靠什么生活](../book/03-money.md#w051)
 
-原题《忘年交拓展期》 · 参考 35–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W093) · [返回目录](README.md)
+原题《忘年交拓展期》 · 参考 35–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W093) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W093) · [返回目录](README.md)
 
 ---
 
@@ -336,7 +336,7 @@
 
 也可以看看　[和家人谈钱，先谈意愿](../book/03-money.md#w057)　[留一张找得到的家庭清单](../book/03-money.md#w060)
 
-原题《家族文化传承期》 · 参考 45–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W094) · [返回目录](README.md)
+原题《家族文化传承期》 · 参考 45–65 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W094) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W094) · [返回目录](README.md)
 
 ---
 
@@ -360,7 +360,7 @@
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《隔代亲情建立期》 · 参考 55–75 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W095) · [返回目录](README.md)
+原题《隔代亲情建立期》 · 参考 55–75 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W095) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W095) · [返回目录](README.md)
 
 ---
 
@@ -382,7 +382,7 @@
 
 也可以看看　[腾出家里的空间](../book/01-learning.md#w015)　[第一套房要不要现在买](../book/03-money.md#w043)
 
-原题《兄弟姐妹财产分割期》 · 参考 40–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W096) · [返回目录](README.md)
+原题《兄弟姐妹财产分割期》 · 参考 40–60 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W096) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W096) · [返回目录](README.md)
 
 ---
 
@@ -406,7 +406,7 @@
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《晚年伴侣相依期》 · 参考 65–85 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W097) · [返回目录](README.md)
+原题《晚年伴侣相依期》 · 参考 65–85 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W097) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W097) · [返回目录](README.md)
 
 ---
 
@@ -428,7 +428,7 @@
 
 也可以看看　[腾出家里的空间](../book/01-learning.md#w015)　[把家里的账合到一页](../book/03-money.md#w059)
 
-原题《宠物情感寄托期》 · 参考 20–80 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W098) · [返回目录](README.md)
+原题《宠物情感寄托期》 · 参考 20–80 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W098) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W098) · [返回目录](README.md)
 
 ---
 
@@ -452,7 +452,7 @@
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《孤独终老心理建设期》 · 参考 60–90 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W099) · [返回目录](README.md)
+原题《孤独终老心理建设期》 · 参考 60–90 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W099) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W099) · [返回目录](README.md)
 
 ---
 
@@ -474,7 +474,7 @@
 
 也可以看看　[从家里拿回一次选择](../book/01-learning.md#w006)　[一段关系里能不能说“不”](../book/05-family.md#w081)
 
-原题《恋爱脑戒断窗口》 · 参考 18–32 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W105) · [返回目录](README.md)
+原题《恋爱脑戒断窗口》 · 参考 18–32 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W105) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W105) · [返回目录](README.md)
 
 ---
 
@@ -498,6 +498,6 @@
 
 [世界卫生组织《不孕不育症》](https://www.who.int/zh/news-room/fact-sheets/detail/infertility)
 
-原题《不婚不育选择窗口》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W106) · [返回目录](README.md)
+原题《不婚不育选择窗口》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W106) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W106) · [返回目录](README.md)
 
 [项目首页](../README.md)　[按处境找](../book/README.md)　[按年龄找](../book/age.md)　[故事广场](../stories/README.md)

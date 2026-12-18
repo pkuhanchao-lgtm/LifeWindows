@@ -44,7 +44,8 @@ for p in pages:
                 if href.startswith(online+'downloads/'):
                     assert (root/'downloads'/Path(u.path).name).is_file(),href
                 f=u.fragment.split('/')
-                assert not f[0] or f[0] in valid or f[0] in {'guide','home','me','write','results','explore','action','stories','quiz','pair','care'} or any(s['id']==f[0] for s in S),href
+                assert not f[0] or f[0] in valid or f[0] in {'guide','home','me','write','results','explore','action','stories','quiz','pair','care','review'} or any(s['id']==f[0] for s in S),href
+                if f[0]=='review':assert len(f)==1 or len(f)==2 and f[1] in valid,href
                 if f[0] in ['write','pair','stories'] and len(f)>1:assert f[1] in valid or f[1]=='wall',href
             if 'LifeWindows/issues/new?' in href:
                 q=parse_qs(u.query)

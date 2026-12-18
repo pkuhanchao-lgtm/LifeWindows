@@ -293,3 +293,71 @@ test('the offline archive, forum links and collapsible story filters work withou
   assert.equal(get('#s-age').value,'')
   assert.equal(calls.length,0)
 })
+
+test('all review routes quote public copy and never attach a reader response, diary or profile to a URL',async t=>{
+  const {get,act,fill,submit,routeTo,all,calls,w,copies,state}=start(t)
+  fill('age','62');fill('gender','女');act('tag','照护');submit('finder');await pause(12)
+  await routeTo('W022');fill('diary','PRIVATE-REVIEW-NOTE');submit('privateNote')
+  assert.equal(get('.underStep a').hash,'#review/W022')
+  await routeTo('review/W022')
+  const source=JSON.parse(html('content/windows.json'))
+  const before=w.localStorage.getItem(KEY)
+  assert.equal(all('#reviewWin option').length,108)
+  for(const x of source){
+    await routeTo('review/'+x.id)
+    assert.equal(get('#reviewWin').value,x.id)
+    assert.ok(get('#reviewQuote').textContent.includes(x.step))
+    assert.equal(get('[data-a="copyReview"]').disabled,true)
+    assert.ok(get('main a[href$="/issues/4"]'))
+    assert.ok(get('main a[href$="/discussions/3"]'))
+    const u=new URL(get('#reviewIssue').href)
+    assert.equal(u.origin+u.pathname,'https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new')
+    assert.ok(u.searchParams.get('title').startsWith('['+x.id+'][挑错]'))
+    assert.ok(u.searchParams.get('body').includes(x.step))
+    assert.ok(u.href.length<3000)
+    assert.ok(!decodeURIComponent(u.href).includes('PRIVATE-REVIEW-NOTE'))
+  }
+  await routeTo('review/W022')
+  for(const k of ['step','signal','repair','question','cost','age']){
+    fill('reviewSlot',k)
+    const quote=get('#reviewQuote').textContent
+    assert.ok(quote.includes(k==='age'?source[21].lo+'–'+source[21].hi:source[21][k]))
+    for(let i=0;i<4;i++){
+      act('critique',i)
+      assert.equal(get('[data-a="critique"][aria-pressed="true"]').dataset.id,String(i))
+      const u=new URL(get('#reviewIssue').href)
+      assert.ok(u.searchParams.get('body').includes(quote))
+      assert.ok(u.searchParams.get('body').includes(get('#reviewPrompt').textContent))
+    }
+  }
+  const privateText='PRIVATE-REVIEW-INPUT & <script>TEST</script>'
+  fill('reviewReply',privateText)
+  assert.equal(get('[data-a="copyReview"]').disabled,false)
+  assert.ok(all('a').every(a=>!decodeURIComponent(a.href).includes('PRIVATE-')))
+  act('copyReview');await pause(10)
+  assert.ok(copies.at(-1).endsWith(privateText)&&!copies.at(-1).includes('PRIVATE-REVIEW-NOTE'))
+  assert.equal(w.localStorage.getItem(KEY),before)
+  fill('reviewWin','W085')
+  assert.equal(get('#reviewWin').value,'W022')
+  get('#dialog button[data-a="close"]').click()
+  await pause(20);assert.equal(get('#reviewReply').value,privateText)
+  fill('reviewWin','W085');act('changeReview','W085');await pause(20)
+  assert.equal(w.location.hash,'#review/W085')
+  assert.equal(get('#reviewReply').value,'')
+  assert.ok(get('#reviewQuote').textContent.includes(source[84].step))
+  assert.equal(calls.length,0)
+})
+test('reader feedback works offline with blocked storage, clipboard fallback and invalid links',async t=>{
+  const {get,act,fill,routeTo,w,calls}=start(t,{route:'review',offline:true,dontSave:true})
+  assert.equal(get('#reviewWin').value,'W022')
+  fill('reviewWin','W082');await pause(16)
+  w.navigator.clipboard.writeText=async()=>{throw Error('unavailable')}
+  fill('reviewReply','不能按一个周三分工。');act('copyReview');await pause(10)
+  assert.match(get('#manual').value,/W082[\s\S]*不能按一个周三分工/)
+  for(const id of ['W999','W001/bogus','%3Cimg%20src%3Dx%3E']){
+    await routeTo('review/'+id)
+    assert.match(get('main').textContent,/没有对应/)
+    assert.equal(w.document.querySelector('#reviewIssue'),null)
+  }
+  assert.equal(calls.length,0)
+})

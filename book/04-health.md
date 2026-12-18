@@ -30,7 +30,7 @@
 
 [世界卫生组织《口腔卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/oral-health)
 
-原题《牙齿正畸黄金期》 · 参考 12–18 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W061) · [返回目录](README.md)
+原题《牙齿正畸黄金期》 · 参考 12–18 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W061) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W061) · [返回目录](README.md)
 
 ---
 
@@ -54,7 +54,7 @@
 
 [世界卫生组织《视力损害和盲症》](https://www.who.int/zh/news-room/fact-sheets/detail/blindness-and-visual-impairment)
 
-原题《近视防控关键期》 · 参考 6–18 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W062) · [返回目录](README.md)
+原题《近视防控关键期》 · 参考 6–18 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W062) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W062) · [返回目录](README.md)
 
 ---
 
@@ -76,7 +76,7 @@
 
 也可以看看　[在忙乱里听见自己的需求](../book/01-learning.md#w019)　[别让体重秤替你做决定](../book/04-health.md#w069)
 
-原题《防脱发干预窗口》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W063) · [返回目录](README.md)
+原题《防脱发干预窗口》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W063) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W063) · [返回目录](README.md)
 
 ---
 
@@ -102,7 +102,7 @@
 
 [世界卫生组织《精神卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
 
-原题《睡眠质量保卫期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W064) · [返回目录](README.md)
+原题《睡眠质量保卫期》 · 参考 30–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W064) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W064) · [返回目录](README.md)
 
 ---
 
@@ -126,7 +126,7 @@
 
 [世界卫生组织《腰痛》](https://www.who.int/zh/news-room/fact-sheets/detail/low-back-pain)
 
-原题《颈椎腰椎抢救期》 · 参考 28–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W065) · [返回目录](README.md)
+原题《颈椎腰椎抢救期》 · 参考 28–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W065) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W065) · [返回目录](README.md)
 
 ---
 
@@ -152,7 +152,7 @@
 
 [世界卫生组织《不孕不育症》](https://www.who.int/zh/news-room/fact-sheets/detail/infertility)
 
-原题《生育黄金窗口》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W066) · [返回目录](README.md)
+原题《生育黄金窗口》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W066) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W066) · [返回目录](README.md)
 
 ---
 
@@ -176,7 +176,7 @@
 
 [世界卫生组织《心血管疾病》](https://www.who.int/zh/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds))
 
-原题《心血管疾病预防期》 · 参考 40–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W067) · [返回目录](README.md)
+原题《心血管疾病预防期》 · 参考 40–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W067) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W067) · [返回目录](README.md)
 
 ---
 
@@ -200,7 +200,7 @@
 
 [世界卫生组织《更年期》](https://www.who.int/zh/news-room/fact-sheets/detail/menopause)
 
-原题《更年期平稳过渡期》 · 参考 45–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W068) · [返回目录](README.md)
+原题《更年期平稳过渡期》 · 参考 45–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W068) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W068) · [返回目录](README.md)
 
 ---
 
@@ -224,7 +224,7 @@
 
 [世界卫生组织《精神卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response) · [世界卫生组织《身体活动》](https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity)
 
-原题《基础代谢保卫期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W069) · [返回目录](README.md)
+原题《基础代谢保卫期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W069) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W069) · [返回目录](README.md)
 
 ---
 
@@ -248,7 +248,7 @@
 
 [世界卫生组织《身体活动》](https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity) · [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《肌肉流失阻击期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W070) · [返回目录](README.md)
+原题《肌肉流失阻击期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W070) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W070) · [返回目录](README.md)
 
 ---
 
@@ -270,7 +270,7 @@
 
 也可以看看　[睡觉时间总被谁拿走](../book/04-health.md#w064)　[久坐后的不适怎么说清](../book/04-health.md#w065)
 
-原题《肠胃功能修复期》 · 参考 28–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W071) · [返回目录](README.md)
+原题《肠胃功能修复期》 · 参考 28–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W071) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W071) · [返回目录](README.md)
 
 ---
 
@@ -294,7 +294,7 @@
 
 [世界卫生组织《腰痛》](https://www.who.int/zh/news-room/fact-sheets/detail/low-back-pain)
 
-原题《体态矫正黄金期》 · 参考 12–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W072) · [返回目录](README.md)
+原题《体态矫正黄金期》 · 参考 12–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W072) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W072) · [返回目录](README.md)
 
 ---
 
@@ -316,7 +316,7 @@
 
 也可以看看　[在忙乱里听见自己的需求](../book/01-learning.md#w019)　[家里突然需要一笔医疗费](../book/03-money.md#w058)
 
-原题《皮肤抗初老干预期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W073) · [返回目录](README.md)
+原题《皮肤抗初老干预期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W073) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W073) · [返回目录](README.md)
 
 ---
 
@@ -340,7 +340,7 @@
 
 [世界卫生组织《身体活动》](https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity)
 
-原题《心肺功能巅峰维持期》 · 参考 20–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W074) · [返回目录](README.md)
+原题《心肺功能巅峰维持期》 · 参考 20–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W074) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W074) · [返回目录](README.md)
 
 ---
 
@@ -364,7 +364,7 @@
 
 [世界卫生组织《身体活动》](https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity)
 
-原题《骨密度储备期》 · 参考 12–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W075) · [返回目录](README.md)
+原题《骨密度储备期》 · 参考 12–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W075) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W075) · [返回目录](README.md)
 
 ---
 
@@ -388,7 +388,7 @@
 
 [世界卫生组织《更年期》](https://www.who.int/zh/news-room/fact-sheets/detail/menopause)
 
-原题《荷尔蒙断崖适应期》 · 参考 45–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W076) · [返回目录](README.md)
+原题《荷尔蒙断崖适应期》 · 参考 45–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W076) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W076) · [返回目录](README.md)
 
 ---
 
@@ -412,7 +412,7 @@
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
-原题《慢性病早期逆转期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W077) · [返回目录](README.md)
+原题《慢性病早期逆转期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W077) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W077) · [返回目录](README.md)
 
 ---
 
@@ -436,7 +436,7 @@
 
 [世界卫生组织《压力下如何自助》](https://www.who.int/publications/i/item/9789240003927) · [世界卫生组织《精神卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
 
-原题《心理创伤修复期》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W078) · [返回目录](README.md)
+原题《心理创伤修复期》 · 参考 25–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W078) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W078) · [返回目录](README.md)
 
 ---
 
@@ -460,7 +460,7 @@
 
 [世界卫生组织《视力损害和盲症》](https://www.who.int/zh/news-room/fact-sheets/detail/blindness-and-visual-impairment) · [世界卫生组织《耳聋和听力损失》](https://www.who.int/zh/news-room/fact-sheets/detail/deafness-and-hearing-loss)
 
-原题《听力/视力保护期》 · 参考 30–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W079) · [返回目录](README.md)
+原题《听力/视力保护期》 · 参考 30–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W079) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W079) · [返回目录](README.md)
 
 ---
 
@@ -484,6 +484,6 @@
 
 [世界卫生组织《身体活动》](https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity)
 
-原题《关节软骨省着用期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W080) · [返回目录](README.md)
+原题《关节软骨省着用期》 · 参考 35–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W080) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W080) · [返回目录](README.md)
 
 [项目首页](../README.md)　[按处境找](../book/README.md)　[按年龄找](../book/age.md)　[故事广场](../stories/README.md)

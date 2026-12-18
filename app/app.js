@@ -112,13 +112,13 @@ async function copy(text){
 
 const navs=[['home','windows','查窗口'],['stories','book','故事广场'],['care','heart','重养自己'],['action','flag','重塑计划'],['me','me','我的进度']]
 function frame(at){
-  const selected=E.validWindow(at)||['explore','results','quiz'].includes(at)?'home':/^([SG]\d+|write|stories|pair)$/.test(at)?'stories':at
+  const selected=E.validWindow(at)||['explore','results','quiz','review'].includes(at)?'home':/^([SG]\d+|write|stories|pair)$/.test(at)?'stories':at
   $('#header').innerHTML=`<div class="bar"><a href="#home" class="wordmark"><span class="mark">${ic('windows',25)}<b></b></span>人生窗口期</a>
     <nav aria-label="主导航">${navs.map(([key,icon,text])=>`<a href="#${key}" ${selected===key?'aria-current="page"':''}>${ic(icon,19)}${text}</a>`).join('')}</nav>
     <div class="actions"><a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
   notice()
   $('#foot').innerHTML=`<div class="bar wrap"><div><b>人生窗口期</b><div class="fine">年龄仅供索引。决定之前，先看自己的条件。</div></div>
-    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${out(GH+'/issues/new/choose','纠错与反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
+    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${link('review','读者挑错','textlink')}${out(GH+'/issues/new/choose','其他反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
 }
 const rows=()=>E.rank(data,state),best=()=>E.shortlist(rows(),state)
 const dueLabel=w=>state.profile.deadline?.window===w.id?'个人期限 '+state.profile.deadline.date:''
@@ -163,6 +163,8 @@ function home(){
   </section>
   ${state.revisits.some(x=>!x.completed&&x.due<=now())?`<section class="return flex">${link('me/revisits','你约过自己，回来看看后来怎样了 '+ic('right'),'textlink')}</section>`:''}
   ${last?`<section class="return flex">${link('results','上次查询　'+h(profileText(state.profile))+' '+ic('right'),'textlink')}${link('me','管理记录','textlink')}</section>`:''}
+  <section class="readerInvite"><div>${sub('读者挑错　/　从 W022 开始')}<h2>试写第一行，15 分钟够吗？</h2></div>
+    <div class="flex">${link('review/W022',ic('pen',16)+' 帮这条挑错','btn primary')}${out(POLL,'投票选下一题')}</div></section>
   <section class="homebase">${line('从一个具体问题开始',link('write/W022/2',ic('pen')+' 写我的选择','textlink'))}
    <div class="grid three">${['W022','W043','W036','W082','W066','W040'].map(id=>topicTile(win(id))).join('')}</div>
   </section>`
@@ -235,6 +237,81 @@ function matches(){
 }
 
 
+// The issue URL is assembled from the published guide. Reader text stays out of URLs and storage.
+const DESK=GH+'/issues/4', POLL=GH+'/discussions/3'
+const reviewSlots=[
+  ['step','先试一步'],['signal','当时的处境'],['cost','再等等的代价'],
+  ['repair','错过后怎么办'],['question','给读者的问题'],['age','参考年龄']
+]
+function critique(w,slot,reason){
+  const [key,label]=reviewSlots.find(x=>x[0]===slot)||reviewSlots[0]
+  const quote=key==='age'?`参考区间 ${w.lo}–${w.hi} 岁`:key==='step'?`约 ${w.minutes} 分钟。${w.step}`:w[key]
+  const reasons=[
+    key==='step'?['时间不够',`给你 ${w.minutes} 分钟，做到哪一步就该停了？`]:
+      ['不够清楚','哪几个字最容易让人误解？你会怎样说？'],
+    ['缺个条件','少了什么条件，这句话就不成立？'],
+    ['我有反例','你遇到了哪种不同的结果？当时有什么不同？'],
+    ['资料有误','哪一点过时或有误？如果方便，请附公开出处、适用地区和日期。']
+  ]
+  const [kind,ask]=reasons[reason]||reasons[0]
+  const title=`[${w.id}][挑错] ${w.title} · ${label} · ${kind}`
+  const body=`[${labelOf(w)}](${WEB}#${w.id}) · ${label}\n\n> ${quote}\n\n${ask}\n\n<!-- 在这里补一句或粘贴反馈。只发愿意公开的内容，隐去个人信息。 -->\n`
+  return {quote,kind,label,ask,reasons,url:GH+'/issues/new?'+new URLSearchParams({title,body})}
+}
+function reviewPage(w){
+  const model=critique(w,'step',0)
+  const refs=Refs.filter(e=>e.windows.includes(w.id))
+  return `${intro('读者挑错　/　'+w.id,'哪一句，到了你这里就行不通？','选一句原话，说说缺了什么条件。写一行就够了。',link(w.id,ic('back')+' 读这条原文'))}
+  <div class="layout review"><section class="panel stack">
+    <div class="pickQuote">${field('选窗口','reviewWin',select('reviewWin',winOptions(false),w.id))}
+    ${field('挑一句','reviewSlot',select('reviewSlot',reviewSlots,'step'))}</div>
+    <blockquote id="reviewQuote" aria-live="polite">${h(model.quote)}</blockquote>
+    <div class="chips" role="group" aria-label="哪里行不通">${model.reasons.map(([r],i)=>pill('critique',i,r,!i)).join('')}</div>
+    <div class="field"><label id="reviewPrompt" for="reviewReply" aria-live="polite">${h(model.ask)}</label>
+    ${ta('reviewReply','我卡在……如果换成……我就愿意试。','',480,'autocomplete="off" aria-describedby="reviewNotice"')}
+    <div id="reviewNotice" class="fine">${ic('lock',14)} 只在当前页暂存，离开即清空。复制时会带上编号、原句和你的回答。</div></div>
+    <div class="flex">${btn('copyReview','复制我的反馈',w.id,'btn primary','disabled')}${out(DESK,'去挑错帖留言','btn')}</div>
+    <p class="fine">也可直接去挑错帖回一句。成年人登录 GitHub 后自行粘贴、确认再发布。评论和账号公开可查，请隐去姓名、单位与私人信息。</p>
+    <details class="reviewSeparate"><summary>想单独跟进这条反馈？</summary>
+      <p class="fine">打开 GitHub 时，地址栏会带上公开原句、问题和反馈类型。你写的回答请另行粘贴。</p>
+      <div class="flex"><a class="textlink" id="reviewIssue" target="_blank" rel="noopener noreferrer" href="${h(model.url)}">单独开一条反馈 ${ic('out',15)}</a>
+      ${out(publicSearch(w.id,'挑错'),'查同题反馈')}</div></details>
+  </section>
+  <aside class="stack">
+    <section class="panel stack revision">${sub('改过的句子　/　编辑自查')}
+      <h2>15 分钟，真能做完一页样稿吗？</h2>
+      <p><del>做一页样稿。</del><br><ins>试写样稿的第一行，卡住就记下缺什么。</ins></p>
+      <p class="muted">第一次接触这个岗位，可能连样稿长什么样都不知道。把缺口找出来，也算迈出了一步。</p>
+      <div class="flex">${link('W022','读转行这条','textlink')}${out(GH+'/blob/main/CHANGELOG.md','改动记录')}</div>
+    </section>
+    ${refs.length?`<details class="panel"><summary>核对 ${w.id} 的延伸资料</summary>${refs.map(reference).join('')}</details>`:''}
+    <section class="panel stack">${sub('读者选题　/　下一期')}
+      <h2>一年后，你最想听谁的答案？</h2><p class="muted">买房、一起生活、父母的旧照片，还是退休后的一个周三？</p>
+      ${out(POLL,'去 GitHub 投一票','textlink')}
+    </section>
+  </aside></div>`
+}
+function reviewChange(choice){
+  const w=win(v('reviewWin'))
+  if(!w)return
+  const model=critique(w,v('reviewSlot'),choice)
+  $('#reviewQuote').textContent=model.quote
+  $('#reviewPrompt').textContent=model.ask
+  $('#reviewIssue').href=model.url
+  $$('[data-a="critique"]').forEach((b,i)=>{
+    b.textContent=model.reasons[i][0]
+    b.classList.toggle('selected',i===choice)
+    b.setAttribute('aria-pressed',String(i===choice))
+  })
+}
+function copyReview(){
+  const w=win(v('reviewWin')),reply=v('reviewReply').trim()
+  if(!w||!reply)return
+  const {quote,kind,label}=critique(w,v('reviewSlot'),Number($('[data-a="critique"].selected').dataset.id))
+  return copy(`${w.id} · ${label} · ${kind}\n> ${quote}\n\n${reply}`)
+}
+
+
 function detail(w){
   const r=rows().find(x=>x.w===w),p=state.profile
   const mark=state.status[w.id],notes=state.notes.filter(x=>x.window===w.id)
@@ -251,7 +328,8 @@ function detail(w){
     ${r.due!==null?`<p class="callout">${h(dueLabel(w))}，${h(r.reasons[0])}。${btn('cleardue','移除日期','','textlink')}</p>`:''}
     <div class="essaysplit">${sub('如果再等等')}<p>${w.cost}</p></div>
     <div class="next"><div class="line">${sub('今天先试　/　约 '+w.minutes+' 分钟')}${ic('clock',20)}</div><p>${w.step}</p>
-    ${btn('focus','加入重塑计划 '+ic('right'),w.id,'btn primary')}</div>
+    <div class="underStep">${btn('focus','加入重塑计划 '+ic('right'),w.id,'btn primary')}
+      ${link('review/'+w.id,ic('pen',15)+' 这条行不通？来挑错','textlink')}</div></div>
     <div class="essaysplit">${sub('如果已经错过')}<p>${w.repair}</p></div>
     ${w.area==='健康/身体'?'<p class="fine">本页用于整理问题。年龄段不能诊断身体情况，有不适及时就医。</p>':''}
     <div class="flex">${bookmark(w.id)}${btn('share',ic('share')+' 分享窗口',w.id,'btn small')}${btn('poster','保存问题卡',w.id,'btn small')}</div>
@@ -321,6 +399,7 @@ function plaza(){
   const F=feed,w=win(F.window)
   return `${intro('重启圈　/　不同人的同一道题',w?w.title:'故事广场',w?w.question:'一次错过留下了什么？一个决定又改变了什么？也欢迎把还没想明白的事带来。',link('write/'+(w?.id||'W085')+'/2',ic('pen')+' 写我的故事','btn primary')+link('me/drafts','草稿箱'))}
   ${w?`<div class="flex bottom">${link(w.id,ic('back')+' 回到窗口','textlink')}${link('stories','看全部话题','textlink')}</div>`:''}
+  <div class="flex bottom">${out(POLL,'投票选下一题')}${link('review/'+(w?.id||'W022'),'挑一句行不通的建议','textlink')}</div>
   ${networkBar(F.window)}
   <div class="flex tabs">${['',...kinds].map(k=>pill('kind',k,k||'全部故事',F.kind===k)).join('')}</div>
   <div class="panel feedfilter${F.expanded?' expanded':''}">${field('搜索故事','sq',input('sq','标题、关键词、窗口编号',F.q,'type="search" maxlength="80"'))}
@@ -841,6 +920,7 @@ function render(scroll=false) {
   else if(k==='results')setMain(results(),'我的查询')
   else if(k==='explore')setMain(explore(),'全部窗口')
   else if(win(k))setMain(detail(win(k)),win(k).title)
+  else if(k==='review'&&(!id||win(id))&&where.split('/').length<=2)setMain(reviewPage(win(id||'W022')),'读者挑错')
   else if(k==='quiz')setMain(quiz(),'三问')
   else if(k==='stories')setMain(plaza(),'故事广场')
   else if(k==='pair'&&win(id))setMain(twins(win(id)),'三种选择')
@@ -874,6 +954,7 @@ document.addEventListener('input',e=>{
   if(k==='age'){ $('#range').value=t.value; query.age=t.value }
   if(k==='search'){filters.q=t.value;filters.limit=18;$('#matches').innerHTML=matches()}
   if(k==='sq'){feed.q=t.value;feed.limit=12;$('#feeditems').innerHTML=feedItems()}
+  if(k==='reviewReply')$('[data-a="copyReview"]').disabled=!t.value.trim()
   if(k==='diary')draftMemo[navAnchor()]=t.value
   if(k==='diaryMe')draftMemo.me=t.value
   if(k==='noteWindow')draftMemo.nw=t.value
@@ -887,6 +968,14 @@ document.addEventListener('change',e=>{
   const t=e.target,k=t.id
   if(k.startsWith('f-')){filters[k.slice(2)]=t.value;filters.limit=18;$('#matches').innerHTML=matches()}
   if(k.startsWith('s-')){feed[k.slice(2)]=t.value;feed.limit=12;$('.filterToggle').textContent=filterLabel();$('#feeditems').innerHTML=feedItems()}
+  if(k==='reviewSlot')reviewChange(0)
+  if(k==='reviewWin'&&win(t.value)){
+    const next=t.value
+    if(v('reviewReply').trim()){
+      t.value=active().split('/')[1]||'W022'
+      openBox('换一个窗口？','<p>刚写的反馈只在本页暂存，换题会清空。</p><div class="flex section">'+btn('close','留下来')+btn('changeReview','清空并换题',next,'btn warm')+'</div>')
+    }else go('review/'+next)
+  }
   if(k==='gender')query.gender=t.value
   if(k==='cw'){collectDraft(true);reloadSame()}
   if(k==='consent'){$('#send').disabled=!t.checked;if(!t.checked)dlg.querySelector('.dialog-state').replaceChildren()}
@@ -903,6 +992,9 @@ document.addEventListener('click',async e=>{
   const a=b.dataset.a,id=b.dataset.id,j=+id
   switch(a){
     case 'close':closeBox();break
+    case 'changeReview':if(win(id)){closeBox();go('review/'+id)}break
+    case 'critique':reviewChange(j);break
+    case 'copyReview':await copyReview();break
     case 'tag':if(query.situations.length>=3&&!query.situations.includes(id))return toast('最多选三项，再点一次可取消。')
       query.situations=query.situations.includes(id)?query.situations.filter(k=>k!==id):[...query.situations,id];flags();break
     case 'alltags':changes=!changes;flags();break

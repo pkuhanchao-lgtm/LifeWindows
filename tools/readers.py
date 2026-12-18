@@ -83,7 +83,7 @@ def make(data,files,write,web,gh):
                 f"**今天先用 {w['minutes']} 分钟。** {w['step']}",f"**换条路。** {w['repair']}",
                 f"**问问经历过的人。** {w['question']}",tri(k) if k in groups else '',community(k),
                 f"也可以看看　{related}" if related else '',refs(k),
-                f"原题《{w['original']}》 · 参考 {w['lo']}–{w['hi']} 岁 · [在互动版记下计划]({web}#{k}) · [返回目录](README.md)"])
+                f"原题《{w['original']}》 · 参考 {w['lo']}–{w['hi']} 岁 · [在互动版记下计划]({web}#{k}) · [帮这条挑错]({web}#review/{k}) · [返回目录](README.md)"])
         show('book/'+fn+'.md',page+[back])
     show('book/README.md',book+[back])
     ages=['# 用年龄找窗口',back,caution,

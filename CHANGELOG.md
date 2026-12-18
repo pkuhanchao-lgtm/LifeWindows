@@ -1,5 +1,10 @@
 # 更新记录
 
+## 读者挑错与选题 · 2026 年 12 月 18 日
+
+- 108 条建议都能从互动版、GitHub 正文、PDF 和 EPUB 跳到相应的挑错页。[只回一句](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4) 或[投票选下一期](https://github.com/pkuhanchao-lgtm/LifeWindows/discussions/3)。
+- [W022 转行](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W022) · **编辑自查**。[旧版](https://github.com/pkuhanchao-lgtm/LifeWindows/blob/f0cf7ac377d0832a18f4ae528d64354852893fc9/book/02-work.md#w022) 要求 15 分钟做一页样稿。初次接触岗位的人，可能连一页的格式都没见过。现在先写第一行，写不出就记录还缺什么。15 分钟是试做的建议用时，尚无读者实测数据。
+
 ## 上线验证 · 2026 年 12 月 18 日
 
 - 提供单文件 HTML 的 ZIP 下载，避免浏览器直接显示源码。

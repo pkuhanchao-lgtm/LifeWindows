@@ -67,7 +67,7 @@ aside{padding:.5em 1em;border:1px solid #81928c;margin:1em 0}''')
             if k in stories:
                 body.append('<p>'+link('s'+k+'.xhtml','同一扇窗，三种选择')+'</p>')
             refs=[link('sources.xhtml#r'+str(i),r['title']) for i,r in enumerate(R) if k in r['windows']]
-            body.append('<p>'+' · '.join([link(WEB+'#'+k,'打开互动版'),link(WEB+'#stories/'+k,'看投稿'),link('situation.xhtml','回到处境')]+refs)+'</p></section>')
+            body.append('<p>'+' · '.join([link(WEB+'#'+k,'打开互动版'),link(WEB+'#stories/'+k,'看投稿'),link(WEB+'#review/'+k,'帮这条挑错'),link('situation.xhtml','回到处境')]+refs)+'</p></section>')
         entry('b'+fn,area,''.join(body),sub)
     for k,subset in stories.items():
         name=byid[k]['title']

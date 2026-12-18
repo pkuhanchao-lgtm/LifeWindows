@@ -1,6 +1,6 @@
 // Cache this public reader only. Do not intercept GitHub, private input or arbitrary URLs.
 const prefix='life-windows-static-'+self.registration.scope+'-'
-const key=prefix+'dcae14383bc7e804'
+const key=prefix+'b718dfe2a8a36d4e'
 const pages=['./','./index.html','./assets/cover.jpg','./assets/icon.svg','./manifest.webmanifest'].map(p=>new URL(p,self.registration.scope).href)
 self.addEventListener('install',e=>e.waitUntil(caches.open(key).then(cache=>cache.addAll(pages)).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{

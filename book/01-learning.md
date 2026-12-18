@@ -28,7 +28,7 @@
 
 也可以看看　[找到一个能看你做事的人](../book/02-work.md#w033)　[先承受一次小拒绝](../book/01-learning.md#w011)
 
-原题《高强度专业训练窗口》 · 参考 15–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W001) · [返回目录](README.md)
+原题《高强度专业训练窗口》 · 参考 15–28 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W001) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W001) · [返回目录](README.md)
 
 ---
 
@@ -50,7 +50,7 @@
 
 也可以看看　[分清谁能拍板，谁要交付](../book/02-work.md#w023)　[第一次带人做项目](../book/02-work.md#w029)
 
-原题《公众表达突破期》 · 参考 18–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W002) · [返回目录](README.md)
+原题《公众表达突破期》 · 参考 18–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W002) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W002) · [返回目录](README.md)
 
 ---
 
@@ -72,7 +72,7 @@
 
 也可以看看　[拿回一段完整时间](../book/01-learning.md#w009)　[在转发或签字前核实](../book/01-learning.md#w010)
 
-原题《AI工具原生适应期》 · 参考 15–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W003) · [返回目录](README.md)
+原题《AI工具原生适应期》 · 参考 15–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W003) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W003) · [返回目录](README.md)
 
 ---
 
@@ -98,7 +98,7 @@
 
 [中国就业网《招聘专项行动》](https://chinajob.mohrss.gov.cn/c/2026-10-08/614816.shtml)
 
-原题《第一学历定型窗口》 · 参考 15–22 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W004) · [返回目录](README.md)
+原题《第一学历定型窗口》 · 参考 15–22 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W004) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W004) · [返回目录](README.md)
 
 ---
 
@@ -120,7 +120,7 @@
 
 也可以看看　[训练自己的眼光](../book/01-learning.md#w008)　[听见圈子外的声音](../book/01-learning.md#w016)
 
-原题《深度阅读习惯养成期》 · 参考 18–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W005) · [返回目录](README.md)
+原题《深度阅读习惯养成期》 · 参考 18–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W005) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W005) · [返回目录](README.md)
 
 ---
 
@@ -142,7 +142,7 @@
 
 也可以看看　[第一次在众人面前发言](../book/01-learning.md#w002)　[弄清自己愿意为什么付钱](../book/03-money.md#w042)
 
-原题《独立人格确立期》 · 参考 18–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W006) · [返回目录](README.md)
+原题《独立人格确立期》 · 参考 18–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W006) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W006) · [返回目录](README.md)
 
 ---
 
@@ -166,7 +166,7 @@
 
 [世界卫生组织《压力下如何自助》](https://www.who.int/publications/i/item/9789240003927) · [世界卫生组织《精神卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
 
-原题《情绪稳定修炼期》 · 参考 22–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W007) · [返回目录](README.md)
+原题《情绪稳定修炼期》 · 参考 22–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W007) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W007) · [返回目录](README.md)
 
 ---
 
@@ -188,7 +188,7 @@
 
 也可以看看　[重新读完一本书](../book/01-learning.md#w005)　[听见圈子外的声音](../book/01-learning.md#w016)
 
-原题《审美启蒙与塑造期》 · 参考 5–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W008) · [返回目录](README.md)
+原题《审美启蒙与塑造期》 · 参考 5–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W008) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W008) · [返回目录](README.md)
 
 ---
 
@@ -210,7 +210,7 @@
 
 也可以看看　[让 AI 接走一件重复的事](../book/01-learning.md#w003)　[在转发或签字前核实](../book/01-learning.md#w010)
 
-原题《深度专注力重塑期》 · 参考 18–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W009) · [返回目录](README.md)
+原题《深度专注力重塑期》 · 参考 18–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W009) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W009) · [返回目录](README.md)
 
 ---
 
@@ -234,7 +234,7 @@
 
 [美国联邦贸易委员会《如何识别骗局》](https://consumer.ftc.gov/articles/how-avoid-scam)
 
-原题《批判性思维建立期》 · 参考 16–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W010) · [返回目录](README.md)
+原题《批判性思维建立期》 · 参考 16–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W010) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W010) · [返回目录](README.md)
 
 ---
 
@@ -256,7 +256,7 @@
 
 也可以看看　[把一门手艺练到能交付](../book/01-learning.md#w001)　[第一次把作品放到网上](../book/02-work.md#w026)
 
-原题《失败脱敏训练期》 · 参考 20–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W011) · [返回目录](README.md)
+原题《失败脱敏训练期》 · 参考 20–30 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W011) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W011) · [返回目录](README.md)
 
 ---
 
@@ -278,7 +278,7 @@
 
 也可以看看　[在转发或签字前核实](../book/01-learning.md#w010)　[皮肤变化和外貌压力](../book/04-health.md#w073)
 
-原题《延迟满足内化期》 · 参考 15–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W012) · [返回目录](README.md)
+原题《延迟满足内化期》 · 参考 15–25 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W012) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W012) · [返回目录](README.md)
 
 ---
 
@@ -300,7 +300,7 @@
 
 也可以看看　[看懂一门生意怎么运转](../book/02-work.md#w030)　[看清行业里反复出现的事](../book/01-learning.md#w020)
 
-原题《杠杆思维启蒙期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W013) · [返回目录](README.md)
+原题《杠杆思维启蒙期》 · 参考 25–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W013) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W013) · [返回目录](README.md)
 
 ---
 
@@ -322,7 +322,7 @@
 
 也可以看看　[想辞职试一次，先试多久](../book/02-work.md#w021)　[把“赚到一百万”换算成生活](../book/03-money.md#w048)
 
-原题《概率思维养成期》 · 参考 22–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W014) · [返回目录](README.md)
+原题《概率思维养成期》 · 参考 22–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W014) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W014) · [返回目录](README.md)
 
 ---
 
@@ -344,7 +344,7 @@
 
 也可以看看　[把家里的账合到一页](../book/03-money.md#w059)　[迎接一只宠物之前](../book/05-family.md#w098)
 
-原题《极简主义生活重塑期》 · 参考 28–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W015) · [返回目录](README.md)
+原题《极简主义生活重塑期》 · 参考 28–40 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W015) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W015) · [返回目录](README.md)
 
 ---
 
@@ -366,7 +366,7 @@
 
 也可以看看　[让 AI 接走一件重复的事](../book/01-learning.md#w003)　[重新读完一本书](../book/01-learning.md#w005)
 
-原题《信息茧房突破期》 · 参考 25–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W016) · [返回目录](README.md)
+原题《信息茧房突破期》 · 参考 25–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W016) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W016) · [返回目录](README.md)
 
 ---
 
@@ -388,7 +388,7 @@
 
 也可以看看　[让 AI 接走一件重复的事](../book/01-learning.md#w003)　[想转行，先试一件真活](../book/02-work.md#w022)
 
-原题《跨学科思维构建期》 · 参考 28–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W017) · [返回目录](README.md)
+原题《跨学科思维构建期》 · 参考 28–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W017) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W017) · [返回目录](README.md)
 
 ---
 
@@ -410,7 +410,7 @@
 
 也可以看看　[晚年两个人怎样相互照应](../book/05-family.md#w097)　[被催着马上转账的那几分钟](../book/03-money.md#w056)
 
-原题《哲学与死亡启蒙期》 · 参考 30–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W018) · [返回目录](README.md)
+原题《哲学与死亡启蒙期》 · 参考 30–50 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W018) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W018) · [返回目录](README.md)
 
 ---
 
@@ -434,7 +434,7 @@
 
 [世界卫生组织《压力下如何自助》](https://www.who.int/publications/i/item/9789240003927)
 
-原题《冥想与内观养成期》 · 参考 25–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W019) · [返回目录](README.md)
+原题《冥想与内观养成期》 · 参考 25–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W019) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W019) · [返回目录](README.md)
 
 ---
 
@@ -456,7 +456,7 @@
 
 也可以看看　[让一次劳动可以复用](../book/01-learning.md#w013)　[趁工作还稳，试一条新路](../book/02-work.md#w027)
 
-原题《历史周期律认知期》 · 参考 35–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W020) · [返回目录](README.md)
+原题《历史周期律认知期》 · 参考 35–55 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W020) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W020) · [返回目录](README.md)
 
 ---
 
@@ -480,7 +480,7 @@
 
 [世界卫生组织《压力下如何自助》](https://www.who.int/publications/i/item/9789240003927)
 
-原题《短视频戒断重启窗口》 · 参考 15–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W104) · [返回目录](README.md)
+原题《短视频戒断重启窗口》 · 参考 15–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W104) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W104) · [返回目录](README.md)
 
 ---
 
@@ -504,6 +504,6 @@
 
 [世界卫生组织《压力下如何自助》](https://www.who.int/publications/i/item/9789240003927)
 
-原题《人设崩塌自救窗口》 · 参考 18–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W108) · [返回目录](README.md)
+原题《人设崩塌自救窗口》 · 参考 18–45 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W108) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W108) · [返回目录](README.md)
 
 [项目首页](../README.md)　[按处境找](../book/README.md)　[按年龄找](../book/age.md)　[故事广场](../stories/README.md)
