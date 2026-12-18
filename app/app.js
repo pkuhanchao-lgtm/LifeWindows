@@ -118,7 +118,7 @@ function frame(at){
     <div class="actions"><a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
   notice()
   $('#foot').innerHTML=`<div class="bar wrap"><div><b>人生窗口期</b><div class="fine">年龄仅供索引。决定之前，先看自己的条件。</div></div>
-    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}${out(GH+'/issues/new/choose','纠错与反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
+    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${out(GH+'/issues/new/choose','纠错与反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
 }
 const rows=()=>E.rank(data,state),best=()=>E.shortlist(rows(),state)
 const dueLabel=w=>state.profile.deadline?.window===w.id?'个人期限 '+state.profile.deadline.date:''
@@ -305,13 +305,17 @@ function publicSearch(id,kind=''){
   const q='is:issue in:title '+(id||'')+(kind?' "'+kind+'"':'')
   return GH+'/issues'+(id||kind?'?q='+encodeURIComponent(q):'')
 }
-function clearFeed(wid=''){feed={window:wid,kind:'',channel:'',source:'',q:'',sort:'similar',limit:12,age:'',gender:''}}
+function clearFeed(wid=''){feed={window:wid,kind:'',channel:'',source:'',q:'',sort:'similar',limit:12,age:'',gender:'',expanded:false}}
+function filterLabel(){
+  const applied=[feed.source,feed.sort!=='similar',feed.channel,feed.age,feed.gender].filter(Boolean).length
+  return feed.expanded?'收起筛选':applied?'筛选 · '+applied:'筛选'
+}
 clearFeed()
 function networkBar(id=''){
   return `<div class="network">
-    <div><strong>读者在 GitHub 上的公开故事</strong>
+    <div><strong>GitHub 上的公开故事和提问</strong>
       <div class="fine">${net==='loading'?'正在读取公开帖子…':net==='done'?'已读取 '+live.length+' 篇符合格式的公开故事。'+(page?'还可继续加载。':'已读到末页。'):net==='error'?h(netError):'主动加载才会连接 GitHub。查询条件、草稿和私人记录都不随请求发送。'}</div>
-    </div><div class="flex">${btn('load',net==='loading'?'加载中…':net==='done'?'刷新投稿':'加载公开投稿','','btn small',net==='loading'?'disabled':'')}${net==='done'&&page?btn('moreLive','下一批','','btn small'):''}${out(publicSearch(id),'到 GitHub 看','textlink small')}</div></div>`
+    </div><div class="flex">${btn('load',net==='loading'?'加载中…':net==='done'?'刷新投稿':'加载公开投稿','','btn small',net==='loading'?'disabled':'')}${net==='done'&&page?btn('moreLive','下一批','','btn small'):''}${out(publicSearch(id),'看原帖','textlink small')}${out(GH+'/discussions','自由讨论','textlink small')}</div></div>`
 }
 function plaza(){
   const F=feed,w=win(F.window)
@@ -319,7 +323,8 @@ function plaza(){
   ${w?`<div class="flex bottom">${link(w.id,ic('back')+' 回到窗口','textlink')}${link('stories','看全部话题','textlink')}</div>`:''}
   ${networkBar(F.window)}
   <div class="flex tabs">${['',...kinds].map(k=>pill('kind',k,k||'全部故事',F.kind===k)).join('')}</div>
-  <div class="panel feedfilter">${field('搜索故事','sq',input('sq','标题、关键词、窗口编号',F.q,'type="search" maxlength="80"'))}
+  <div class="panel feedfilter${F.expanded?' expanded':''}">${field('搜索故事','sq',input('sq','标题、关键词、窗口编号',F.q,'type="search" maxlength="80"'))}
+  ${btn('showFilters',filterLabel(),'','btn small filterToggle',`aria-expanded="${F.expanded}" aria-controls="s-source s-sort s-channel s-age s-gender"`)}
   ${field('来源','s-source',select('s-source',[['','全部来源'],['live','GitHub 投稿'],['fiction','虚构示范'],['saved','我的收藏']],F.source))}
   ${field('排序','s-sort',select('s-sort',[['similar','相近处境'],['fresh','最新投稿'],['hot','已加载热榜'],['today','今日前三'],['lesson','复盘与提醒'],['partner','找搭子']],F.sort))}
   ${field('栏目','s-channel',select('s-channel',[['','全部栏目'],...channels],F.channel))}
@@ -881,7 +886,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',e=>{
   const t=e.target,k=t.id
   if(k.startsWith('f-')){filters[k.slice(2)]=t.value;filters.limit=18;$('#matches').innerHTML=matches()}
-  if(k.startsWith('s-')){feed[k.slice(2)]=t.value;feed.limit=12;$('#feeditems').innerHTML=feedItems()}
+  if(k.startsWith('s-')){feed[k.slice(2)]=t.value;feed.limit=12;$('.filterToggle').textContent=filterLabel();$('#feeditems').innerHTML=feedItems()}
   if(k==='gender')query.gender=t.value
   if(k==='cw'){collectDraft(true);reloadSame()}
   if(k==='consent'){$('#send').disabled=!t.checked;if(!t.checked)dlg.querySelector('.dialog-state').replaceChildren()}
@@ -926,6 +931,12 @@ document.addEventListener('click',async e=>{
     case 'moreLive':await fetchStories(true);break
     case 'getOne':await getOne(id);break
     case 'comments':await getComments(story(id));break
+    case 'showFilters':
+      feed.expanded=!feed.expanded
+      b.closest('.feedfilter').classList.toggle('expanded',feed.expanded)
+      b.setAttribute('aria-expanded',String(feed.expanded))
+      b.textContent=filterLabel()
+      break
     case 'kind':feed.kind=id;feed.limit=12;reloadSame();break
     case 'resetFeed':clearFeed(feed.window);reloadSame();break
     case 'moreFeed':feed.limit+=12;$('#feeditems').innerHTML=feedItems();break
@@ -1118,7 +1129,7 @@ window.addEventListener('keydown',e=>{
     e.preventDefault();go('explore');requestAnimationFrame(()=>$('#search')?.focus())
   }
 })
-if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&location.pathname.startsWith('/LifeWindows/')){
+if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname==='pkuhanchao-lgtm.github.io'&&['/LifeWindows/','/LifeWindows/index.html'].includes(location.pathname)){
   navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{})
 }
 render(true)
