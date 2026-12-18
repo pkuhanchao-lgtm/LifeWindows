@@ -980,18 +980,18 @@
     },
     "checked": "2026-12-18",
     "zh": {
-      "title": "秋招定下的岗位，五月底突然没了",
+      "title": "秋招拿到 5 份录用通知，为什么到五月又开始投简历？",
       "finding": "研究者把加拿大毕业生的高校和雇佣记录联系起来。经济衰退时毕业的群体，起初收入损失明显，平均差距用了约八到十年才逐渐消退。",
       "limit": "数据来自加拿大 1982 至 1999 年间的记录。不能给今天某个毕业生预报收入，也无法据此断言多等一年再就业更好。",
-      "story": "国内一名毕业生秋招时从五份录用意向中选了一份。临近毕业，公司通知岗位取消。她重新打开招聘网站时，校招已接近尾声，很多社招岗位又要求有经验。她一下子夹在了两种招聘之间。",
-      "ask": "那年你给自己留了哪条退路？真到要用的时候，它还在吗？"
+      "story": "同一篇采访里，两个人都学过化学。一个姑娘从 5 份录用通知里选了一份，11 月签约，约好 7 月上班。5 月下旬岗位取消。校招快结束了，很多社招岗位又要经验。另一个人已经工作，后来回校读了两年软件工程，第二次毕业拿到近 10 份录用通知。",
+      "ask": "你在哪一天发现，自己少了一个选择？后来有没有把它找回来？"
     },
     "en": {
-      "title": "The job I accepted in autumn was gone by May",
+      "title": "Five offers in autumn. Why start over in May?",
       "finding": "Researchers linked Canadian university and employment records. Graduates entering a recession experienced an initial earnings loss that took roughly eight to ten years to fade on average.",
       "limit": "The data cover Canada from 1982 to 1999. They cannot forecast an individual’s pay today or establish that delaying a job search is preferable.",
-      "story": "A student in China chose one of five offers during autumn recruitment. Near graduation the company cancelled the position. Campus recruiting was almost over, and many other openings required experience. She found herself between two hiring cycles.",
-      "ask": "What alternative had you kept open? Was it still there when you needed it?"
+      "story": "Two graduates in China studied chemistry. One chose from five offers and signed in November for a July start. In late May the job vanished. Campus hiring was nearly over. The other went back for a two-year software engineering degree after working and graduated with nearly ten offers.",
+      "ask": "When did you realize an option had disappeared? Did you find a way back?"
     }
   },
   {
@@ -1255,6 +1255,1493 @@
       "limit": "This was a particular student population, field and programme. It cannot choose a mentor by gender for everyone. The story comes from a different programme.",
       "story": "A Berkeley student arrived without knowing where to start. A mentor helped with a résumé, introductions and lessons from earlier missteps. After being a mentee, the student went on to work for the programme.",
       "ask": "If someone two years ahead had time to look at one piece of your work, what would you bring?"
+    }
+  },
+  {
+    "id": "E37",
+    "windows": [
+      "W063"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat",
+      "zh": "美国皮肤科学会",
+      "en": "American Academy of Dermatology"
+    },
+    "account": {
+      "url": "https://www.alopecia.org.uk/blog/tanya-tells-us-about-her-experience-with-alopecia",
+      "zh": "Alopecia UK · Tanya 自述",
+      "en": "Alopecia UK · Tanya"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "洗头时掉了一把头发，医生会问什么？",
+      "finding": "美国皮肤科学会介绍，皮肤科医生会问脱发出现了多久、变化快不快，并检查头皮等部位。同一个人可能同时有几种原因。",
+      "limit": "单次掉发的数量和年龄都不足以判断原因。变化突然或令人担心时，可以直接就医，无需先攒够照片。",
+      "story": "Tanya 在上班时摸到后脑有一小块头发没了。当晚洗头又掉了好几把。她先在网上查，后来才由皮肤科医生确认是斑秃。",
+      "ask": "你还记得最早察觉变化的那一天，手边在做什么吗？"
+    },
+    "en": {
+      "title": "What will a doctor ask about hair loss?",
+      "finding": "A dermatologist may ask when hair loss began and how fast it changed, then examine the scalp and other affected areas. More than one cause can be present.",
+      "limit": "Age and a single handful of hair cannot identify the cause. Sudden or worrying changes deserve attention even without a photo diary.",
+      "story": "At work, Tanya felt a bare patch at the back of her head. That evening hair came out in handfuls as she washed it. She searched online before a dermatologist confirmed alopecia areata.",
+      "ask": "What were you doing the first time you noticed a change?"
+    }
+  },
+  {
+    "id": "E38",
+    "windows": [
+      "W069"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity",
+      "zh": "英国 NICE · NG246",
+      "en": "NICE · NG246"
+    },
+    "account": {
+      "url": "https://obesityuk.org.uk/about-us/patient-advocates/georgia-finch/",
+      "zh": "Obesity UK · Georgia 自述",
+      "en": "Obesity UK · Georgia"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "去看别的病，可以先不谈体重吗？",
+      "finding": "英国 NICE 建议医护人员每次讨论体重问题或测量前都先征得本人同意，注意谈话方式，避免评判。",
+      "limit": "这是关于如何开展对话的建议。是否需要测量、评估哪些风险，需要结合本次就诊目的来谈。",
+      "story": "Georgia 说自己一直知道体重不能定义她，难受的是别人的眼光。她在互助组织遇到有相似经历的人，终于觉得自己不再那么孤单。",
+      "ask": "除了秤上的数字，你希望这次就诊能帮你改善哪件日常小事？"
+    },
+    "en": {
+      "title": "Can this visit start with what brought me in?",
+      "finding": "NICE advises clinicians to ask permission each time before discussing weight or taking measurements and to approach the conversation without judgment.",
+      "limit": "This guidance concerns the conversation. Which measurements are useful depends on the reason for this visit and individual risks.",
+      "story": "Georgia describes how other people’s judgments affected her, even though she knew her weight did not define her. Meeting people with similar experiences in a support group helped her feel less alone.",
+      "ask": "What everyday activity would you like the visit to help with?"
+    }
+  },
+  {
+    "id": "E39",
+    "windows": [
+      "W071"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.nhs.uk/conditions/inflammatory-bowel-disease/",
+      "zh": "英国 NHS · 炎症性肠病",
+      "en": "NHS · Inflammatory bowel disease"
+    },
+    "account": {
+      "url": "https://www.crohnsandcolitis.org.uk/news-stories/blog-posts/jennys-story",
+      "zh": "Jenny · 本人自述",
+      "en": "Jenny · First-person account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "肚子不舒服，到了诊室先说哪件事？",
+      "finding": "英国 NHS 指出，炎症性肠病和肠易激综合征有些症状相似。便中出现血或黏液等情况应就医，大量出血或出现大血块需立即急诊。",
+      "limit": "这里的记录只为方便回忆。症状相似无法确定病因。不要为了记满几天而推迟求医。",
+      "story": "Jenny 十几岁时就发现便血，跑厕所的次数越来越多，生活受到影响。她回忆最初得到过别的解释，后来才确诊溃疡性结肠炎。",
+      "ask": "哪一个变化最影响你的生活，却最容易在诊室里漏掉？"
+    },
+    "en": {
+      "title": "Which details disappear by the time you see a doctor?",
+      "finding": "The NHS notes that inflammatory bowel disease and irritable bowel syndrome can share symptoms. Blood or mucus in the stool calls for medical attention. Heavy bleeding or large clots require emergency care.",
+      "limit": "Notes can help you recall symptoms. They cannot establish a diagnosis. Seek care without waiting to fill a diary.",
+      "story": "Jenny first noticed blood in her stool as a teenager. More frequent trips to the toilet disrupted her life. She recalls getting another explanation at first, before her eventual diagnosis of ulcerative colitis.",
+      "ask": "What change affects your day the most but tends to get left out at an appointment?"
+    }
+  },
+  {
+    "id": "E40",
+    "windows": [
+      "W073"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32088269/",
+      "zh": "Samuels 等 · JAAD 2020",
+      "en": "Samuels et al. · JAAD 2020"
+    },
+    "account": {
+      "url": "https://www.britishskinfoundation.org.uk/resources/read-beauty-pageant-winner-giorgias-story-of-her-struggle-with-acne",
+      "zh": "英国皮肤基金会 · Giorgia",
+      "en": "British Skin Foundation · Giorgia"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "因为痘痘不想出门，也值得说给医生听吗？",
+      "finding": "一项汇总 42 项研究的分析发现，痤疮与抑郁、焦虑有统计关联。不同年龄、地区和研究环境下，关联强度有差异。",
+      "limit": "相关性不能证明谁导致谁，更不能据此推断某个人的心理状态。生活受到怎样的影响，值得单独说出来。",
+      "story": "Giorgia 说她好几次因为皮肤状况没接到模特工作。她仍然想站上台，于是报名参加当地的一场比赛，后来拿了奖。",
+      "ask": "如果能先解决一种困扰，你最希望重新自在地做什么？"
+    },
+    "en": {
+      "title": "Does avoiding people because of acne belong in the conversation?",
+      "finding": "A meta-analysis of 42 studies found associations between acne and both depression and anxiety. The strength varied with age, setting and region.",
+      "limit": "The findings cannot establish the direction of cause or predict how one person feels. The impact on daily life deserves a separate conversation.",
+      "story": "Giorgia recalls being turned down for modeling jobs because of her skin. She still wanted to be on stage, so she entered a local pageant and won.",
+      "ask": "What would you like to feel comfortable doing again?"
+    }
+  },
+  {
+    "id": "E41",
+    "windows": [
+      "W075"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening",
+      "zh": "美国预防服务工作组 · 2025",
+      "en": "USPSTF · 2025"
+    },
+    "account": {
+      "url": "https://theros.org.uk/blog/my-diagnosis-left-me-stunned-daphnes-story/",
+      "zh": "英国皇家骨质疏松学会 · Daphne",
+      "en": "Royal Osteoporosis Society · Daphne"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "为什么两个人同岁，医生给的筛查建议不同？",
+      "finding": "美国预防服务工作组建议，65 岁及以上女性接受骨质疏松筛查。未满 65 岁的绝经后女性，若有风险因素，先评估骨折风险，风险增高时也建议筛查。",
+      "limit": "这是美国针对未确诊且无脆性骨折史等人群的预防建议。已有骨折等情况要单独评估。男性常规筛查的证据尚不足。",
+      "story": "接近 70 岁的 Daphne 一直很活跃。做完骨密度检查，听到陌生的评分和骨折风险，她那一晚完全没睡着。她后来记得最清楚的是当时如何得知结果。",
+      "ask": "下次拿到报告，哪个数字你想请医生用一件日常活动解释？"
+    },
+    "en": {
+      "title": "Why might two people the same age get different screening advice?",
+      "finding": "The US Preventive Services Task Force recommends osteoporosis screening for women 65 or older. For younger postmenopausal women with risk factors, it recommends assessment and screening if fracture risk is elevated.",
+      "limit": "This US guidance excludes people with known osteoporosis or prior fragility fractures, among others. Evidence on routine screening for men is insufficient.",
+      "story": "Daphne felt strong and active as she approached 70. After her bone density scan, she heard unfamiliar scores and talk of fracture risk. She could not sleep that night. How the results were delivered stayed with her.",
+      "ask": "Which number would you like someone to explain in terms of an everyday activity?"
+    }
+  },
+  {
+    "id": "E42",
+    "windows": [
+      "W077"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.ahrq.gov/health-literacy/improve/precautions/tool6.html",
+      "zh": "美国医疗研究与质量局 · 工具 6",
+      "en": "AHRQ · Tool 6"
+    },
+    "account": {
+      "url": "https://psnet.ahrq.gov/web-mm/lost-black-hole",
+      "zh": "AHRQ PSNet · 失访复盘",
+      "en": "AHRQ PSNet · Case review"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "出院了，还有一份报告谁来追？",
+      "finding": "美国医疗研究与质量局的随访工具把下一次联系的时间、方式以及谁需要跟进，列入医疗团队安排。离开前可以问清还有哪些结果没回来。",
+      "limit": "各机构的通知做法不同。没有收到电话，不能据此判断结果正常。医疗团队仍有责任跟进。",
+      "story": "一位患者出院后，有项检验需要重做。患者和接手的医生都不知道还在等结果。半年后，住院医生整理桌面时翻出原报告，才发现这件事被漏掉了。",
+      "ask": "如果约好的日期过去还没消息，你知道向哪一个部门查吗？"
+    },
+    "en": {
+      "title": "Who is waiting for the last result after discharge?",
+      "finding": "The US Agency for Healthcare Research and Quality describes planning when and how a care team will follow up and with whom. One question before leaving is which results are still pending.",
+      "limit": "Notification systems differ. Silence cannot establish that a result was normal. Follow-up remains a responsibility of the care team.",
+      "story": "A lab needed to repeat a test after a patient went home. Neither the patient nor the primary care doctor knew to expect a result. Six months later the hospital doctor found the original report while clearing a desk.",
+      "ask": "If the agreed date passes without a message, which office could you contact?"
+    }
+  },
+  {
+    "id": "E43",
+    "windows": [
+      "W078"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.ptsd.va.gov/understand_tx/present_centered_therapy.asp",
+      "zh": "美国退役军人事务部 · PCT",
+      "en": "VA National Center for PTSD · PCT"
+    },
+    "account": {
+      "url": "https://ptsd.va.gov/apps/AboutFace/whats-next-step/",
+      "zh": "AboutFace · Ron Whitcomb",
+      "en": "AboutFace · Ron Whitcomb"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "第一次去求助，得把那件事从头讲一遍吗？",
+      "finding": "美国国家创伤后应激障碍中心介绍，在一种聚焦当下的治疗中，来访者第一次见面时可以选择是否谈起那段经历，重点可以放在眼前的困难上。",
+      "limit": "这是特定疗法的安排。不同服务的流程可能不同，可以先问保密范围和暂停方式。不能凭一段回忆给自己下诊断。",
+      "story": "在一段只有 19 秒的访谈里，退役军人 Ron Whitcomb 谈的是承认自己需要帮助有多难。他把这一步看作自己做过的最勇敢的事。",
+      "ask": "不必写下经过。第一次联系时，你想先确认哪件事？"
+    },
+    "en": {
+      "title": "Will I have to tell the whole story at the first visit?",
+      "finding": "The US National Center for PTSD describes one option, present-centered therapy. Discussing the trauma in the first session is optional. The work can focus on current problems.",
+      "limit": "Other services may work differently. You can ask about confidentiality and how to pause. A memory alone cannot establish a diagnosis.",
+      "story": "In a 19-second interview, veteran Ron Whitcomb talks about how difficult it was to admit he needed help. He came to see that step as an act of courage.",
+      "ask": "Without describing what happened, what would you like to know before a first conversation?"
+    }
+  },
+  {
+    "id": "E44",
+    "windows": [
+      "W080"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://www.cochrane.org/evidence/CD004376_exercise-effective-therapy-treat-knee-osteoarthritis",
+      "zh": "Cochrane · CD004376",
+      "en": "Cochrane · CD004376"
+    },
+    "account": {
+      "url": "https://www.arthritis-uk.org/information-and-support/arthritis-stories/jeffs-story-how-a-tens-machine-helped-him-manage-knee-osteoarthritis/",
+      "zh": "Arthritis UK · Jeff",
+      "en": "Arthritis UK · Jeff"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "把“膝盖不好”说成“弯下去穿袜子很难”",
+      "finding": "一份有关膝骨关节炎的综述纳入 139 项试验。与不治疗、常规照护或少量教育相比，陆上运动组在结束时的身体功能平均好约 12.5 分，量表满分 100 分。",
+      "limit": "这是其中一组比较的平均值，改善对个人是否明显仍有不确定性。新出现的关节疼痛要另行判断，具体活动安排需因人而异。",
+      "story": "Jeff 说膝盖痛到连穿袜子、系鞋带都很难，楼梯要一级一级挪。他后来又能出门走路、打高尔夫。他的个人经历还包括其他处理方式。",
+      "ask": "你最想保留的那件事里，到底是哪个动作先难了起来？"
+    },
+    "en": {
+      "title": "When knee pain makes putting on a sock difficult",
+      "finding": "A review of knee osteoarthritis included 139 trials. In one comparison, physical function after land-based exercise was about 12.5 points better on a 100-point scale than with usual care, no treatment or limited education.",
+      "limit": "This is an average. How noticeable the difference is for an individual remains uncertain. New joint pain needs its own assessment and activity plans vary.",
+      "story": "Jeff struggled to bend his knee to put on socks or tie his shoes. He climbed stairs one step at a time. He describes getting back to walking and golf after trying several approaches.",
+      "ask": "Which part of the activity you want to keep became difficult first?"
+    }
+  },
+  {
+    "id": "E45",
+    "windows": [
+      "W001"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24986855/",
+      "zh": "Macnamara 等 · 2014",
+      "en": "Macnamara et al. · 2014"
+    },
+    "account": {
+      "url": "https://www.vam.ac.uk/blog/museum-life/connecting-with-historic-silver-through-modern-making",
+      "zh": "英国 V&A 博物馆 · 银器工艺",
+      "en": "V&A · Silversmiths"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "同一只鸟，你能用几种办法做出来？",
+      "finding": "一项跨领域的荟萃分析发现，刻意练习与表现之间的关系因领域而异。比如，练习可以解释音乐表现差异的约 21%，运动表现差异的约 18%。",
+      "limit": "这些比例描述群体内的差异，不能换算成个人该练几小时，更不能推出开始学手艺的年龄上限。",
+      "story": "伦敦 V&A 博物馆想让观众看懂银器制作，请年轻匠人围绕同一个鹧鸪图案展示三种工艺。成品上常混在一起的手法，这次被拆成了三部短片。",
+      "ask": "如果第一件交给别人看的作品只练一种手法，你会挑哪一种？"
+    },
+    "en": {
+      "title": "How many ways can you make the same bird?",
+      "finding": "A meta-analysis found that the relationship between deliberate practice and performance varied by field. Practice explained about 21% of the variation in music performance and 18% in sports.",
+      "limit": "These shares describe differences within groups. They give neither an individual practice quota nor a maximum age to start learning.",
+      "story": "The V&A invited early-career silversmiths to demonstrate three techniques using a partridge motif. Three short films separated processes that often appear together on a finished object.",
+      "ask": "Which single technique would you like someone to notice in a first piece?"
+    }
+  },
+  {
+    "id": "E46",
+    "windows": [
+      "W002"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30930813/",
+      "zh": "Ebrahimi 等 · 2019",
+      "en": "Ebrahimi et al. · 2019"
+    },
+    "account": {
+      "url": "https://www.toastmasters.org/magazine/magazine-issues/2018/sep2018/16-interview",
+      "zh": "Toastmasters · Lark Doley 访谈",
+      "en": "Toastmasters · Lark Doley"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "先答应我，这次别突然点我的名",
+      "finding": "一份纳入 30 项随机试验、共 1,355 人的综述发现，针对公众讲话恐惧的心理干预总体有帮助，研究中也有借助技术开展的干预。",
+      "limit": "综述评估的是成套干预。一次上台或一条录音练习的效果不能由此推定。",
+      "story": "Lark 第一次旁听就被临时点名，要谈一个她根本不认识的人。她回家觉得自己搞砸了。多年后有人再邀她去，先答应不点她的名。她去了，后来还加入了演讲俱乐部。",
+      "ask": "如果第一次可以自己选，先听一场、照稿读一段，还是请熟人陪练？"
+    },
+    "en": {
+      "title": "Can I come along without being called on?",
+      "finding": "A review of 30 randomized trials with 1,355 participants found that psychological interventions generally helped with fear of public speaking. Some used technology to deliver the intervention.",
+      "limit": "The review tested structured interventions. It cannot predict the effect of one speech or a short recording exercise.",
+      "story": "On her first visit, Lark was asked to speak about someone she did not know. She left feeling she had failed. Years later another member promised she could attend without being called on. She went, and later joined a club.",
+      "ask": "Would you prefer to listen first, read a short passage or rehearse with someone you know?"
+    }
+  },
+  {
+    "id": "E47",
+    "windows": [
+      "W005",
+      "W016"
+    ],
+    "kind": "experiment",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+      "zh": "Roediger 与 Karpicke · 2006",
+      "en": "Roediger & Karpicke · 2006"
+    },
+    "account": {
+      "url": "https://cdn.literacytrust.org.uk/media/documents/2015_07_07_free_research_-_books_unlocked_2014-15_Nd7XMwf.pdf",
+      "zh": "英国国家读写信托 · 读者反馈",
+      "en": "National Literacy Trust · Readers"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "合上书再聊，才知道自己漏了哪句",
+      "finding": "两项实验让学生读短文，然后重读或试着凭记忆复述。五分钟后测验，重读组表现较好。隔两天或一周再测，先前练过回忆的组记得更多。",
+      "limit": "短文记忆实验衡量的是记住了什么。它不能说明读书会一定让人坚持阅读，也不能决定怎样解读一本书。",
+      "story": "英国一个监狱读书项目的参与者说，大家读同一本书，自己漏掉的地方别人会提起来。另一位读者最珍惜的是，读完一本以后有人愿意坐下来谈它。",
+      "ask": "你上次和别人读出完全不同意思的，是哪一段？"
+    },
+    "en": {
+      "title": "What did the other reader catch that you missed?",
+      "finding": "In two experiments students reread passages or tried recalling them from memory. Rereading helped more on a test five minutes later. Prior recall practice helped more two days or a week later.",
+      "limit": "The experiments measured memory for passages. They cannot settle how to interpret a book or whether joining a group will keep you reading.",
+      "story": "A participant in a UK prison reading program remembered other readers bringing up things they had missed. Another valued having someone to sit and talk with after finishing a book.",
+      "ask": "Which passage did you and someone else read very differently?"
+    }
+  },
+  {
+    "id": "E48",
+    "windows": [
+      "W007"
+    ],
+    "kind": "experiment",
+    "source": {
+      "url": "https://news.st-andrews.ac.uk/archive/cheaper-than-couples-counselling-take-a-five-second-break",
+      "zh": "圣安德鲁斯大学 · 伴侣实验",
+      "en": "University of St Andrews · 2024"
+    },
+    "account": {
+      "url": "https://www.gottman.com/blog/manage-conflict-part-4/",
+      "zh": "Gottman Institute · Zach 自述",
+      "en": "Gottman Institute · Zach Brittle"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "一吵起来，身体先给了什么信号？",
+      "finding": "研究者请 81 对伴侣参加游戏，双方可以选择发给对方的刺耳声音有多响。强制短暂停顿，包括只停五秒，减少了相互加码的行为。",
+      "limit": "这是低强度冲突的实验任务。五秒并非日常争执的统一规则。遇到威胁或暴力时，优先离开危险并寻求安全支持。",
+      "story": "伴侣咨询师 Zach Brittle 描述自己的信号很具体，争执激烈时，后背会开始出汗。他建议事先商量暂停办法，也约好什么时候回来接着谈。",
+      "ask": "在一场安全的谈话里，你希望怎么开口说自己得先缓一缓？"
+    },
+    "en": {
+      "title": "What does your body do when an argument heats up?",
+      "finding": "In a game with 81 couples, partners could choose the volume of an unpleasant sound sent to each other. Enforced pauses, even five seconds, reduced retaliation.",
+      "limit": "This experiment modeled low-level conflict. Five seconds is no universal rule. Where threats or violence are involved, prioritize safety and seek support.",
+      "story": "Couples therapist Zach Brittle describes a very specific warning sign in his own arguments. His back starts to sweat. He suggests agreeing on a way to pause and a time to come back.",
+      "ask": "In a safe conversation, what words could you use to ask for a break?"
+    }
+  },
+  {
+    "id": "E49",
+    "windows": [
+      "W008"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.nga.gov/educational-resources/jack-in-pulpit-georgia-okeeffe",
+      "zh": "美国国家美术馆 · 观看练习",
+      "en": "National Gallery of Art"
+    },
+    "account": {
+      "url": "https://www.metmuseum.org/perspectives/met-stories-connection",
+      "zh": "大都会艺术博物馆 · 观众来信",
+      "en": "The Met · Visitor stories"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "往后退两步，画里多了什么？",
+      "finding": "美国国家美术馆用欧姬芙画的花引导观众先看一会儿，找出最先注意到的地方。她曾围绕这种花画过六幅作品，取景越来越近。",
+      "limit": "这是博物馆提供的一种观察练习。它无法给审美打分，也没有规定什么时候学才有效。",
+      "story": "一位观众回忆，小时候在大都会艺术博物馆被莫奈的《菊花》留住。走近看是一笔一笔的颜料，退后才看到亮桌面上的一瓶花。来回试了好几次，后来真的成了画家。",
+      "ask": "你愿意带另一个人走近哪张图，指给他看哪一笔？"
+    },
+    "en": {
+      "title": "What appears when you take two steps back?",
+      "finding": "The National Gallery of Art invites viewers to spend time with an O’Keeffe flower painting and notice what draws their eye first. She made six paintings of the plant, moving closer in each one.",
+      "limit": "This is a looking exercise. It supplies no score for taste and sets no age for developing it.",
+      "story": "As a child, a visitor at The Met stopped in front of Monet’s Chrysanthemums. Close up, there were energetic brushstrokes. Farther back, a vase on a polished table. The child kept testing the distance and grew up to become a painter.",
+      "ask": "Which picture would you take someone closer to, and what would you point out?"
+    }
+  },
+  {
+    "id": "E50",
+    "windows": [
+      "W011",
+      "W026"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+      "zh": "英国政府服务手册 · 可用性测试",
+      "en": "GOV.UK · Usability testing"
+    },
+    "account": {
+      "url": "https://insidegovuk.blog.gov.uk/2014/04/23/book-a-practical-driving-test-how-changing-the-wording-on-one-button-increased-clickthroughs-by-600/",
+      "zh": "英国驾考预约服务 · 实测记录",
+      "en": "DVSA · Booking service"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "没人给反馈，可能只是没点那个按钮",
+      "finding": "英国政府服务手册建议，让试用者完成一个具体任务，观察他们怎样做、卡在哪里。问题可以从“你刚才以为点了会发生什么”开始。",
+      "limit": "观察能暴露问题，单个试用者无法代表所有人。下面四个版本先后上线，用户构成和时间也可能影响结果。",
+      "story": "英国驾考预约团队试了四种按钮文字。写着“给反馈”时，10% 的人点到下一页。写着“完成”时，其中一个版本有 65% 的人点过去。这是点击率，还没算谁真正填了问卷。",
+      "ask": "第一次公开作品后，如果只能旁观一个人用两分钟，你最想看哪一步？"
+    },
+    "en": {
+      "title": "Was the feedback button the problem?",
+      "finding": "The UK government service manual recommends giving a participant a specific task and watching where they hesitate. One follow-up is to ask what they expected a click to do.",
+      "limit": "One tester cannot represent everyone. The four versions below ran in succession, so changes over time and in the audience could matter.",
+      "story": "The UK driving test team tried four labels. With “Give feedback,” 10% clicked through to the next page. With “Finish,” 65% did. Those figures count clicks, before anyone completed the survey.",
+      "ask": "If you could watch one person use your first public release for two minutes, which step would you watch?"
+    }
+  },
+  {
+    "id": "E51",
+    "windows": [
+      "W013",
+      "W023"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates",
+      "zh": "GitHub Docs · 模板",
+      "en": "GitHub Docs · Templates"
+    },
+    "account": {
+      "url": "https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/",
+      "zh": "GitHub 亚太区活动团队 · 复盘",
+      "en": "GitHub · APAC events"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "下次办活动，谁还记得那十几步？",
+      "finding": "GitHub 的协作指南说明，问题和变更请求可以各设模板，让提交者知道要提供哪些信息。可以先把一次交付拆成下次还会问到的几项。",
+      "limit": "这是协作工具的使用方式。谁能批准变更、谁负责交付，需要团队自行约定，模板里也不应留下客户私密资料。",
+      "story": "GitHub 亚太区活动团队担心贴错链接或写错活动名，给线上讲座和线下活动分别建了表。流程变动时，由一人说明改动，另一人检查，决定也有了可以回看的记录。",
+      "ask": "如果你下周休假，谁能接过这张空表，又由谁确认最后一版？"
+    },
+    "en": {
+      "title": "Who will remember all the steps next time?",
+      "finding": "GitHub documents how issue and pull request templates can tell contributors which information to include. A starting point is to extract the questions that recur on every handoff.",
+      "limit": "Teams still need to agree on who approves and delivers a change. Keep private client details out of reusable forms.",
+      "story": "GitHub’s Asia-Pacific events team had to avoid wrong links and misspelled campaign names. They made separate forms for webinars and in-person events. A change to the process now has an author, a reviewer and a record of the decision.",
+      "ask": "If you took next week off, who could use the blank form, and who would approve the result?"
+    }
+  },
+  {
+    "id": "E52",
+    "windows": [
+      "W019"
+    ],
+    "kind": "experiment",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17576282/",
+      "zh": "Lieberman 等 · 2007",
+      "en": "Lieberman et al. · 2007"
+    },
+    "account": {
+      "url": "https://www.mind.org.uk/information-support/your-stories/supervising-my-stress/",
+      "zh": "Mind · Jessica 自述",
+      "en": "Mind · Jessica"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "难得轻松了一天，才发现平时有多紧绷",
+      "finding": "一项脑成像实验让参与者观看带有负面情绪的图片。给情绪命名时，与其他编码任务相比，研究者观察到杏仁核反应减弱。",
+      "limit": "实验测的是特定任务中的脑活动。它无法证明写下一个词就能缓解长期压力，或说明一个人是否需要治疗。",
+      "story": "Jessica 为英国公益组织 Mind 写过一篇关于压力的文章。她说，写那篇文章时还没意识到自己一直处于压力中。偶尔有一天放松下来，她才注意到平常心跳快、思绪停不住。",
+      "ask": "最近有没有一个特别轻松的片刻，让你看清自己平时在扛什么？"
+    },
+    "en": {
+      "title": "A quiet day can reveal how tense the others feel",
+      "finding": "In a brain imaging experiment, participants looked at negative emotional images. Naming the emotion was associated with a lower amygdala response than other ways of encoding the images.",
+      "limit": "The study measured brain activity during a task. It cannot tell us whether one word will ease long-term stress or whether a person needs treatment.",
+      "story": "Jessica had already written about stress for the charity Mind. It took an unusually calm day for her to realize how constant the strain had been. That contrast made her racing thoughts and pounding heart stand out.",
+      "ask": "Has an unexpectedly easy moment helped you notice what you usually carry?"
+    }
+  },
+  {
+    "id": "E53",
+    "windows": [
+      "W017",
+      "W022"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.moe.gov.cn/jyb_xwfb/s271/202005/t20200529_460330.html",
+      "zh": "教育部 · 2020 年答记者问",
+      "en": "China’s Ministry of Education · 2020"
+    },
+    "account": {
+      "url": "https://jrjm.zufedfc.edu.cn/info/1077/6701.htm",
+      "zh": "浙江财经大学东方学院 · 校友分享",
+      "en": "Dongfang College · Alumni panel"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "本科毕业后，换专业还有哪条路？",
+      "finding": "中国教育部 2020 年的政策解读介绍了第二学士学位的主要招生对象，包括符合条件的当年本科毕业生，以及近三年毕业并获学士学位、当时未就业的部分往届生。",
+      "limit": "这是当时的政策说明。具体开放哪些专业、工作经历是否影响申请、何时截止，要向当年招生院校核实。再读两年也有生活和收入成本。",
+      "story": "在一次校友分享会上，两位毕业生介绍了自己分别进入税收学和经济学专业的经历。一位讲为什么选第二个专业，另一位把两年的课程和备考内容拆开给学弟学妹看。",
+      "ask": "你想换的那份工作，究竟缺一个学位，还是缺一段做过这件事的经历？"
+    },
+    "en": {
+      "title": "Can a graduate go back for a different major?",
+      "finding": "In 2020 China’s Ministry of Education described who second bachelor’s programs primarily served. Groups included qualifying new graduates and certain graduates from the previous three years who held a degree and were not employed.",
+      "limit": "Check current programs, employment rules and dates with the institution. Another two years of study also carries living costs and forgone income.",
+      "story": "Two alumni returned to explain how they entered programs in taxation and economics. One discussed choosing another field. The other went through two years of courses and how to prepare for admission.",
+      "ask": "Does the job you want require another degree or evidence that you can do the work?"
+    }
+  },
+  {
+    "id": "E54",
+    "windows": [
+      "W020"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.bls.gov/emp/frequently-asked-questions.htm",
+      "zh": "美国劳工统计局 · 就业预测说明",
+      "en": "US Bureau of Labor Statistics"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/games/2026/sep/01/xbox-layoffs-microsoft",
+      "zh": "卫报 · 游戏开发者访谈",
+      "en": "The Guardian · Game developers"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "两张行业趋势图，能直接放在一起比吗？",
+      "finding": "美国劳工统计局提醒，历次就业预测可能用到不同的行业和职业分类，历史数据和预测办法也会修订。对照两张图前，先查它们怎么划行业。",
+      "limit": "总体就业趋势很难回答某个项目组会不会保留。美国的分类和用工情形也不能原样套到其他地区。",
+      "story": "奥斯汀一家游戏工作室的 Anne 回忆，线上会议里员工的摄像头和麦克风都关着。接到裁员通知后，同事们趁聊天频道关闭前赶紧互相道别。",
+      "ask": "在你熟悉的行业，哪类工作换了一个名字还在，哪一道工序真的没人再做了？"
+    },
+    "en": {
+      "title": "Do these two industry charts count the same jobs?",
+      "finding": "The US Bureau of Labor Statistics cautions that successive projections can differ in industry and occupation definitions, revisions to historical data and methods. Check the categories first.",
+      "limit": "An industry trend cannot tell you whether a particular team will survive. Definitions and labor markets also differ across countries.",
+      "story": "Anne, who worked at a game studio in Austin, recalls a layoff call with employees’ cameras and microphones switched off. Colleagues rushed to say goodbye before their chat channel closed.",
+      "ask": "Which task in your field survived under a new name, and which disappeared?"
+    }
+  },
+  {
+    "id": "E55",
+    "windows": [
+      "W021",
+      "W025"
+    ],
+    "kind": "cohort",
+    "source": {
+      "url": "https://journals.aom.org/doi/abs/10.5465/amj.2012.0522",
+      "zh": "Raffiee 与 Feng · 2014",
+      "en": "Raffiee & Feng · 2014"
+    },
+    "account": {
+      "url": "https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box",
+      "zh": "英国商业银行 · 创业者访谈",
+      "en": "British Business Bank · Founders"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "第一批订单能不能先放在周末做？",
+      "finding": "一项创业路径研究发现，先保留受雇工作、同时经营业务，后来转为全职自雇的人，比直接从受雇转为全职自雇的人更可能持续经营。",
+      "limit": "两组人原有条件可能不同。研究不能保证先做副业就会成功。开始前要核实合同、利益冲突、合规要求和能承担的损失。",
+      "story": "Kevin 和 David 原本在金融行业工作。他们想试试能否给别人家的狗做鲜食。起初两个人趁周末备餐，再亲自送到客户手里。",
+      "ask": "如果暂时不辞职，最小的一单怎样从接洽一路做到交付？"
+    },
+    "en": {
+      "title": "Could the first orders fit into a weekend?",
+      "finding": "A study of business entry found higher survival among people who started a business alongside paid work and later moved into full-time self-employment than among those who switched directly.",
+      "limit": "The groups could differ beforehand. A side project offers no guarantee. Check employment terms, conflicts, local rules and what you can afford to lose.",
+      "story": "Kevin and David worked in finance. To try a fresh dog food service, they spent weekends preparing meals and delivering them to customers themselves.",
+      "ask": "Could you handle one order from first inquiry to delivery alongside your current work?"
+    }
+  },
+  {
+    "id": "E56",
+    "windows": [
+      "W029",
+      "W034"
+    ],
+    "kind": "field",
+    "source": {
+      "url": "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness/",
+      "zh": "Google re:Work · 团队研究",
+      "en": "Google re:Work · Team study"
+    },
+    "account": {
+      "url": "https://zporigin.leaddev.com/culture/encouraging-autonomy-within-engineering-teams",
+      "zh": "LeadDev · 工程团队复盘",
+      "en": "LeadDev · Engineering team"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "当了负责人，还要替大家安排每一步吗？",
+      "finding": "Google 的内部研究考察了工程和销售领域的 180 个团队。团队成员是否清楚预期、完成过程和工作结果，是研究者归纳的团队效能相关因素之一。",
+      "limit": "这是特定公司的内部研究，不能证明采用某种排期就能提高团队表现。目标清楚和成员自主可以同时存在。",
+      "story": "一位技术负责人写到，团队用六周为一轮。开始前说清楚想改善什么，做原型验证。轮内具体怎样组织工作，留给团队自己决定。",
+      "ask": "上次你忍不住把活接回来，缺的是交付标准、决策权限，还是求助时机？"
+    },
+    "en": {
+      "title": "Does leading mean planning every step?",
+      "finding": "Google studied 180 engineering and sales teams. Among the factors associated with effectiveness was clarity about expectations, how to meet them and the consequences of the work.",
+      "limit": "One company’s study cannot establish an ideal schedule. Clear expectations can coexist with autonomy.",
+      "story": "An engineering leader describes six-week cycles. Teams identify a goal and test a prototype before building. The teams choose how to organize their work within each cycle.",
+      "ask": "The last time you took a task back, was the gap in expectations, authority or knowing when to ask for help?"
+    }
+  },
+  {
+    "id": "E57",
+    "windows": [
+      "W030",
+      "W037"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://legacy.sba.gov/es/guia-de-negocios/planifique-su-empresa/investigacion-de-mercado-y-analisis-competitivo",
+      "zh": "美国小企业管理局 · 市场调查",
+      "en": "US Small Business Administration"
+    },
+    "account": {
+      "url": "https://legacy.sba.gov/success-story/your-mark-get-set-bake-granola-business",
+      "zh": "美国小企业管理局 · 谷物食品创业者",
+      "en": "SBA · Best Ever Granola"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "自己卖十袋，和让商店进十袋货",
+      "finding": "美国小企业管理局的市场调查指引建议先核实需求、客户在哪里、可选的替代品与价格。换一种卖法，可以重新查一遍谁付款、谁补货。",
+      "limit": "这是调查思路。个案披露的销售占比不能用来估算利润，进入零售渠道还要核实当地规则、账期和成本。",
+      "story": "Kaminski 起步时在通过检查的自家厨房烤麦片，自己装袋、贴标签。后来租下商用场地。报道时，她的销售额已有近八成来自批发。",
+      "ask": "假如下周有店来补货，你现在最费时间的那一步还能自己做完吗？"
+    },
+    "en": {
+      "title": "Selling ten bags to shoppers or ten to a store",
+      "finding": "The US Small Business Administration suggests checking demand, location, alternatives and pricing. When a sales channel changes, check who pays and who places the next order.",
+      "limit": "Sales share does not reveal profit. Local rules, payment timing and costs vary by channel.",
+      "story": "Kaminski started with an inspected home kitchen, bagging and labeling granola herself. She later rented commercial space. By the time of the profile, nearly 80% of her sales came through wholesale distribution.",
+      "ask": "If a shop needed a refill next week, which part of the job would take longer than you could spare?"
+    }
+  },
+  {
+    "id": "E58",
+    "windows": [
+      "W031"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://handbook.gitlab.com/handbook/total-rewards/compensation/",
+      "zh": "GitLab 公开薪酬手册",
+      "en": "GitLab compensation handbook"
+    },
+    "account": {
+      "url": "https://staffeng.com/stories/joy-ebertz/",
+      "zh": "StaffEng · Joy Ebertz 访谈",
+      "en": "StaffEng · Joy Ebertz"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "晋升会上，哪件事能由别人替你讲清？",
+      "finding": "GitLab 的公开手册把已经在承担下一职级工作作为晋升判断的依据。问清一项别人可以核实的成果，有助于把职级描述翻译成具体工作。",
+      "limit": "每家公司都有自己的评审方式和岗位预算。这里介绍的两家企业流程各异。承担更多工作并不构成晋升承诺。",
+      "story": "Joy 回忆在 Box 申请晋升时，工程师自己对照标准整理材料，经理另写推荐意见。评审若未通过，会有反馈，还可以补交信息或下次再试。",
+      "ask": "如果评审的人没跟你共事过，哪一项前后变化最值得给他看？"
+    },
+    "en": {
+      "title": "What could someone else explain about your work?",
+      "finding": "GitLab’s public handbook describes promotions as recognition for people already operating at the next level. Ask for an example of a result another person could verify.",
+      "limit": "These companies have different processes. Outcomes also depend on roles and budgets. Additional work alone cannot guarantee promotion.",
+      "story": "Joy recalls preparing her own case against an engineering rubric at Box. Her manager added a separate recommendation. An unsuccessful review came with feedback and the chance to appeal or try again.",
+      "ask": "Which before-and-after result would make sense to someone who has never worked with you?"
+    }
+  },
+  {
+    "id": "E59",
+    "windows": [
+      "W035",
+      "W025"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://freelancersunion.org/the-freelancers-guide-to-getting-paid-on-time/",
+      "zh": "Freelancers Union · 付款指引",
+      "en": "Freelancers Union · Payment guide"
+    },
+    "account": {
+      "url": "https://blog.freelancersunion.org/2015/09/23/who-one-freelancer-called-after-waiting-120-days-get-paid/",
+      "zh": "自由职业者 · 收款复盘",
+      "en": "Freelancers Union · Member account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "小单次次结清，换成大单还照老规矩吗？",
+      "finding": "美国自由职业者组织建议把工作范围、价格和付款条件写清，范围改变时再确认变更。咨询服务也可以把不包含的工作列出来。",
+      "limit": "这份指引来自美国。合同效力、付款要求和追索渠道要按所在地与具体约定核实。",
+      "story": "一位设计师接过同一客户好几次小单，结款都很快。后来客户把名片、折页和网站放到一单里。前两笔到账，尾款催了又催。她回忆，等了 120 天才收到钱。",
+      "ask": "上次客户说“顺手再加一个”，你有没有问过交期和费用要怎样变？"
+    },
+    "en": {
+      "title": "A reliable small client offers a much bigger job",
+      "finding": "Freelancers Union suggests writing down scope, rates and payment terms, then getting approval for changes. A consultant can also specify what falls outside the engagement.",
+      "limit": "This is US guidance. Local law and the actual agreement determine obligations and remedies.",
+      "story": "A designer had been paid promptly on several small jobs. Then one assignment grew to include print materials and a website. Two installments arrived. After repeated reminders, she reports waiting 120 days to get paid.",
+      "ask": "The last time someone asked for one small extra, did you agree on a new delivery date or fee?"
+    }
+  },
+  {
+    "id": "E60",
+    "windows": [
+      "W039",
+      "W034"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.atlassian.com/software/confluence/templates/transition-plan",
+      "zh": "Atlassian · 交接计划",
+      "en": "Atlassian · Transition planning"
+    },
+    "account": {
+      "url": "https://buffer.com/resources/time-off-after-hiring/",
+      "zh": "Buffer · 七周离岗复盘",
+      "en": "Buffer · Seven weeks away"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "休假七周，回来后哪些事不用再接手？",
+      "finding": "Atlassian 的交接计划建议把岗位转换中的职责与知识写下来，方便接手的人延续工作。可以从最常有人问的那件小事写起。",
+      "limit": "这是帮助团队交接的工具。短期离岗和正式离职的权限处理不同，账号和保密资料应走组织规定的渠道。",
+      "story": "Buffer 一位负责人休假前补写了流程，还录了视频。回来后挨个问同事哪些事值得重排。原本暂时代管的外部机构联系工作，后来索性留给了接手人。",
+      "ask": "下周你不在，哪位合作方还会照旧只找你一个人？"
+    },
+    "en": {
+      "title": "Which responsibilities can stay with the person who covered?",
+      "finding": "Atlassian’s transition plan helps a team record responsibilities and pass on working knowledge. Start with something people repeatedly ask you to explain.",
+      "limit": "Temporary cover and a permanent departure have different access requirements. Use approved channels for accounts and confidential information.",
+      "story": "Before seven weeks away, a Buffer manager documented processes and recorded videos. On returning, the manager asked teammates what should change. A temporary contact for an outside agency kept the role.",
+      "ask": "If you were away next week, which partner would still know only your name?"
+    }
+  },
+  {
+    "id": "E61",
+    "windows": [
+      "W012",
+      "W042"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://moneysmart.gov.au/budgeting/avoiding-sales-pressure",
+      "zh": "澳大利亚 Moneysmart",
+      "en": "Moneysmart Australia"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/money/2025/dec/01/the-one-change-that-worked-i-used-to-be-a-compulsive-shopper-until-i-hit-upon-a-simple-trick",
+      "zh": "卫报 · 消费者自述",
+      "en": "The Guardian · First-person account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "等到明天，还想买这双鞋吗？",
+      "finding": "澳大利亚 Moneysmart 建议，在销售压力下先看这笔钱会不会挤掉账单和其他目标，再问自己现在是否需要。拿不准时给自己一点考虑时间。",
+      "limit": "延迟多久由自己定。下文的 24 小时是作者试过的办法，不能套到紧急需求或价格有明确时限的所有场合。",
+      "story": "一名学生收到工资到账通知，很快打开好几个购物软件，连尺码不对的鞋都放进了购物篮。后来改成先放一天，第二天再决定。多出来的时间让这名学生开始算这笔钱够不够花。",
+      "ask": "哪笔开销隔一天你还愿意付，哪一笔当天晚上就忘了？"
+    },
+    "en": {
+      "title": "Would you still want those shoes tomorrow?",
+      "finding": "Australia’s Moneysmart suggests checking what a purchase would leave for bills and other goals. Ask whether it is needed now and allow time to think when unsure.",
+      "limit": "The 24-hour pause in this account was a personal experiment. Urgent needs and genuine deadlines may call for a different approach.",
+      "story": "When a paycheck arrived, a student opened shopping apps and even put shoes in the wrong size in the basket. Later the student began waiting a day before checking out. That left time to ask what was affordable.",
+      "ask": "Which purchase would you still make tomorrow, and which would you forget by tonight?"
+    }
+  },
+  {
+    "id": "E62",
+    "windows": [
+      "W015"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.mind.org.uk/information-support/types-of-mental-health-problems/hoarding/helping-someone-who-hoards/",
+      "zh": "英国 Mind · 如何支持他人",
+      "en": "Mind · Supporting someone"
+    },
+    "account": {
+      "url": "https://www.mind.org.uk/media/12454/hoarding-2022.pdf",
+      "zh": "Mind · 当事人口述，第 7 页",
+      "en": "Mind · Personal account, p. 7"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "亲人拎着垃圾袋来帮忙，为什么更难受了？",
+      "finding": "英国公益组织 Mind 提醒，帮助有囤积困难的人时，要尊重本人对物品的决定。看上去不值钱的东西，主人可能很在意。",
+      "limit": "普通杂乱不能据此诊断为囤积障碍。若有消防或通行等安全隐患，应及时寻求适当的专业协助。",
+      "story": "一位当事人说，家里久未招待亲友吃饭，自己既难为情又内疚。亲人想帮忙，直接带着垃圾袋上门，反而让这位当事人更受打击。",
+      "ask": "如果只腾出一小块地方，你希望它先能用来做什么？"
+    },
+    "en": {
+      "title": "When family turns up with garbage bags",
+      "finding": "The charity Mind advises people supporting someone who hoards to respect that person’s decisions. An item with little obvious value can matter deeply to its owner.",
+      "limit": "Ordinary clutter alone cannot establish a diagnosis. Seek appropriate professional help promptly if access or fire safety is at risk.",
+      "story": "One contributor felt embarrassed about the house and guilty about no longer hosting family meals. Relatives arrived with trash bags to help. The visit made the contributor feel worse.",
+      "ask": "If you reclaimed one small space, what would you want to do there first?"
+    }
+  },
+  {
+    "id": "E63",
+    "windows": [
+      "W046"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://moneysmart.gov.au/property-investment/buying-an-investment-property",
+      "zh": "澳大利亚 Moneysmart · 出租房",
+      "en": "Moneysmart · Rental property"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/money/2012/feb/03/why-quite-buy-to-let",
+      "zh": "卫报 · 一位房东的选择",
+      "en": "The Guardian · A landlord"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "房租每月到账，房东能消失一个月吗？",
+      "finding": "澳大利亚 Moneysmart 建议，考虑出租房时同时估算空置期、维修保养和委托管理等成本。没租客时，有些开支仍然要付。",
+      "limit": "资料来自澳大利亚，案例在英国。税费、维修和安全责任依当地规则与合同而变。这里没有给出预期回报率。",
+      "story": "Patrick 当初想为收入和退休作准备。他回忆，即使安全检查办妥，也会惦记万一发生火灾，住在里面的人怎么办。后来他算了自己的收入，也重新想了想当房东的责任，最终退出。",
+      "ask": "你手里的这项收入，如果七天收不到消息，谁得替你接电话？"
+    },
+    "en": {
+      "title": "Can you step away for a month while rent comes in?",
+      "finding": "Australia’s Moneysmart suggests accounting for vacancy, maintenance and management fees. Some costs continue even when a property has no tenant.",
+      "limit": "The guidance is Australian and the account is British. Local rules and contracts govern costs and responsibilities. No return is forecast here.",
+      "story": "Patrick became a landlord with income and retirement in mind. He worried about what a fire could mean for tenants even with safety checks in place. After reconsidering the income he needed and the responsibilities involved, he exited.",
+      "ask": "If you were unreachable for a week, who would have to take the calls?"
+    }
+  },
+  {
+    "id": "E64",
+    "windows": [
+      "W047"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_request-change-bill-due-date_worksheet.pdf",
+      "zh": "美国消费者金融保护局 · 账单表",
+      "en": "US CFPB · Bill worksheet"
+    },
+    "account": {
+      "url": "https://www.stepchange.org/about-us/who-we-help/matt.aspx",
+      "zh": "StepChange · Matt 自述",
+      "en": "StepChange · Matt"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "发薪日和交账单那天，总差几天",
+      "finding": "美国消费者金融保护局的工作表建议，把收入日和各笔账单的到期日放在同一本日历上，再判断是否值得询问出账方能不能调日期。",
+      "limit": "改日期不等于减少欠款，是否允许、何时生效要向出账方确认。若收入本身不够支付，应尽早联系正规支持渠道。",
+      "story": "Matt 做咖啡师时排班不固定，很难计划支出。家人帮他还掉部分借款，他答应每月还 50 英镑。但先付完家用，剩下的钱仍不够，他又开始借钱。",
+      "ask": "把下次进账圈起来，它之前有哪一笔钱需要先想办法？"
+    },
+    "en": {
+      "title": "When payday falls just after the bills",
+      "finding": "A US Consumer Financial Protection Bureau worksheet suggests putting income and bill dates on the same calendar before asking a provider about a due date change.",
+      "limit": "A change cannot reduce the debt itself. Confirm availability and timing with each provider. Seek qualified help early if income falls short.",
+      "story": "Matt worked variable hours as a barista. After relatives helped pay down loans, he agreed to repay them £50 a month. Once household bills were covered, he still fell short and began borrowing again.",
+      "ask": "Which bill comes just before your next income arrives?"
+    }
+  },
+  {
+    "id": "E65",
+    "windows": [
+      "W048"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.moneyhelper.org.uk/en/savings/how-to-save/getting-into-the-savings-habit",
+      "zh": "英国 MoneyHelper · 储蓄目标",
+      "en": "MoneyHelper · Savings goals"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/money/2008/apr/05/firsttimebuyers",
+      "zh": "卫报 · 首套房读者来信",
+      "en": "The Guardian · Reader letter"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "攒够首付的那天，还一定要买吗？",
+      "finding": "英国 MoneyHelper 建议按用途和预计用钱时间区分储蓄目标。日常备用、计划旅行、准备买房，动用这笔钱的时间各不相同。",
+      "limit": "购房来信里的价格和贷款条件只属于当时当地的情形。这笔账要按你自己的现金流和最新条件重算。",
+      "story": "两位读者一起为第一套房存了几年钱。眼看要买，贷款报价却上调了。交易没成，重新算下来，当时继续租房每月能多留 400 英镑。他们开始想，存下来的首付还可以用来做什么。",
+      "ask": "把目标金额遮住，你最想用这笔钱买回生活里的哪种自由？"
+    },
+    "en": {
+      "title": "Do you still want the house once you have the deposit?",
+      "finding": "The UK’s MoneyHelper suggests distinguishing savings goals by purpose and when the money will be needed. Emergency funds, trips and home purchases have different horizons.",
+      "limit": "The letter reflects local prices and loan terms at one point in time. Your calculation depends on your own cash flow and current terms.",
+      "story": "After years of saving for a first home, a couple faced a higher mortgage quote. The purchase fell through. They calculated that renting would leave them £400 more each month at the time. Their next question was what to do with the deposit.",
+      "ask": "Hide the target amount for a moment. What freedom would the money buy you?"
+    }
+  },
+  {
+    "id": "E66",
+    "windows": [
+      "W049"
+    ],
+    "kind": "rule",
+    "source": {
+      "url": "https://www.court.gov.cn/zixun/xiangqing/233181.html",
+      "zh": "中国民法典 · 第 688 条",
+      "en": "Chinese Civil Code · Art. 688"
+    },
+    "account": {
+      "url": "https://ycsfy.hncourt.gov.cn/public/detail.php?id=3264",
+      "zh": "河南永城市法院 · 借款纠纷",
+      "en": "Yongcheng court · Loan dispute"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "朋友借的钱，银行为什么找我还？",
+      "finding": "中国内地民法典第 688 条规定了连带责任保证。债务人不履行到期债务或发生约定情形时，债权人可以要求保证人在其保证范围内承担责任。",
+      "limit": "保证方式、范围和期间都很重要。仅凭纸上有签名，无法判断个人责任。准备签字或已经出现纠纷，应请专业人士核对原件。",
+      "story": "一位朋友向银行借了 20 万元，杨某在合同里明确承诺为本息承担连带保证责任。借款人失联后，法院判决杨某负连带清偿责任。执行时，杨某的财产被查封、冻结。",
+      "ask": "签名旁边写的是哪一种身份，最坏情况下自己要承担什么？"
+    },
+    "en": {
+      "title": "Why is the bank asking me to repay a friend’s loan?",
+      "finding": "Article 688 of the Civil Code in mainland China covers joint and several guarantees. On default at maturity or another agreed event, the creditor can seek payment from the guarantor within the agreed scope.",
+      "limit": "The form, scope and period matter. A signature alone cannot tell us the outcome. Seek qualified advice on the actual document.",
+      "story": "A friend borrowed 200,000 yuan from a bank. Yang expressly guaranteed principal and interest jointly and severally. After the borrower disappeared, a court held Yang liable. Enforcement reached Yang’s assets.",
+      "ask": "What role appears beside the signature, and what could that role cost you?"
+    }
+  },
+  {
+    "id": "E67",
+    "windows": [
+      "W052"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://guangxi.chinatax.gov.cn/nsfw/nszx/rdwd/202607/t20260713_435823.html",
+      "zh": "广西税务 · 2025 年度汇算答疑",
+      "en": "Guangxi tax service · 2025 filing"
+    },
+    "account": {
+      "url": "https://www.chinatax.gov.cn/chinatax/n810219/c102025/c5196168/content.html",
+      "zh": "国家税务总局 · 案例二",
+      "en": "China’s tax administration · Case 2"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "收入明细上，怎么有一家没去过的公司？",
+      "finding": "中国内地税务部门就 2025 年度汇算说明，对一条或多条申报信息有异议，可按实际情况通过个人所得税应用提交申诉理由和相关信息。",
+      "limit": "不熟悉的单位名称需要核实。收入性质、代发关系和当期办理方法请向官方渠道确认。不要公开身份证件、工资单或账户截图。",
+      "story": "湖北一名纳税人办理 2022 年度汇算时发现异常。税务部门要求有关单位说明劳动合同和付款流水，对方无法提供。单位随后更正了申报，纳税人也办完了汇算。",
+      "ask": "第一次核对收入，你最想先弄清哪一行的来历？"
+    },
+    "en": {
+      "title": "Who is the employer you have never worked for?",
+      "finding": "For mainland China’s 2025 annual reconciliation, the tax service described how to dispute individual or multiple records through the official income tax app, explaining the reasons accurately.",
+      "limit": "An unfamiliar name needs checking. Payers and employers may differ. Confirm the current process with the tax service and keep identity and income records private.",
+      "story": "A taxpayer in Hubei spotted an unexpected employer in the 2022 filing. The company could not produce the contract or bank records requested by officials. It corrected the report and the taxpayer completed the filing.",
+      "ask": "Which entry would you most want to trace on your first review?"
+    }
+  },
+  {
+    "id": "E68",
+    "windows": [
+      "W053",
+      "W042"
+    ],
+    "kind": "rule",
+    "source": {
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2024/art_0aea188276a44f0baf940ab95ee00e0a.html",
+      "zh": "消费者权益保护法实施条例 · 第 10 条",
+      "en": "China’s consumer rules · Art. 10"
+    },
+    "account": {
+      "url": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202404/t20240401_496829.html",
+      "zh": "法治日报 · 会员试用调查",
+      "en": "Legal Daily · Trial subscriptions"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "只想用一次滤镜，怎么付了一整年？",
+      "finding": "中国内地消费者权益保护法实施条例第 10 条要求，使用自动续费等方式的经营者应在接受服务前和续费等日期前，以显著方式提醒消费者。",
+      "limit": "初次付费和自动续费是两个环节。能否退款还要看订单、条款和实际过程。先从官方订阅记录核对付款周期与下次日期。",
+      "story": "郑州一位消费者为了用一个滤镜下载修图应用。她以为试用一周后才开始收费，却发现已扣了 98 元年费。向客服提出退款时，又被告知已经使用过服务。",
+      "ask": "有哪一笔固定支出，你到现在还以为是按次付的？"
+    },
+    "en": {
+      "title": "One photo filter, a whole year’s fee",
+      "finding": "Article 10 of mainland China’s consumer protection implementing regulations requires prominent notice before acceptance of an auto-renewing service and before renewal.",
+      "limit": "Initial charges and renewals are different events. Refunds depend on the actual order and terms. Check the billing cycle and next date in the official subscription record.",
+      "story": "A reader in Zhengzhou downloaded an editing app for a single filter. She thought billing would start after a week. Instead she found a 98-yuan annual charge. Support declined her refund request, citing use of the service.",
+      "ask": "Which recurring charge did you think was a one-time purchase?"
+    }
+  },
+  {
+    "id": "E69",
+    "windows": [
+      "W055",
+      "W060"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://support.apple.com/zh-cn/102631",
+      "zh": "Apple 支持 · 遗产联系人",
+      "en": "Apple Support · Legacy Contacts"
+    },
+    "account": {
+      "url": "https://legalinfo.moj.gov.cn/zxxfyasf/202608/t20260831_539090.html",
+      "zh": "司法部智慧普法 · 手机号纠纷",
+      "en": "China’s legal information portal"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "一张手机卡停掉以前，先想想它连着什么",
+      "finding": "Apple 的遗产联系人流程要求访问密钥和死亡证明。可申请的数据有范围限制，iCloud 钥匙串里的密码和通行密钥不在其中。",
+      "limit": "这是特定平台的机制。手机号码使用权、账户资料和财产分别适用不同的流程。给家人的索引只记用途和官方入口，不写密码、验证码或密钥。",
+      "story": "黑龙江一位母亲离世后，孩子们发现她的号码还连着银行卡、支付工具和家里宽带。过户需要证明，三姐弟对谁继续用这个号意见不一，后来经法院调解才谈妥。",
+      "ask": "如果明天换号，哪一个家里常用的服务最容易被忘掉？"
+    },
+    "en": {
+      "title": "What else depends on this phone number?",
+      "finding": "Apple’s Legacy Contact process requires an access key and a death certificate. It excludes some data, including passwords and passkeys in iCloud Keychain.",
+      "limit": "Phone numbers, account data and assets have different processes. A family index can list purposes and official support channels. Keep passwords, codes and keys out of it.",
+      "story": "After a mother died in Heilongjiang, her children found her number linked to banking, payments and home broadband. A transfer required documentation. The three siblings settled who would use the number through court mediation.",
+      "ask": "Which household service would you forget to update if your number changed tomorrow?"
+    }
+  },
+  {
+    "id": "E70",
+    "windows": [
+      "W057",
+      "W096"
+    ],
+    "kind": "rule",
+    "source": {
+      "url": "https://jnmz.jinan.gov.cn/col/col8421/jnsjbylfwqd2025xdb/ylfwqdzcyj/art/2026/art_1ba3688fa91b4a9688a5dc17ba6edba7.html",
+      "zh": "老年人权益保障法 · 第 15、20 条",
+      "en": "China’s elder rights law · Arts. 15, 20"
+    },
+    "account": {
+      "url": "https://rmft.court.gov.cn/2050/gzdt/2333.jhtml",
+      "zh": "河南人民法庭 · 赡养调解",
+      "en": "Henan court · Mediation"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "陪护的时间和住院的账，哪一项先摊开说？",
+      "finding": "中国内地老年人权益保障法规定赡养人对患病老人的治疗、护理等责任。经老人同意，赡养人之间可以订立赡养协议，内容须符合法律和老人意愿。",
+      "limit": "法律没有在这里给所有家庭规定同一个分摊比例。个别家庭的调解方案只能结合当时的意愿和条件来理解。",
+      "story": "河南一位老人一直和女儿住。两位儿子觉得父亲曾把养牛的收入给了女儿。调解人员上门问了老人的想法，最后一家人商定由女儿照料生活，两位儿子出生活费并分担住院费用。",
+      "ask": "如果请老人先说，眼下他最想有人陪他办的是什么事？"
+    },
+    "en": {
+      "title": "Who covers the hospital bill and who shows up?",
+      "finding": "Mainland China’s elder rights law addresses care when an older person is ill. With the older person’s consent, those responsible may make an agreement that respects the law and that person’s wishes.",
+      "limit": "These provisions give no universal split. A family’s mediated agreement depends on its circumstances and preferences.",
+      "story": "An older man in Henan lived with his daughter. His sons believed she had received his cattle earnings. After mediators visited him, the family agreed that she would provide daily care and the sons would contribute living and hospital costs.",
+      "ask": "If the older person spoke first, what would they ask someone to help them do?"
+    }
+  },
+  {
+    "id": "E71",
+    "windows": [
+      "W058"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.nhsa.gov.cn/art/2025/3/16/art_14_16010.html",
+      "zh": "国家医保局 · 跨省直接结算",
+      "en": "China’s National Healthcare Security Administration"
+    },
+    "account": {
+      "url": "https://www.suizhou.gov.cn/zwgk/xxgk/shgysyjs/sblyxx/ylbz/202506/t20250610_1339469.shtml",
+      "zh": "随州市政府 · 医保热线记录",
+      "en": "Suizhou government · Helpline case"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "人在外地住院，出院前能先核对什么？",
+      "finding": "国家医保局介绍的跨省异地就医备案流程，需要核对参保地、就医地、险种和备案类别。符合条件者可通过官方渠道办理。",
+      "limit": "案例发生在湖北省内，与跨省流程有区别。是否要备案、医院联网范围、结算待遇要向参保地和医院确认。急需救治时应先就医。",
+      "story": "一位在武汉工作的参保人突发疾病住院，不清楚报销怎么办。随州医保热线指导他在湖北的官方小程序里完成备案，出院时办成了直接结算。",
+      "ask": "如果家人现在能替你跑一个窗口，你希望他先问清哪件事？"
+    },
+    "en": {
+      "title": "In hospital away from home, what can you check?",
+      "finding": "China’s national guidance on cross-province settlement asks eligible applicants to check the insurance location, treatment location, plan and registration category through official channels.",
+      "limit": "This case took place within Hubei. Check local requirements, participating hospitals and coverage with the insurer and hospital. Urgent care comes first.",
+      "story": "A worker hospitalized unexpectedly in Wuhan was unsure about reimbursement. The Suizhou insurance helpline guided him through Hubei’s official registration service. He settled directly when discharged.",
+      "ask": "If a relative could make one inquiry for you, what would you want them to find out?"
+    }
+  },
+  {
+    "id": "E72",
+    "windows": [
+      "W089",
+      "W095"
+    ],
+    "kind": "rule",
+    "source": {
+      "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_5e7f62e58b53493da4a434e840eef947.html",
+      "zh": "家庭教育促进法 · 第 14 条",
+      "en": "Family Education Promotion Law · Art. 14"
+    },
+    "account": {
+      "url": "https://wjw.nanjing.gov.cn/gzdt/202501/t20250106_5048186.html",
+      "zh": "南京市卫健委 · 社区托育走访",
+      "en": "Nanjing Health Commission"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "奶奶送完孩子，还赶得上楼下的舞蹈课吗？",
+      "finding": "中国内地家庭教育促进法第 14 条明确，父母或其他监护人承担家庭教育的主体责任。共同生活且有完全民事行为能力的其他家庭成员协助配合。",
+      "limit": "家庭教育责任不能直接换算成祖辈每天要带几个小时的孩子。要把老人自己的时间、身体情况和当地服务条件问清楚。",
+      "story": "南京一位奶奶每天早上把 16 个月大的孙子送到社区中心三楼的托育点，自己下楼跳舞、参加合唱，中午在社区吃饭。儿子能安心上班，她也重新有了自己的活动。",
+      "ask": "如果先把每个人最不愿放弃的那半天圈出来，接送表会怎么排？"
+    },
+    "en": {
+      "title": "Can Grandma make her dance class after drop-off?",
+      "finding": "Article 14 of mainland China’s Family Education Promotion Law places primary responsibility for family education with parents or guardians. Other adults living with them who have full legal capacity assist.",
+      "limit": "The law supplies no hourly quota for grandparents. Ask about their plans, health and available local services.",
+      "story": "A grandmother in Nanjing took her 16-month-old grandson to childcare on the third floor of a neighborhood center. Downstairs she could dance, sing in a choir and have lunch. Her son could work while she kept her own activities.",
+      "ask": "If each person reserved a half day they cared about, what would pickup duty look like?"
+    }
+  },
+  {
+    "id": "E73",
+    "windows": [
+      "W090"
+    ],
+    "kind": "survey",
+    "source": {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900224.html",
+      "zh": "国家统计局 · 2018 年时间利用调查",
+      "en": "China’s National Bureau of Statistics · 2018"
+    },
+    "account": {
+      "url": "https://www.news.cn/local/2023-05/16/c_1129617048.htm",
+      "zh": "新华网 · 两个孩子的接送",
+      "en": "Xinhua · School pickups"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "两个孩子都要接，省下的通勤时间够不够？",
+      "finding": "国家统计局 2018 年时间利用调查覆盖 11 个省市。在 25 至 34 岁受访居民中，每天陪伴照料孩子生活的平均时间为 76 分钟。男性平均 29 分钟，女性平均 115 分钟。",
+      "limit": "平均值含没有参加这项活动的人。它不能估算多养一个孩子会多花多少时间，也没有规定家里应该怎么分工。",
+      "story": "一位技术支持人员有两个孩子，一个读初中，一个上幼儿园。她说每周两天在家办公，省下通勤时间，下午能接孩子。其余三个工作日由爸爸接送。",
+      "ask": "如果接送时间撞上临时会议，或者两个孩子一起生病，谁能换班？"
+    },
+    "en": {
+      "title": "Two pickups, one afternoon",
+      "finding": "China’s 2018 time use survey covered 11 provincial-level areas. Among residents aged 25 to 34, daily time on routine childcare averaged 76 minutes. The averages were 29 minutes for men and 115 for women.",
+      "limit": "The averages include nonparticipants. They cannot estimate the extra time for another child or prescribe a division of labor.",
+      "story": "A technical support specialist had one child in middle school and one in kindergarten. Two days at home saved enough commuting time for afternoon pickup. The children’s father handled the other three weekdays.",
+      "ask": "Who could cover if a meeting ran late or both children were sick?"
+    }
+  },
+  {
+    "id": "E74",
+    "windows": [
+      "W091"
+    ],
+    "kind": "cohort",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39527853/",
+      "zh": "德国家庭追踪数据 · PMID 39527853",
+      "en": "German panel · PMID 39527853"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/lifeandstyle/2019/oct/27/my-son-has-left-for-uni-and-now-i-want-to-fly-my-empty-next-mariella-frostrup",
+      "zh": "卫报 · 一位母亲的来信",
+      "en": "The Guardian · A mother’s letter"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "第一个孩子搬走，还是最后一个孩子搬走？",
+      "finding": "一项使用德国 1991 至 2016 年家庭追踪数据的研究区分了两次变化。在这批数据中，与父母幸福感持续下降相关的是第一个孩子搬走。",
+      "limit": "不同家庭的反应不同。这个群体结果无法预测某位家长多久适应，也不能把独生子女家庭的两件事硬拆开。",
+      "story": "一位母亲送儿子去大学几周后写信说，她并不担心儿子，反而不知道自己接下来怎么过。她一度想卖掉东西开房车旅行，又决定先缓一缓，不急着作重大决定。",
+      "ask": "原来留给孩子的那段时间，你想先和谁一起过一次？"
+    },
+    "en": {
+      "title": "The first child to leave or the last?",
+      "finding": "A study of German households from 1991 to 2016 distinguished a first departure from an empty nest. In these data, the first departure was associated with a lasting dip in parental well-being.",
+      "limit": "A group pattern cannot predict one parent’s adjustment. With an only child, the two events can coincide.",
+      "story": "Weeks after dropping her son off at university, a mother wrote that she felt confident he would be fine. Her own days felt unmoored. She imagined selling everything and traveling in a motorhome, then decided to postpone major changes.",
+      "ask": "Who might you spend one of those newly open hours with?"
+    }
+  },
+  {
+    "id": "E75",
+    "windows": [
+      "W092"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.citizensadvice.org.uk/family/how-to-separate1/deciding-what-to-do-when-you-separate/",
+      "zh": "英国 Citizens Advice · 英格兰",
+      "en": "Citizens Advice · England"
+    },
+    "account": {
+      "url": "https://www.stepchange.org/about-us/who-we-help/andy.aspx",
+      "zh": "StepChange · Andy 自述",
+      "en": "StepChange · Andy"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "分开后的第一张账单，谁还在付？",
+      "finding": "英国 Citizens Advice 在英格兰的分居指引里，把住处、孩子的照护和分开后能否支付账单列为需要理清的问题。可以先确认今夜和接下来一周的安排。",
+      "limit": "租约和债务责任取决于当地法律与文件。如果存在暴力、跟踪或控制，优先保障安全，寻求专业帮助。",
+      "story": "Andy 和伴侣曾商量好一起还置办家用的信用卡账单。后来同一个星期里，他既分手又丢了工作。月初还过款，到了月中又得靠信用卡买吃的。",
+      "ask": "这一周，有哪一件事你希望有人陪你一起核对？"
+    },
+    "en": {
+      "title": "Who is paying the first bill after a separation?",
+      "finding": "Citizens Advice in England lists housing, children’s arrangements and the affordability of bills after separation. One way to begin is to work out tonight and the coming week.",
+      "limit": "Leases and debts depend on local law and documents. With violence, stalking or control, prioritize safety and seek specialist support.",
+      "story": "Andy and his partner had planned to repay card purchases for their home together. In one week he lost both the relationship and his job. After making payments early in the month, he needed credit again for food by midmonth.",
+      "ask": "Which task would you like someone to sit with you through this week?"
+    }
+  },
+  {
+    "id": "E76",
+    "windows": [
+      "W093"
+    ],
+    "kind": "field",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34839730/",
+      "zh": "SAGE 配对研究 · PMID 34839730",
+      "en": "SAGE study · PMID 34839730"
+    },
+    "account": {
+      "url": "https://www.ageuk.org.uk/discover/2025/august/a-true-friend-on-the-line/",
+      "zh": "Age UK · Sandra 和 Sarena",
+      "en": "Age UK · Sandra and Sarena"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "年龄差了几十岁，第一次打电话聊什么？",
+      "finding": "SAGE 项目让平均年龄分别为 85 岁和 23 岁的参与者每周见面，持续七周。与匹配的对照者相比，参与者报告了较好的主观幸福感和积极情绪。年龄偏见未见减少。",
+      "limit": "这是面对面活动的匹配比较，很难排除参与意愿等差异。下方是另一个电话项目，两者不能直接互证。",
+      "story": "丈夫去世后，Sandra 通过志愿项目认识了 Sarena。报道时两人已经聊了九年。从天气、吃的，聊到谁家添了宝宝。后来 Sarena 还去了一个促进代际交流的公益组织工作。",
+      "ask": "你和年龄相差很远的朋友，最常聊到哪件小事？"
+    },
+    "en": {
+      "title": "What do two people decades apart talk about?",
+      "finding": "SAGE paired adults averaging 85 and 23 for weekly meetings over seven weeks. Participants reported better well-being and more positive mood than matched controls. Ageist beliefs did not decrease.",
+      "limit": "This in-person comparison may reflect differences in who participates. The phone friendship below came from a separate program.",
+      "story": "After her husband died, Sandra met Sarena through a volunteer service. Nine years into their calls, they still talked about weather, food and new babies. Sarena later went to work for an intergenerational charity.",
+      "ask": "What small topic keeps coming up with a friend from another generation?"
+    }
+  },
+  {
+    "id": "E77",
+    "windows": [
+      "W097",
+      "W060"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.carersuk.org/help-and-advice/practical-support/creating-a-contingency-plan",
+      "zh": "Carers UK · 应急照护计划",
+      "en": "Carers UK · Contingency planning"
+    },
+    "account": {
+      "url": "https://www.carersuk.org/northern-ireland/leaving-work-was-the-only-choice-i-had",
+      "zh": "Carers UK · 照护者自述",
+      "en": "Carers UK · A carer’s account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "平时照顾人的那位，突然出不了门怎么办？",
+      "finding": "Carers UK 建议和需要照护的人一起考虑，应急时找谁、正在接受哪些治疗、药物信息放在哪里。把实际安排告诉同意接手的人。",
+      "limit": "应急清单要安全保管，按授权分享。接手者要核对最新医嘱。不要把用药、住址或联系方式贴在公开讨论中。",
+      "story": "John 中风住院 15 周后回家，需要妻子协助许多日常活动。两年后她的职业休假即将结束，要回去做全职工作，得先找到白天能在家照看 John 的人。",
+      "ask": "假如今天两个人得交换一下分工，有哪件每天做的事只有一方知道怎么做？"
+    },
+    "en": {
+      "title": "Who covers when the usual carer is unavailable?",
+      "finding": "Carers UK suggests agreeing on emergency contacts, current treatments and where to find medication details with the person receiving care. Confirm arrangements with those willing to help.",
+      "limit": "Store plans securely and share with permission. Check current instructions with the care team. Keep medication lists, addresses and contacts out of public comments.",
+      "story": "After 15 weeks in hospital following a stroke, John came home needing help with daily tasks. Two years later his wife’s career break was ending. A full-time return would require someone to be there with him during the day.",
+      "ask": "If you swapped roles today, what daily task would only one of you know how to do?"
+    }
+  },
+  {
+    "id": "E78",
+    "windows": [
+      "W098"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/pet-boarding-kennels-and-holiday-care",
+      "zh": "英国 PDSA · 临时照护",
+      "en": "PDSA · Pet care while away"
+    },
+    "account": {
+      "url": "https://cinnamon.org.uk/memorial-to-timmy-%F0%9F%A7%A1/",
+      "zh": "The Cinnamon Trust · Timmy",
+      "en": "The Cinnamon Trust · Timmy"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "如果今晚要住院，家里的狗谁来接？",
+      "finding": "英国兽医慈善机构 PDSA 建议，根据动物对环境的适应程度，比较亲友、上门看护和寄养等安排。有些动物更适合留在熟悉的地方。",
+      "limit": "每只动物的需要不同。机构服务有地域和资格限制。先确认接手人愿意、有能力照料，也要把临时费用算进去。",
+      "story": "主人住院后，灵缇犬 Timmy 先住进临时寄养家庭。后来需要长期安置。第一次去新家时，双方提前说好，万一相处不合适，Timmy 还能回寄养家庭。",
+      "ask": "你安排过的临时照护，有没有一个双方都接受的备用方案？"
+    },
+    "en": {
+      "title": "Who could collect the dog if you went into hospital tonight?",
+      "finding": "The veterinary charity PDSA discusses care by friends, home sitters and boarding providers. Some animals cope better in familiar surroundings.",
+      "limit": "Needs vary by animal. Services have local eligibility rules. Confirm that someone is willing and able to help, and account for costs.",
+      "story": "When Timmy’s owner went into hospital, the greyhound stayed with a foster family. Later he needed a permanent home. Before his first visit, everyone agreed he could return to his foster family if the match failed.",
+      "ask": "What backup arrangement would work for both you and a temporary carer?"
+    }
+  },
+  {
+    "id": "E79",
+    "windows": [
+      "W105"
+    ],
+    "kind": "cohort",
+    "source": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35069053/",
+      "zh": "双职工家庭迁移研究 · PMID 35069053",
+      "en": "Couples and mobility · PMID 35069053"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/higher-education-network/blog/2012/aug/10/academic-spouses-two-body-problem",
+      "zh": "卫报 · 随伴侣搬家自述",
+      "en": "The Guardian · Moving for a partner"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "前两次能跟着搬，第三次呢？",
+      "finding": "一项以异性双职工伴侣为研究重点的分析发现，女方前一年的主观幸福感较低与后来搬迁的可能性较高有关，关联强度随双方收入情况而异。",
+      "limit": "研究观察的是哪些家庭后来搬了家。它回答不了搬家能否让谁过得更好，也没有规定谁该让步。",
+      "story": "一位作者写到，妻子读博时，他在附近找临时工作。妻子后来换城市，他也申请调动。等到自己有了生意和本地人脉，再搬一次的代价已经不同。",
+      "ask": "以前答应过的安排，今天多了哪一项当时还不存在的代价？"
+    },
+    "en": {
+      "title": "You moved together before. What has changed?",
+      "finding": "A study focusing on different-sex dual-earner couples found that lower well-being reported by the woman in the prior year was associated with a higher likelihood of moving. The relationship varied with earnings.",
+      "limit": "The study looked at who moved. It cannot tell a couple whether a move will help or who should compromise.",
+      "story": "While his wife finished her doctorate, one writer took a nearby temporary job. When she moved again, he requested a transfer. Later he had a business and local ties. Moving again would cost him something different.",
+      "ask": "What would an old agreement cost today that it did not cost then?"
+    }
+  },
+  {
+    "id": "E80",
+    "windows": [
+      "W106"
+    ],
+    "kind": "survey",
+    "source": {
+      "url": "https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/",
+      "zh": "皮尤研究中心 · 2024",
+      "en": "Pew Research Center · 2024"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/lifeandstyle/2023/aug/13/jenny-mustard-i-have-never-wanted-to-have-children",
+      "zh": "卫报 · Jenny Mustard 自述",
+      "en": "The Guardian · Jenny Mustard"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "“我没想好”和“我不想要”，听起来一样吗？",
+      "finding": "在皮尤研究中心 2024 年的美国调查中，18 至 49 岁、没有孩子且认为自己将来不大可能有孩子的受访者里，57% 把自己不想要孩子列为重要原因。",
+      "limit": "这个比例只针对上述受访者，不能代表所有同龄人。可以同时有多个原因，调查也不预测一个人将来会不会改变想法。",
+      "story": "作者 Jenny 回忆，两人刚认识时，伴侣 David 想过当父亲，自己却没有这样的愿望。多年里他们反复聊起这件事。她也承认，即便相处这么久，仍不能代替他回答内心的感受。",
+      "ask": "你最希望对方听清的是现在的决定，还是自己仍有疑问的那一部分？"
+    },
+    "en": {
+      "title": "Does “I’m unsure” sound the same as “I don’t want to”?",
+      "finding": "In a 2024 US Pew survey, 57% of childless adults aged 18 to 49 who considered themselves unlikely to have children cited simply not wanting children as a major reason.",
+      "limit": "This percentage refers only to that group. Several reasons could coexist. A survey cannot predict whether one person will change their mind.",
+      "story": "Jenny remembers that when she and David met, he had pictured being a father. She did not want children. They talked about it over the years. Even after that time, she is careful about speaking for him.",
+      "ask": "Which part do you most want someone to hear, your decision today or the question still open?"
+    }
+  },
+  {
+    "id": "E81",
+    "windows": [
+      "W107"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.samaritans.org/support-us/volunteer/become-samaritans-listening-volunteer/",
+      "zh": "Samaritans · 倾听志愿者说明",
+      "en": "Samaritans · Listening volunteers"
+    },
+    "account": {
+      "url": "https://www.samaritans.org/news/lauras-story-through-darkness-and-daylight-samaritans-volunteers-are-here-to-listen-247/",
+      "zh": "Samaritans · Laura 自述",
+      "en": "Samaritans · Laura"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "听完别人的难处，自己下班后找谁说？",
+      "finding": "Samaritans 的志愿者说明要求诚实讲清能够提供的支持。新志愿者最初几次值班有经验丰富的伙伴陪同，可以提问、获得反馈。",
+      "limit": "这是有培训和团队支持的志愿服务。个人创作者无法照搬机构能力。应说明可回应的时段、能力范围和转介途径，并保护诉说者隐私。",
+      "story": "Laura 上完夜班会和带班人回顾值班情况。遇到很难放下的来电，有时白天还会再联系带班人。她说有人提醒自己，把话听完也是工作的一部分。",
+      "ask": "当事情超过你能承担的范围，你有哪些已确认的支持渠道？"
+    },
+    "en": {
+      "title": "Who listens to the listener after a shift?",
+      "finding": "Samaritans asks volunteers to be honest about the support available. Experienced mentors join new volunteers on their first shifts to answer questions and offer feedback.",
+      "limit": "The service provides training and a team. Independent creators need their own limits on hours, scope and referrals. Protect the privacy of anyone who confides in you.",
+      "story": "Laura debriefs with her shift leader after night shifts. After a difficult call she sometimes contacts the leader again later that day. Colleagues have reminded her that listening itself is part of the work.",
+      "ask": "Which support routes have you checked for situations beyond your role?"
+    }
+  },
+  {
+    "id": "E82",
+    "windows": [
+      "W108"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.ap.org/wp-content/uploads/2026/02/THE-ASSOCIATED-PRESS-STATEMENT-OF-NEWS-VALUES-AND-PRINCIPLES-1.pdf",
+      "zh": "美联社 · 新闻准则，第 10 页",
+      "en": "AP · News principles, p. 10"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/news/2026/dec/01/corrections-and-clarifications",
+      "zh": "卫报 · 2026 年 12 月 1 日更正",
+      "en": "The Guardian · Dec. 1, 2026"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "少写三个零，谁能看见更正？",
+      "finding": "美联社的新闻准则要求，发现错误要尽快说明，明确标为更正，让订阅方和读者都能看见。修订说明最好能定位到原先出错的地方。",
+      "limit": "这是新闻机构的编辑标准。个人公开更正时也要保护相关人员，避免再次扩散隐私或未经证实的细节。",
+      "story": "英国《卫报》一则更正说明，编辑把一笔金额换算成英镑时，把 4.58 亿写成了 45.8 万。更正里列出原报道、日期和版面，还说清楚这个错误只出现在印刷版。",
+      "ask": "如果有人只看过你最早发出的那一版，他从哪里能知道后来改了什么？"
+    },
+    "en": {
+      "title": "Who sees the correction when three zeros go missing?",
+      "finding": "AP’s standards call for prompt, clearly labeled corrections visible to subscribers and readers. A useful correction identifies where the original error appeared.",
+      "limit": "These are newsroom standards. When correcting your own work, protect people’s privacy and avoid spreading unverified details again.",
+      "story": "The Guardian corrected a currency conversion printed as £458,000 instead of £458 million. It identified the original article, date and page, and specified that only the print edition had been affected.",
+      "ask": "How would someone who saw only the first version find out what changed?"
     }
   }
 ]

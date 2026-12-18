@@ -314,7 +314,15 @@ Original topic “Single life and support” · Suggested ages 22–35 · [Plan 
 
 **Another way forward.** Try a new arrangement in one situation. The rest of the family history can wait.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E72](../evidence.md#e72)　Can Grandma make her dance class after drop-off?**
+
+**Law or regulation**　Article 14 of mainland China’s Family Education Promotion Law places primary responsibility for family education with parents or guardians. Other adults living with them who have full legal capacity assist. [Family Education Promotion Law · Art. 14](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_5e7f62e58b53493da4a434e840eef947.html)
+
+**What this can tell us**　The law supplies no hourly quota for grandparents. Ask about their plans, health and available local services.
+
+**Published account**　A grandmother in Nanjing took her 16-month-old grandson to childcare on the third floor of a neighborhood center. Downstairs she could dance, sing in a choir and have lunch. Her son could work while she kept her own activities. [Nanjing Health Commission](https://wjw.nanjing.gov.cn/gzdt/202501/t20250106_5048186.html)
+
+> If each person reserved a half day they cared about, what would pickup duty look like?
 
 **A question for readers.** Which small household rule eased an argument between generations?
 
@@ -338,7 +346,15 @@ Original topic “Boundaries with extended family” · Suggested ages 25–35 �
 
 **Another way forward.** If the child has arrived, start with the hardest stretch of the day. Tackle other arrangements later.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E73](../evidence.md#e73)　Two pickups, one afternoon**
+
+**Survey study**　China’s 2018 time use survey covered 11 provincial-level areas. Among residents aged 25 to 34, daily time on routine childcare averaged 76 minutes. The averages were 29 minutes for men and 115 for women. [China’s National Bureau of Statistics · 2018](https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900224.html)
+
+**What this can tell us**　The averages include nonparticipants. They cannot estimate the extra time for another child or prescribe a division of labor.
+
+**Published account**　A technical support specialist had one child in middle school and one in kindergarten. Two days at home saved enough commuting time for afternoon pickup. The children’s father handled the other three weekdays. [Xinhua · School pickups](https://www.news.cn/local/2023-05/16/c_1129617048.htm)
+
+> Who could cover if a meeting ran late or both children were sick?
 
 **A question for readers.** Who was missing from the original plan but ended up doing the most?
 
@@ -364,7 +380,15 @@ Original topic “Growing a family” · Suggested ages 30–45 · [Plan my next
 
 **Another way forward.** If you rarely speak these days, try a greeting that does not require an immediate reply.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E74](../evidence.md#e74)　The first child to leave or the last?**
+
+**Longitudinal study**　A study of German households from 1991 to 2016 distinguished a first departure from an empty nest. In these data, the first departure was associated with a lasting dip in parental well-being. [German panel · PMID 39527853](https://pubmed.ncbi.nlm.nih.gov/39527853/)
+
+**What this can tell us**　A group pattern cannot predict one parent’s adjustment. With an only child, the two events can coincide.
+
+**Published account**　Weeks after dropping her son off at university, a mother wrote that she felt confident he would be fine. Her own days felt unmoored. She imagined selling everything and traveling in a motorhome, then decided to postpone major changes. [The Guardian · A mother’s letter](https://www.theguardian.com/lifeandstyle/2019/oct/27/my-son-has-left-for-uni-and-now-i-want-to-fly-my-empty-next-mariella-frostrup)
+
+> Who might you spend one of those newly open hours with?
 
 **A question for readers.** What did you rediscover for yourself after your child left home?
 
@@ -390,7 +414,15 @@ Original topic “After children leave home” · Suggested ages 50–65 · [Pla
 
 **Another way forward.** Give yourself room to change your mind. Verify important paperwork separately and seek professional support when needed.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E75](../evidence.md#e75)　Who is paying the first bill after a separation?**
+
+**Guidance**　Citizens Advice in England lists housing, children’s arrangements and the affordability of bills after separation. One way to begin is to work out tonight and the coming week. [Citizens Advice · England](https://www.citizensadvice.org.uk/family/how-to-separate1/deciding-what-to-do-when-you-separate/)
+
+**What this can tell us**　Leases and debts depend on local law and documents. With violence, stalking or control, prioritize safety and seek specialist support.
+
+**Published account**　Andy and his partner had planned to repay card purchases for their home together. In one week he lost both the relationship and his job. After making payments early in the month, he needed credit again for food by midmonth. [StepChange · Andy](https://www.stepchange.org/about-us/who-we-help/andy.aspx)
+
+> Which task would you like someone to sit with you through this week?
 
 **A question for readers.** During the hardest week, what did someone do that helped without intruding?
 
@@ -416,7 +448,15 @@ Original topic “Life after separation or bereavement” · Suggested ages 40�
 
 **Another way forward.** Start by showing each other how you do something. Neither of you needs to take the role of teacher.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E76](../evidence.md#e76)　What do two people decades apart talk about?**
+
+**Field study**　SAGE paired adults averaging 85 and 23 for weekly meetings over seven weeks. Participants reported better well-being and more positive mood than matched controls. Ageist beliefs did not decrease. [SAGE study · PMID 34839730](https://pubmed.ncbi.nlm.nih.gov/34839730/)
+
+**What this can tell us**　This in-person comparison may reflect differences in who participates. The phone friendship below came from a separate program.
+
+**Published account**　After her husband died, Sandra met Sarena through a volunteer service. Nine years into their calls, they still talked about weather, food and new babies. Sarena later went to work for an intergenerational charity. [Age UK · Sandra and Sarena](https://www.ageuk.org.uk/discover/2025/august/a-true-friend-on-the-line/)
+
+> What small topic keeps coming up with a friend from another generation?
 
 **A question for readers.** What did a friend much older or younger than you change your mind about?
 
@@ -472,7 +512,15 @@ Original topic “Family history” · Suggested ages 45–65 · [Plan my next s
 
 **Another way forward.** Arrange one definite break or shift change this week. Make it clear anyone can reopen the conversation.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E72](../evidence.md#e72)　Can Grandma make her dance class after drop-off?**
+
+**Law or regulation**　Article 14 of mainland China’s Family Education Promotion Law places primary responsibility for family education with parents or guardians. Other adults living with them who have full legal capacity assist. [Family Education Promotion Law · Art. 14](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_5e7f62e58b53493da4a434e840eef947.html)
+
+**What this can tell us**　The law supplies no hourly quota for grandparents. Ask about their plans, health and available local services.
+
+**Published account**　A grandmother in Nanjing took her 16-month-old grandson to childcare on the third floor of a neighborhood center. Downstairs she could dance, sing in a choir and have lunch. Her son could work while she kept her own activities. [Nanjing Health Commission](https://wjw.nanjing.gov.cn/gzdt/202501/t20250106_5048186.html)
+
+> If each person reserved a half day they cared about, what would pickup duty look like?
 
 **A question for readers.** When did saying “I really can’t today” change the family schedule?
 
@@ -498,7 +546,15 @@ Original topic “Help from grandparents” · Suggested ages 55–75 · [Plan m
 
 **Another way forward.** Keep original records. If there is a dispute, consult a qualified local professional before drawing conclusions from a group chat.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E70](../evidence.md#e70)　Who covers the hospital bill and who shows up?**
+
+**Law or regulation**　Mainland China’s elder rights law addresses care when an older person is ill. With the older person’s consent, those responsible may make an agreement that respects the law and that person’s wishes. [China’s elder rights law · Arts. 15, 20](https://jnmz.jinan.gov.cn/col/col8421/jnsjbylfwqd2025xdb/ylfwqdzcyj/art/2026/art_1ba3688fa91b4a9688a5dc17ba6edba7.html)
+
+**What this can tell us**　These provisions give no universal split. A family’s mediated agreement depends on its circumstances and preferences.
+
+**Published account**　An older man in Henan lived with his daughter. His sons believed she had received his cattle earnings. After mediators visited him, the family agreed that she would provide daily care and the sons would contribute living and hospital costs. [Henan court · Mediation](https://rmft.court.gov.cn/2050/gzdt/2333.jhtml)
+
+> If the older person spoke first, what would they ask someone to help them do?
 
 **A question for readers.** Which single record would have prevented the most misunderstanding?
 
@@ -522,7 +578,15 @@ Original topic “Shared family expenses and property” · Suggested ages 40–
 
 **Another way forward.** If it is becoming hard for you both, arrange for a trusted person or established service to take over one task.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E77](../evidence.md#e77)　Who covers when the usual carer is unavailable?**
+
+**Guidance**　Carers UK suggests agreeing on emergency contacts, current treatments and where to find medication details with the person receiving care. Confirm arrangements with those willing to help. [Carers UK · Contingency planning](https://www.carersuk.org/help-and-advice/practical-support/creating-a-contingency-plan)
+
+**What this can tell us**　Store plans securely and share with permission. Check current instructions with the care team. Keep medication lists, addresses and contacts out of public comments.
+
+**Published account**　After 15 weeks in hospital following a stroke, John came home needing help with daily tasks. Two years later his wife’s career break was ending. A full-time return would require someone to be there with him during the day. [Carers UK · A carer’s account](https://www.carersuk.org/northern-ireland/leaving-work-was-the-only-choice-i-had)
+
+> If you swapped roles today, what daily task would only one of you know how to do?
 
 **A question for readers.** What did you understand only after doing one of your partner’s everyday tasks?
 
@@ -548,7 +612,15 @@ Original topic “Supporting a partner in later life” · Suggested ages 65–8
 
 **Another way forward.** Already have a pet? Add a backup contact and the details of your usual vet.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E78](../evidence.md#e78)　Who could collect the dog if you went into hospital tonight?**
+
+**Guidance**　The veterinary charity PDSA discusses care by friends, home sitters and boarding providers. Some animals cope better in familiar surroundings. [PDSA · Pet care while away](https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/pet-boarding-kennels-and-holiday-care)
+
+**What this can tell us**　Needs vary by animal. Services have local eligibility rules. Confirm that someone is willing and able to help, and account for costs.
+
+**Published account**　When Timmy’s owner went into hospital, the greyhound stayed with a foster family. Later he needed a permanent home. Before his first visit, everyone agreed he could return to his foster family if the match failed. [The Cinnamon Trust · Timmy](https://cinnamon.org.uk/memorial-to-timmy-%F0%9F%A7%A1/)
+
+> What backup arrangement would work for both you and a temporary carer?
 
 **A question for readers.** How did an ordinary workday with a pet differ from what you had imagined?
 
@@ -606,7 +678,15 @@ Original topic “Growing older alone” · Suggested ages 60–90 · [Plan my n
 
 **Another way forward.** Even after a move, you can rebuild contacts and resources of your own. Put safety first if you face control or threats.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E79](../evidence.md#e79)　You moved together before. What has changed?**
+
+**Longitudinal study**　A study focusing on different-sex dual-earner couples found that lower well-being reported by the woman in the prior year was associated with a higher likelihood of moving. The relationship varied with earnings. [Couples and mobility · PMID 35069053](https://pubmed.ncbi.nlm.nih.gov/35069053/)
+
+**What this can tell us**　The study looked at who moved. It cannot tell a couple whether a move will help or who should compromise.
+
+**Published account**　While his wife finished her doctorate, one writer took a nearby temporary job. When she moved again, he requested a transfer. Later he had a business and local ties. Moving again would cost him something different. [The Guardian · Moving for a partner](https://www.theguardian.com/higher-education-network/blog/2012/aug/10/academic-spouses-two-body-problem)
+
+> What would an old agreement cost today that it did not cost then?
 
 **A question for readers.** What once seemed like a required sacrifice until you learned you could negotiate?
 
@@ -630,7 +710,15 @@ Original topic “Independence in a relationship” · Suggested ages 18–32 ·
 
 **Another way forward.** You can reopen an earlier agreement. If your wishes differ, discuss boundaries and give each other room to disagree.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E80](../evidence.md#e80)　Does “I’m unsure” sound the same as “I don’t want to”?**
+
+**Survey study**　In a 2024 US Pew survey, 57% of childless adults aged 18 to 49 who considered themselves unlikely to have children cited simply not wanting children as a major reason. [Pew Research Center · 2024](https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/)
+
+**What this can tell us**　This percentage refers only to that group. Several reasons could coexist. A survey cannot predict whether one person will change their mind.
+
+**Published account**　Jenny remembers that when she and David met, he had pictured being a father. She did not want children. They talked about it over the years. Even after that time, she is careful about speaking for him. [The Guardian · Jenny Mustard](https://www.theguardian.com/lifeandstyle/2023/aug/13/jenny-mustard-i-have-never-wanted-to-have-children)
+
+> Which part do you most want someone to hear, your decision today or the question still open?
 
 **A question for readers.** When did you finally get to say your whole answer? How did others respond?
 

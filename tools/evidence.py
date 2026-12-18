@@ -9,6 +9,8 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 PAIRS = json.loads((ROOT / 'content/evidence.json').read_text(encoding='utf8'))
 TYPES = {
+    'experiment': ('实验研究', 'Experiment', 'research'),
+    'rule': ('法律法规', 'Law or regulation', 'law'),
     'review': ('系统综述', 'Systematic review', 'research'),
     'trial': ('随机试验', 'Randomized trial', 'research'),
     'survey': ('调查研究', 'Survey study', 'research'),
@@ -43,7 +45,8 @@ def validate(ids):
             assert x[lang]['ask'].endswith('?' if lang=='en' else '？')
             if lang=='en':
                 assert not re.search(r'[\u3400-\u9fff]', ''.join(texts)),x['id']
-    assert set(TYPES[k][2] for k in (x['kind'] for x in PAIRS))=={'dates','research','guidance'}
+    assert set(TYPES[k][2] for k in (x['kind'] for x in PAIRS))=={'dates','research','guidance','law'}
+    assert {k for x in PAIRS for k in x['windows']} == set(ids), 'Every topic needs an attributable pair'
 
 def records(en=False):
     lang='en' if en else 'zh'
@@ -93,13 +96,13 @@ def library(windows,write,web,en=False):
     titles={w['id']:w['title'] for w in windows}
     n,m=count()
     lib=records(en)
-    research,guide,notice=[sum(x['group']==k for x in lib) for k in ('research','guidance','dates')]
+    research,guide,rule,notice=[sum(x['group']==k for x in lib) for k in ('research','guidance','law','dates')]
     if en:
         heading='Evidence and real stories'
         root='../README.en.md'
         switch='../evidence.md'
         menu=[f'# {heading}',f'[Home]({root}) · [中文]({switch}) · [Search these pairs]({web}#evidence)',
-             f'**{n} pairs across {m} of 108 topics.** {research} draw on research, {guide} on guidance and {notice} on notices for specific cycles.',
+             f'**{n} pairs cover all {m} topics.** Sources include {research} studies or reviews, {guide} guidance documents, {rule} laws or regulations and {notice} notices for past cycles.',
              'Start with a decision. Read what was actually measured and where the evidence stops. Then meet someone who had to choose. The people in the stories are usually different from the study participants.',
              'Ages are editorial prompts. A study population does not set a personal deadline. A posted deadline applies to that cycle and place. Check the current notice. Seek qualified advice for individual health, financial or legal decisions.',
              'We summarize public accounts and link to the originals. Some come from service providers. A single account cannot establish cause or predict your outcome. These are separate from the 45 fictional examples and voluntary GitHub posts.',
@@ -109,7 +112,7 @@ def library(windows,write,web,en=False):
         root='README.md'
         switch='en/evidence.md'
         menu=[f'# {heading}',f'[首页]({root}) · [English]({switch}) · [按关键词筛选]({web}#evidence)',
-             f'**{n} 组对照，涉及 108 个窗口中的 {m} 个。** 其中研究 {research} 组，专业指引 {guide} 组，特定批次的公告 {notice} 组。',
+             f'**{n} 组对照，覆盖全部 {m} 个窗口。** 其中研究 {research} 组、专业指引 {guide} 组、法律法规 {rule} 组、特定批次的公告 {notice} 组。',
              '先看研究实际测量了什么、结论到哪里为止，再读有人在怎样的条件下作了选择。案例与研究取自不同来源。',
              '年龄区间只作编辑提醒。研究纳入的年龄不代表个人的行动期限。具体报名、办理时间请按当地当期公告核实。涉及个人医疗、财务、法律决定，请咨询专业人士。',
              '案例根据公开的本人自述、访谈或机构记录转述，并链接到原文。部分由服务提供方发表。一个人的经历不能证明因果，也无法预测你的结果。这里与 45 篇虚构示范、GitHub 读者投稿分开。',
@@ -125,5 +128,5 @@ def library(windows,write,web,en=False):
                  f"**{x['kind']}**　{x['finding']} [{x['sourceName']}]({x['sourceURL']})",
                  f"**{limits}**　{x['limit']}",
                  f"**{label}**　{x['story']} [{x['caseName']}]({x['caseURL']})",f"> {x['ask']}",
-                 f"{checked} {x['checked']} · [{'View pair' if en else '对照阅读'}]({web}#evidence/{x['id']}) · [{'中文' if en else 'English'}]({switch}#{x['id'].lower()}) · [{'Back to contents' if en else '回目录'}](#index)"]
+                 f"{checked} {x['checked']} · [{'Share a decision' if en else '写我的选择'}]({web}#write/{x['windows'][0]}/2) · [{'View pair' if en else '对照阅读'}]({web}#evidence/{x['id']}) · [{'中文' if en else 'English'}]({switch}#{x['id'].lower()}) · [{'Back to contents' if en else '回目录'}](#index)"]
     write(('en/' if en else '')+'evidence.md','\n\n'.join(menu)+'\n')

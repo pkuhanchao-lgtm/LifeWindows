@@ -43,7 +43,15 @@ Adults can post on GitHub. Your username and your words will be public. Omit ide
 
 **Another way forward.** Practice can fit into ten minutes a day. Save a version of the same exercise each week. Ask someone in the field to point out one weakness.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E45](../evidence.md#e45)　How many ways can you make the same bird?**
+
+**Systematic review**　A meta-analysis found that the relationship between deliberate practice and performance varied by field. Practice explained about 21% of the variation in music performance and 18% in sports. [Macnamara et al. · 2014](https://pubmed.ncbi.nlm.nih.gov/24986855/)
+
+**What this can tell us**　These shares describe differences within groups. They give neither an individual practice quota nor a maximum age to start learning.
+
+**Published account**　The V&A invited early-career silversmiths to demonstrate three techniques using a partridge motif. Three short films separated processes that often appear together on a finished object. [V&A · Silversmiths](https://www.vam.ac.uk/blog/museum-life/connecting-with-historic-silver-through-modern-making)
+
+> Which single technique would you like someone to notice in a first piece?
 
 **A question for readers.** Who gave you the first useful criticism of your work? How much time did it save you?
 
@@ -67,7 +75,15 @@ Original topic “Intensive training” · Suggested ages 15–28 · [Plan my ne
 
 **Another way forward.** Ask for one minute in a meeting of three people, or add your conclusion to the agenda first.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E46](../evidence.md#e46)　Can I come along without being called on?**
+
+**Systematic review**　A review of 30 randomized trials with 1,355 participants found that psychological interventions generally helped with fear of public speaking. Some used technology to deliver the intervention. [Ebrahimi et al. · 2019](https://pubmed.ncbi.nlm.nih.gov/30930813/)
+
+**What this can tell us**　The review tested structured interventions. It cannot predict the effect of one speech or a short recording exercise.
+
+**Published account**　On her first visit, Lark was asked to speak about someone she did not know. She left feeling she had failed. Years later another member promised she could attend without being called on. She went, and later joined a club. [Toastmasters · Lark Doley](https://www.toastmasters.org/magazine/magazine-issues/2018/sep2018/16-interview)
+
+> Would you prefer to listen first, read a short passage or rehearse with someone you know?
 
 **A question for readers.** When did speaking up change how people saw you? What were you afraid of?
 
@@ -179,7 +195,15 @@ Original topic “Choosing an education path” · Check the current notice · [
 
 **Another way forward.** It is fine to leave a book unfinished. Start with a chapter that bears on something you are doing now.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E47](../evidence.md#e47)　What did the other reader catch that you missed?**
+
+**Experiment**　In two experiments students reread passages or tried recalling them from memory. Rereading helped more on a test five minutes later. Prior recall practice helped more two days or a week later. [Roediger & Karpicke · 2006](https://pubmed.ncbi.nlm.nih.gov/16507066/)
+
+**What this can tell us**　The experiments measured memory for passages. They cannot settle how to interpret a book or whether joining a group will keep you reading.
+
+**Published account**　A participant in a UK prison reading program remembered other readers bringing up things they had missed. Another valued having someone to sit and talk with after finishing a book. [National Literacy Trust · Readers](https://cdn.literacytrust.org.uk/media/documents/2015_07_07_free_research_-_books_unlocked_2014-15_Nd7XMwf.pdf)
+
+> Which passage did you and someone else read very differently?
 
 **A question for readers.** Which book changed the way you work even though you never finished it?
 
@@ -235,7 +259,15 @@ Original topic “Making independent decisions” · Suggested ages 18–25 · [
 
 **Another way forward.** If you spoke harshly, name the sentence you regret. Say what you actually need in clearer words.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E48](../evidence.md#e48)　What does your body do when an argument heats up?**
+
+**Experiment**　In a game with 81 couples, partners could choose the volume of an unpleasant sound sent to each other. Enforced pauses, even five seconds, reduced retaliation. [University of St Andrews · 2024](https://news.st-andrews.ac.uk/archive/cheaper-than-couples-counselling-take-a-five-second-break)
+
+**What this can tell us**　This experiment modeled low-level conflict. Five seconds is no universal rule. Where threats or violence are involved, prioritize safety and seek support.
+
+**Published account**　Couples therapist Zach Brittle describes a very specific warning sign in his own arguments. His back starts to sweat. He suggests agreeing on a way to pause and a time to come back. [Gottman Institute · Zach Brittle](https://www.gottman.com/blog/manage-conflict-part-4/)
+
+> In a safe conversation, what words could you use to ask for a break?
 
 **A question for readers.** What are you glad you never sent? What did you say instead?
 
@@ -261,7 +293,15 @@ Original topic “Managing strong emotions” · Suggested ages 22–30 · [Plan
 
 **Another way forward.** Practice on the nearest sign, note or table setting. Change one color or one gap at a time.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E49](../evidence.md#e49)　What appears when you take two steps back?**
+
+**Guidance**　The National Gallery of Art invites viewers to spend time with an O’Keeffe flower painting and notice what draws their eye first. She made six paintings of the plant, moving closer in each one. [National Gallery of Art](https://www.nga.gov/educational-resources/jack-in-pulpit-georgia-okeeffe)
+
+**What this can tell us**　This is a looking exercise. It supplies no score for taste and sets no age for developing it.
+
+**Published account**　As a child, a visitor at The Met stopped in front of Monet’s Chrysanthemums. Close up, there were energetic brushstrokes. Farther back, a vase on a polished table. The child kept testing the distance and grew up to become a painter. [The Met · Visitor stories](https://www.metmuseum.org/perspectives/met-stories-connection)
+
+> Which picture would you take someone closer to, and what would you point out?
 
 **A question for readers.** When did you start trusting your own eye?
 
@@ -351,7 +391,15 @@ Original topic “Critical thinking” · Suggested ages 16–25 · [Plan my nex
 
 **Another way forward.** Keep the useful parts of a rejected proposal. Change one thing and try again.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E50](../evidence.md#e50)　Was the feedback button the problem?**
+
+**Guidance**　The UK government service manual recommends giving a participant a specific task and watching where they hesitate. One follow-up is to ask what they expected a click to do. [GOV.UK · Usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)
+
+**What this can tell us**　One tester cannot represent everyone. The four versions below ran in succession, so changes over time and in the audience could matter.
+
+**Published account**　The UK driving test team tried four labels. With “Give feedback,” 10% clicked through to the next page. With “Finish,” 65% did. Those figures count clicks, before anyone completed the survey. [DVSA · Booking service](https://insidegovuk.blog.gov.uk/2014/04/23/book-a-practical-driving-test-how-changing-the-wording-on-one-button-increased-clickthroughs-by-600/)
+
+> If you could watch one person use your first public release for two minutes, which step would you watch?
 
 **A question for readers.** When did being turned down send you in a better direction?
 
@@ -375,7 +423,15 @@ Original topic “Learning from rejection” · Suggested ages 20–30 · [Plan 
 
 **Another way forward.** If you paid already, check the written terms for changes and returns before deciding whether to continue.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E61](../evidence.md#e61)　Would you still want those shoes tomorrow?**
+
+**Guidance**　Australia’s Moneysmart suggests checking what a purchase would leave for bills and other goals. Ask whether it is needed now and allow time to think when unsure. [Moneysmart Australia](https://moneysmart.gov.au/budgeting/avoiding-sales-pressure)
+
+**What this can tell us**　The 24-hour pause in this account was a personal experiment. Urgent needs and genuine deadlines may call for a different approach.
+
+**Published account**　When a paycheck arrived, a student opened shopping apps and even put shoes in the wrong size in the basket. Later the student began waiting a day before checking out. That left time to ask what was affordable. [The Guardian · First-person account](https://www.theguardian.com/money/2025/dec/01/the-one-change-that-worked-i-used-to-be-a-compulsive-shopper-until-i-hit-upon-a-simple-trick)
+
+> Which purchase would you still make tomorrow, and which would you forget by tonight?
 
 **A question for readers.** Which purchase are you happiest you skipped after sleeping on it?
 
@@ -399,7 +455,15 @@ Original topic “Waiting before acting” · Suggested ages 15–25 · [Plan my
 
 **Another way forward.** Start with the question you have heard twice this week. The rest of the system can wait.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E51](../evidence.md#e51)　Who will remember all the steps next time?**
+
+**Guidance**　GitHub documents how issue and pull request templates can tell contributors which information to include. A starting point is to extract the questions that recur on every handoff. [GitHub Docs · Templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
+
+**What this can tell us**　Teams still need to agree on who approves and delivers a change. Keep private client details out of reusable forms.
+
+**Published account**　GitHub’s Asia-Pacific events team had to avoid wrong links and misspelled campaign names. They made separate forms for webinars and in-person events. A change to the process now has an author, a reviewer and a record of the decision. [GitHub · APAC events](https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/)
+
+> If you took next week off, who could use the blank form, and who would approve the result?
 
 **A question for readers.** What was the first template you made? Who ended up using it?
 
@@ -423,15 +487,15 @@ Original topic “Reusable work” · Suggested ages 25–35 · [Plan my next st
 
 **Another way forward.** Scale back your initial commitment. Pick one sign that could prove your assumption wrong within a week.
 
-**[Evidence and experience · E28](../evidence.md#e28)　The job I accepted in autumn was gone by May**
+**[Evidence and experience · E28](../evidence.md#e28)　Five offers in autumn. Why start over in May?**
 
 **Longitudinal study**　Researchers linked Canadian university and employment records. Graduates entering a recession experienced an initial earnings loss that took roughly eight to ten years to fade on average. [NBER · Canadian graduates study](https://www.nber.org/papers/w12159)
 
 **What this can tell us**　The data cover Canada from 1982 to 1999. They cannot forecast an individual’s pay today or establish that delaying a job search is preferable.
 
-**Published account**　A student in China chose one of five offers during autumn recruitment. Near graduation the company cancelled the position. Campus recruiting was almost over, and many other openings required experience. She found herself between two hiring cycles. [Hualong.com · Graduate interview](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
+**Published account**　Two graduates in China studied chemistry. One chose from five offers and signed in November for a July start. In late May the job vanished. Campus hiring was nearly over. The other went back for a two-year software engineering degree after working and graduated with nearly ten offers. [Hualong.com · Graduate interview](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
 
-> What alternative had you kept open? Was it still there when you needed it?
+> When did you realize an option had disappeared? Did you find a way back?
 
 **A question for readers.** What small experiment saved you from making a much bigger commitment?
 
@@ -455,7 +519,15 @@ Original topic “Thinking in probabilities” · Suggested ages 22–35 · [Pla
 
 **Another way forward.** Try boxing things up for a while. Set documents, medication and other people’s belongings aside untouched.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E62](../evidence.md#e62)　When family turns up with garbage bags**
+
+**Guidance**　The charity Mind advises people supporting someone who hoards to respect that person’s decisions. An item with little obvious value can matter deeply to its owner. [Mind · Supporting someone](https://www.mind.org.uk/information-support/types-of-mental-health-problems/hoarding/helping-someone-who-hoards/)
+
+**What this can tell us**　Ordinary clutter alone cannot establish a diagnosis. Seek appropriate professional help promptly if access or fire safety is at risk.
+
+**Published account**　One contributor felt embarrassed about the house and guilty about no longer hosting family meals. Relatives arrived with trash bags to help. The visit made the contributor feel worse. [Mind · Personal account, p. 7](https://www.mind.org.uk/media/12454/hoarding-2022.pdf)
+
+> If you reclaimed one small space, what would you want to do there first?
 
 **A question for readers.** Which was harder to let go of, the object or the time in your life it stood for?
 
@@ -479,7 +551,15 @@ Original topic “Living with less” · Suggested ages 28–40 · [Plan my next
 
 **Another way forward.** Trace your earlier sources back to the start. Include one thoughtful opposing view next time.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E47](../evidence.md#e47)　What did the other reader catch that you missed?**
+
+**Experiment**　In two experiments students reread passages or tried recalling them from memory. Rereading helped more on a test five minutes later. Prior recall practice helped more two days or a week later. [Roediger & Karpicke · 2006](https://pubmed.ncbi.nlm.nih.gov/16507066/)
+
+**What this can tell us**　The experiments measured memory for passages. They cannot settle how to interpret a book or whether joining a group will keep you reading.
+
+**Published account**　A participant in a UK prison reading program remembered other readers bringing up things they had missed. Another valued having someone to sit and talk with after finishing a book. [National Literacy Trust · Readers](https://cdn.literacytrust.org.uk/media/documents/2015_07_07_free_research_-_books_unlocked_2014-15_Nd7XMwf.pdf)
+
+> Which passage did you and someone else read very differently?
 
 **A question for readers.** Whose objection once saved you a lot of trouble?
 
@@ -503,7 +583,15 @@ Original topic “Seeking other perspectives” · Suggested ages 25–45 · [Pl
 
 **Another way forward.** Look for a handoff between teams at work. Write one explanation both teams could use.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E53](../evidence.md#e53)　Can a graduate go back for a different major?**
+
+**Guidance**　In 2020 China’s Ministry of Education described who second bachelor’s programs primarily served. Groups included qualifying new graduates and certain graduates from the previous three years who held a degree and were not employed. [China’s Ministry of Education · 2020](https://www.moe.gov.cn/jyb_xwfb/s271/202005/t20200529_460330.html)
+
+**What this can tell us**　Check current programs, employment rules and dates with the institution. Another two years of study also carries living costs and forgone income.
+
+**Published account**　Two alumni returned to explain how they entered programs in taxation and economics. One discussed choosing another field. The other went through two years of courses and how to prepare for admission. [Dongfang College · Alumni panel](https://jrjm.zufedfc.edu.cn/info/1077/6701.htm)
+
+> Does the job you want require another degree or evidence that you can do the work?
 
 **A question for readers.** Which apparent detour turned into one of your strengths?
 
@@ -559,7 +647,15 @@ Original topic “Talking about mortality” · Suggested ages 30–50 · [Plan 
 
 **Another way forward.** If sitting still feels wrong, try walking, drawing a line or writing one sentence.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E52](../evidence.md#e52)　A quiet day can reveal how tense the others feel**
+
+**Experiment**　In a brain imaging experiment, participants looked at negative emotional images. Naming the emotion was associated with a lower amygdala response than other ways of encoding the images. [Lieberman et al. · 2007](https://pubmed.ncbi.nlm.nih.gov/17576282/)
+
+**What this can tell us**　The study measured brain activity during a task. It cannot tell us whether one word will ease long-term stress or whether a person needs treatment.
+
+**Published account**　Jessica had already written about stress for the charity Mind. It took an unusually calm day for her to realize how constant the strain had been. That contrast made her racing thoughts and pounding heart stand out. [Mind · Jessica](https://www.mind.org.uk/information-support/your-stories/supervising-my-stress/)
+
+> Has an unexpectedly easy moment helped you notice what you usually carry?
 
 **A question for readers.** When did you realize you needed someone to take over for a little while?
 
@@ -585,7 +681,15 @@ Original topic “Self-awareness” · Suggested ages 25–45 · [Plan my next s
 
 **Another way forward.** Ask someone who lived through the last change what they misjudged. Add a fallback to your plan.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E54](../evidence.md#e54)　Do these two industry charts count the same jobs?**
+
+**Guidance**　The US Bureau of Labor Statistics cautions that successive projections can differ in industry and occupation definitions, revisions to historical data and methods. Check the categories first. [US Bureau of Labor Statistics](https://www.bls.gov/emp/frequently-asked-questions.htm)
+
+**What this can tell us**　An industry trend cannot tell you whether a particular team will survive. Definitions and labor markets also differ across countries.
+
+**Published account**　Anne, who worked at a game studio in Austin, recalls a layoff call with employees’ cameras and microphones switched off. Colleagues rushed to say goodbye before their chat channel closed. [The Guardian · Game developers](https://www.theguardian.com/games/2026/sep/01/xbox-layoffs-microsoft)
+
+> Which task in your field survived under a new name, and which disappeared?
 
 **A question for readers.** What piece of advice used to work but no longer does?
 
@@ -643,7 +747,15 @@ Original topic “Short videos and attention” · Suggested ages 15–35 · [Pl
 
 **Another way forward.** Post a dated correction where the claim appeared. Protect personal information. If threatened, keep evidence and seek help.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E82](../evidence.md#e82)　Who sees the correction when three zeros go missing?**
+
+**Guidance**　AP’s standards call for prompt, clearly labeled corrections visible to subscribers and readers. A useful correction identifies where the original error appeared. [AP · News principles, p. 10](https://www.ap.org/wp-content/uploads/2026/02/THE-ASSOCIATED-PRESS-STATEMENT-OF-NEWS-VALUES-AND-PRINCIPLES-1.pdf)
+
+**What this can tell us**　These are newsroom standards. When correcting your own work, protect people’s privacy and avoid spreading unverified details again.
+
+**Published account**　The Guardian corrected a currency conversion printed as £458,000 instead of £458 million. It identified the original article, date and page, and specified that only the print edition had been affected. [The Guardian · Dec. 1, 2026](https://www.theguardian.com/news/2026/dec/01/corrections-and-clarifications)
+
+> How would someone who saw only the first version find out what changed?
 
 **A question for readers.** When did a sincere correction make you willing to trust someone again?
 

@@ -6,11 +6,19 @@
 
 [**查我的窗口 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**看别人怎么选**](stories/README.md)　·　[**写下我的经历**](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2)
 
-**孩子换牙时，先去问问就得戴牙套吗？** 孩子很难自己决定什么时候去看医生。家长查这件事，填自己的年龄就够了。[看研究究竟测了什么](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E01)，再看[一个听说要等到 12 岁的家庭](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E02)。
+**11 月签了三方，说好来年 7 月入职。5 月底，公司说岗位没了。**
+
+秋招时，她有 5 份录用通知可以挑。再打开招聘网站，校招快结束了，社招又问她有没有工作经验。同一篇采访里，另一个也学过化学的人已经开始工作，后来回学校读了两年软件工程。第二次毕业，手里有近 10 份录用通知。
+
+[读两个人的选择和就业研究](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E28)　·　[第二学士学位适合谁](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E53)
+
+你签的第一份工作，后来去成了吗？ [错过了](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W038/0)　·　[抓住了](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W038/1)　·　[还在犹豫](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W038/2)
 
 [**查依据，读亲历**](evidence.md)　·　[**在线筛选**](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence)　·　[**打印对照册**](downloads/LifeWindows-evidence.pdf)
 
-首批 36 组对照覆盖 52 个窗口，含 18 组研究、16 组专业指引和 2 组历史公告。**年龄是提醒，真实期限看当期文件。** 你也可以从[志愿与美国大学申请](https://pkuhanchao-lgtm.github.io/LifeWindows/#W004)、[毕业前突然被解约](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E28)、[考公的两个截止日](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E06)或[每周一通电话](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E30)开始。每组都标明两个出处和结论的适用范围，其他题目继续征集资料。
+82 组对照覆盖 108 个窗口，含 32 组研究、44 组专业指引、4 组法律法规和 2 组历史公告。**年龄区间只作提醒，具体期限查当期文件。** 每组可以分开读依据和有出处的经历。部分资料与多个选择有关，同一案例不重复计数。
+
+[家长什么时候带孩子看牙](https://pkuhanchao-lgtm.github.io/LifeWindows/#W061)　·　[高考志愿与美国大学申请](https://pkuhanchao-lgtm.github.io/LifeWindows/#W004)　·　[考公的两个截止日](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E06)　·　[和长辈多聊一次](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E20)
 
 **亲历征集 01　转岗前，哪一句话让你改了主意？**
 

@@ -119,7 +119,15 @@ Original topic “Changes in a child’s vision” · Based on need · [Plan my 
 
 **Another way forward.** If you have tried several approaches, review the list with a professional. Avoid changing medication based on a post.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E37](../evidence.md#e37)　What will a doctor ask about hair loss?**
+
+**Guidance**　A dermatologist may ask when hair loss began and how fast it changed, then examine the scalp and other affected areas. More than one cause can be present. [American Academy of Dermatology](https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat)
+
+**What this can tell us**　Age and a single handful of hair cannot identify the cause. Sudden or worrying changes deserve attention even without a photo diary.
+
+**Published account**　At work, Tanya felt a bare patch at the back of her head. That evening hair came out in handfuls as she washed it. She searched online before a dermatologist confirmed alopecia areata. [Alopecia UK · Tanya](https://www.alopecia.org.uk/blog/tanya-tells-us-about-her-experience-with-alopecia)
+
+> What were you doing the first time you noticed a change?
 
 **A question for readers.** What misconception do you wish someone had cleared up before your appointment?
 
@@ -317,7 +325,15 @@ Original topic “Menopause” · Suggested ages 45–55 · [Plan my next step](
 
 **Another way forward.** If concerns about weight keep returning, consider individual support from a qualified professional.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E38](../evidence.md#e38)　Can this visit start with what brought me in?**
+
+**Guidance**　NICE advises clinicians to ask permission each time before discussing weight or taking measurements and to approach the conversation without judgment. [NICE · NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity)
+
+**What this can tell us**　This guidance concerns the conversation. Which measurements are useful depends on the reason for this visit and individual risks.
+
+**Published account**　Georgia describes how other people’s judgments affected her, even though she knew her weight did not define her. Meeting people with similar experiences in a support group helped her feel less alone. [Obesity UK · Georgia](https://obesityuk.org.uk/about-us/patient-advocates/georgia-finch/)
+
+> What everyday activity would you like the visit to help with?
 
 **A question for readers.** What change did you notice without looking at a number?
 
@@ -377,7 +393,15 @@ Original topic “Maintaining strength” · Suggested ages 35–50 · [Plan my 
 
 **Another way forward.** Seek care promptly for recurring problems. Even an incomplete record is worth bringing.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E39](../evidence.md#e39)　Which details disappear by the time you see a doctor?**
+
+**Guidance**　The NHS notes that inflammatory bowel disease and irritable bowel syndrome can share symptoms. Blood or mucus in the stool calls for medical attention. Heavy bleeding or large clots require emergency care. [NHS · Inflammatory bowel disease](https://www.nhs.uk/conditions/inflammatory-bowel-disease/)
+
+**What this can tell us**　Notes can help you recall symptoms. They cannot establish a diagnosis. Seek care without waiting to fill a diary.
+
+**Published account**　Jenny first noticed blood in her stool as a teenager. More frequent trips to the toilet disrupted her life. She recalls getting another explanation at first, before her eventual diagnosis of ulcerative colitis. [Jenny · First-person account](https://www.crohnsandcolitis.org.uk/news-stories/blog-posts/jennys-story)
+
+> What change affects your day the most but tends to get left out at an appointment?
 
 **A question for readers.** What kind of note helped you explain the problem in just a few minutes?
 
@@ -435,7 +459,15 @@ Original topic “Posture and comfort” · Suggested ages 12–25 · [Plan my n
 
 **Another way forward.** Keep a list of products you have tried. Seek care promptly for unusual changes or persistent discomfort.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E40](../evidence.md#e40)　Does avoiding people because of acne belong in the conversation?**
+
+**Systematic review**　A meta-analysis of 42 studies found associations between acne and both depression and anxiety. The strength varied with age, setting and region. [Samuels et al. · JAAD 2020](https://pubmed.ncbi.nlm.nih.gov/32088269/)
+
+**What this can tell us**　The findings cannot establish the direction of cause or predict how one person feels. The impact on daily life deserves a separate conversation.
+
+**Published account**　Giorgia recalls being turned down for modeling jobs because of her skin. She still wanted to be on stage, so she entered a local pageant and won. [British Skin Foundation · Giorgia](https://www.britishskinfoundation.org.uk/resources/read-beauty-pageant-winner-giorgias-story-of-her-struggle-with-acne)
+
+> What would you like to feel comfortable doing again?
 
 **A question for readers.** Which purchase could have waited?
 
@@ -493,7 +525,15 @@ Original topic “Staying active” · Suggested ages 20–35 · [Plan my next s
 
 **Another way forward.** Even if you paid little attention before, you can start by discussing daily activity and your home environment.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E41](../evidence.md#e41)　Why might two people the same age get different screening advice?**
+
+**Guidance**　The US Preventive Services Task Force recommends osteoporosis screening for women 65 or older. For younger postmenopausal women with risk factors, it recommends assessment and screening if fracture risk is elevated. [USPSTF · 2025](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening)
+
+**What this can tell us**　This US guidance excludes people with known osteoporosis or prior fragility fractures, among others. Evidence on routine screening for men is insufficient.
+
+**Published account**　Daphne felt strong and active as she approached 70. After her bone density scan, she heard unfamiliar scores and talk of fracture risk. She could not sleep that night. How the results were delivered stayed with her. [Royal Osteoporosis Society · Daphne](https://theros.org.uk/blog/my-diagnosis-left-me-stunned-daphnes-story/)
+
+> Which number would you like someone to explain in terms of an everyday activity?
 
 **A question for readers.** What everyday experience first drew your attention to bone health?
 
@@ -553,7 +593,15 @@ Original topic “Changes in energy” · Suggested ages 45–55 · [Plan my nex
 
 **Another way forward.** If you missed an appointment, contact the clinic to rearrange it. Speak to your clinician before changing a dose or stopping medication.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E42](../evidence.md#e42)　Who is waiting for the last result after discharge?**
+
+**Guidance**　The US Agency for Healthcare Research and Quality describes planning when and how a care team will follow up and with whom. One question before leaving is which results are still pending. [AHRQ · Tool 6](https://www.ahrq.gov/health-literacy/improve/precautions/tool6.html)
+
+**What this can tell us**　Notification systems differ. Silence cannot establish that a result was normal. Follow-up remains a responsibility of the care team.
+
+**Published account**　A lab needed to repeat a test after a patient went home. Neither the patient nor the primary care doctor knew to expect a result. Six months later the hospital doctor found the original report while clearing a desk. [AHRQ PSNet · Case review](https://psnet.ahrq.gov/web-mm/lost-black-hole)
+
+> If the agreed date passes without a message, which office could you contact?
 
 **A question for readers.** What kind of record helped the next caregiver take over?
 
@@ -579,7 +627,15 @@ Original topic “Continuity of care” · Suggested ages 35–50 · [Plan my ne
 
 **Another way forward.** You can stop this exercise at any time. Seek qualified support for continuing distress and immediate help if you are in danger.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E43](../evidence.md#e43)　Will I have to tell the whole story at the first visit?**
+
+**Guidance**　The US National Center for PTSD describes one option, present-centered therapy. Discussing the trauma in the first session is optional. The work can focus on current problems. [VA National Center for PTSD · PCT](https://www.ptsd.va.gov/understand_tx/present_centered_therapy.asp)
+
+**What this can tell us**　Other services may work differently. You can ask about confidentiality and how to pause. A memory alone cannot establish a diagnosis.
+
+**Published account**　In a 19-second interview, veteran Ron Whitcomb talks about how difficult it was to admit he needed help. He came to see that step as an act of courage. [AboutFace · Ron Whitcomb](https://ptsd.va.gov/apps/AboutFace/whats-next-step/)
+
+> Without describing what happened, what would you like to know before a first conversation?
 
 **A question for readers.** Without telling the story, how would you like someone to respond so you feel respected?
 
@@ -639,7 +695,15 @@ Original topic “Hearing and vision” · Suggested ages 30–50 · [Plan my ne
 
 **Another way forward.** Revisit the pace, setting and supports. Include both safety and what you love about the activity in the plan.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E44](../evidence.md#e44)　When knee pain makes putting on a sock difficult**
+
+**Systematic review**　A review of knee osteoarthritis included 139 trials. In one comparison, physical function after land-based exercise was about 12.5 points better on a 100-point scale than with usual care, no treatment or limited education. [Cochrane · CD004376](https://www.cochrane.org/evidence/CD004376_exercise-effective-therapy-treat-knee-osteoarthritis)
+
+**What this can tell us**　This is an average. How noticeable the difference is for an individual remains uncertain. New joint pain needs its own assessment and activity plans vary.
+
+**Published account**　Jeff struggled to bend his knee to put on socks or tie his shoes. He climbed stairs one step at a time. He describes getting back to walking and golf after trying several approaches. [Arthritis UK · Jeff](https://www.arthritis-uk.org/information-and-support/arthritis-stories/jeffs-story-how-a-tens-machine-helped-him-manage-knee-osteoarthritis/)
+
+> Which part of the activity you want to keep became difficult first?
 
 **A question for readers.** What did you think you would have to give up before you found a different way to do it?
 

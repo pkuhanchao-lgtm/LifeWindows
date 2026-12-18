@@ -336,6 +336,12 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
 .pairCall .under:hover,.pairCall .textlink:hover{color:#ffd4b4;text-decoration:underline}
 .pairCall p{color:#c8deda;font-size:15px}.pairCall .btn{color:var(--ink);background:#faf9f4}
 .pairCall .textlink{padding:8px 0}
+.pairCall>div:first-child{flex:1 1 465px;min-width:0}
+.pairCall h2,.pairCall p{text-wrap:pretty}
+.choiceReply{padding:17px 0 10px;border-top:1px solid var(--line);margin-top:23px}
+.choiceReply .flex{margin-top:11px;gap:10px}
+.choiceReply .btn{min-height:44px}
+.choiceReply .btn:hover{border-color:var(--teal)}
 .storyProof{gap:6px 10px;margin-bottom:16px}
 .paired{margin:26px 0 28px;padding-top:18px;border-top:1px solid var(--line)}
 .paired .line{flex-wrap:wrap;gap:6px 12px}

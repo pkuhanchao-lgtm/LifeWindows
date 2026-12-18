@@ -78,7 +78,25 @@ Original topic “A first savings milestone” · Suggested ages 22–28 · [Pla
 
 **Another way forward.** Check one automatic renewal. Confirm when a change takes effect and which records you need to keep.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E61](../evidence.md#e61)　Would you still want those shoes tomorrow?**
+
+**Guidance**　Australia’s Moneysmart suggests checking what a purchase would leave for bills and other goals. Ask whether it is needed now and allow time to think when unsure. [Moneysmart Australia](https://moneysmart.gov.au/budgeting/avoiding-sales-pressure)
+
+**What this can tell us**　The 24-hour pause in this account was a personal experiment. Urgent needs and genuine deadlines may call for a different approach.
+
+**Published account**　When a paycheck arrived, a student opened shopping apps and even put shoes in the wrong size in the basket. Later the student began waiting a day before checking out. That left time to ask what was affordable. [The Guardian · First-person account](https://www.theguardian.com/money/2025/dec/01/the-one-change-that-worked-i-used-to-be-a-compulsive-shopper-until-i-hit-upon-a-simple-trick)
+
+> Which purchase would you still make tomorrow, and which would you forget by tonight?
+
+**[Evidence and experience · E68](../evidence.md#e68)　One photo filter, a whole year’s fee**
+
+**Law or regulation**　Article 10 of mainland China’s consumer protection implementing regulations requires prominent notice before acceptance of an auto-renewing service and before renewal. [China’s consumer rules · Art. 10](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2024/art_0aea188276a44f0baf940ab95ee00e0a.html)
+
+**What this can tell us**　Initial charges and renewals are different events. Refunds depend on the actual order and terms. Check the billing cycle and next date in the official subscription record.
+
+**Published account**　A reader in Zhengzhou downloaded an editing app for a single filter. She thought billing would start after a week. Instead she found a 98-yuan annual charge. Support declined her refund request, citing use of the service. [Legal Daily · Trial subscriptions](https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202404/t20240401_496829.html)
+
+> Which recurring charge did you think was a one-time purchase?
 
 **A question for readers.** What do you spend more on now with no regrets?
 
@@ -204,7 +222,15 @@ Original topic “Assumptions about compounding” · Suggested ages 25–35 · 
 
 **Another way forward.** Write a reusable guide for one of them. Check how much work it actually removes.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E63](../evidence.md#e63)　Can you step away for a month while rent comes in?**
+
+**Guidance**　Australia’s Moneysmart suggests accounting for vacancy, maintenance and management fees. Some costs continue even when a property has no tenant. [Moneysmart · Rental property](https://moneysmart.gov.au/property-investment/buying-an-investment-property)
+
+**What this can tell us**　The guidance is Australian and the account is British. Local rules and contracts govern costs and responsibilities. No return is forecast here.
+
+**Published account**　Patrick became a landlord with income and retirement in mind. He worried about what a fire could mean for tenants even with safety checks in place. After reconsidering the income he needed and the responsibilities involved, he exited. [The Guardian · A landlord](https://www.theguardian.com/money/2012/feb/03/why-quite-buy-to-let)
+
+> If you were unreachable for a week, who would have to take the calls?
 
 **A question for readers.** When you came back from your first vacation, what had stopped in your absence?
 
@@ -228,7 +254,15 @@ Original topic “Income without daily work” · Suggested ages 28–40 · [Pla
 
 **Another way forward.** If you see a gap, contact the provider directly about your options. Be wary of paid middlemen and anyone asking for verification codes.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E64](../evidence.md#e64)　When payday falls just after the bills**
+
+**Guidance**　A US Consumer Financial Protection Bureau worksheet suggests putting income and bill dates on the same calendar before asking a provider about a due date change. [US CFPB · Bill worksheet](https://files.consumerfinance.gov/f/documents/cfpb_request-change-bill-due-date_worksheet.pdf)
+
+**What this can tell us**　A change cannot reduce the debt itself. Confirm availability and timing with each provider. Seek qualified help early if income falls short.
+
+**Published account**　Matt worked variable hours as a barista. After relatives helped pay down loans, he agreed to repay them £50 a month. Once household bills were covered, he still fell short and began borrowing again. [StepChange · Matt](https://www.stepchange.org/about-us/who-we-help/matt.aspx)
+
+> Which bill comes just before your next income arrives?
 
 **A question for readers.** When was opening a bill harder or easier than you had imagined?
 
@@ -254,7 +288,15 @@ Original topic “Getting a handle on debt” · Suggested ages 35–45 · [Plan
 
 **Another way forward.** Set aside other people’s milestones. Start tracking one change you personally care about.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E65](../evidence.md#e65)　Do you still want the house once you have the deposit?**
+
+**Guidance**　The UK’s MoneyHelper suggests distinguishing savings goals by purpose and when the money will be needed. Emergency funds, trips and home purchases have different horizons. [MoneyHelper · Savings goals](https://www.moneyhelper.org.uk/en/savings/how-to-save/getting-into-the-savings-habit)
+
+**What this can tell us**　The letter reflects local prices and loan terms at one point in time. Your calculation depends on your own cash flow and current terms.
+
+**Published account**　After years of saving for a first home, a couple faced a higher mortgage quote. The purchase fell through. They calculated that renting would leave them £400 more each month at the time. Their next question was what to do with the deposit. [The Guardian · Reader letter](https://www.theguardian.com/money/2008/apr/05/firsttimebuyers)
+
+> Hide the target amount for a moment. What freedom would the money buy you?
 
 **A question for readers.** When did higher earnings fail to give you the freedom you expected?
 
@@ -278,7 +320,15 @@ Original topic “A first million” · Suggested ages 28–35 · [Plan my next 
 
 **Another way forward.** If you have signed, list your questions against the original document. Check promptly with a qualified local legal professional.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E66](../evidence.md#e66)　Why is the bank asking me to repay a friend’s loan?**
+
+**Law or regulation**　Article 688 of the Civil Code in mainland China covers joint and several guarantees. On default at maturity or another agreed event, the creditor can seek payment from the guarantor within the agreed scope. [Chinese Civil Code · Art. 688](https://www.court.gov.cn/zixun/xiangqing/233181.html)
+
+**What this can tell us**　The form, scope and period matter. A signature alone cannot tell us the outcome. Seek qualified advice on the actual document.
+
+**Published account**　A friend borrowed 200,000 yuan from a bank. Yang expressly guaranteed principal and interest jointly and severally. After the borrower disappeared, a court held Yang liable. Enforcement reached Yang’s assets. [Yongcheng court · Loan dispute](https://ycsfy.hncourt.gov.cn/public/detail.php?id=3264)
+
+> What role appears beside the signature, and what could that role cost you?
 
 **A question for readers.** Which question felt awkward to ask then but mattered a great deal later?
 
@@ -370,7 +420,15 @@ Original topic “Living on income beyond a salary” · Suggested ages 40–55 
 
 **Another way forward.** If a notice slipped past you, start with the authority’s own contact channels. Keep your logins and codes private.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E67](../evidence.md#e67)　Who is the employer you have never worked for?**
+
+**Guidance**　For mainland China’s 2025 annual reconciliation, the tax service described how to dispute individual or multiple records through the official income tax app, explaining the reasons accurately. [Guangxi tax service · 2025 filing](https://guangxi.chinatax.gov.cn/nsfw/nszx/rdwd/202607/t20260713_435823.html)
+
+**What this can tell us**　An unfamiliar name needs checking. Payers and employers may differ. Confirm the current process with the tax service and keep identity and income records private.
+
+**Published account**　A taxpayer in Hubei spotted an unexpected employer in the 2022 filing. The company could not produce the contract or bank records requested by officials. It corrected the report and the taxpayer completed the filing. [China’s tax administration · Case 2](https://www.chinatax.gov.cn/chinatax/n810219/c102025/c5196168/content.html)
+
+> Which entry would you most want to trace on your first review?
 
 **A question for readers.** Which small document saved you the most time later?
 
@@ -396,7 +454,15 @@ Original topic “Tax filing and records” · Suggested ages 35–50 · [Plan m
 
 **Another way forward.** Agree on one change the household can live with. Set a date to look at the bills together again.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E68](../evidence.md#e68)　One photo filter, a whole year’s fee**
+
+**Law or regulation**　Article 10 of mainland China’s consumer protection implementing regulations requires prominent notice before acceptance of an auto-renewing service and before renewal. [China’s consumer rules · Art. 10](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2024/art_0aea188276a44f0baf940ab95ee00e0a.html)
+
+**What this can tell us**　Initial charges and renewals are different events. Refunds depend on the actual order and terms. Check the billing cycle and next date in the official subscription record.
+
+**Published account**　A reader in Zhengzhou downloaded an editing app for a single filter. She thought billing would start after a week. Instead she found a 98-yuan annual charge. Support declined her refund request, citing use of the service. [Legal Daily · Trial subscriptions](https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202404/t20240401_496829.html)
+
+> Which recurring charge did you think was a one-time purchase?
 
 **A question for readers.** What did you insist on keeping when you cut back?
 
@@ -454,7 +520,15 @@ Original topic “Retirement records” · Suggested ages 45–60 · [Plan my ne
 
 **Another way forward.** Check ownership and recovery options through each official provider. Verify any local rules before a transaction.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E69](../evidence.md#e69)　What else depends on this phone number?**
+
+**Guidance**　Apple’s Legacy Contact process requires an access key and a death certificate. It excludes some data, including passwords and passkeys in iCloud Keychain. [Apple Support · Legacy Contacts](https://support.apple.com/zh-cn/102631)
+
+**What this can tell us**　Phone numbers, account data and assets have different processes. A family index can list purposes and official support channels. Keep passwords, codes and keys out of it.
+
+**Published account**　After a mother died in Heilongjiang, her children found her number linked to banking, payments and home broadband. A transfer required documentation. The three siblings settled who would use the number through court mediation. [China’s legal information portal](https://legalinfo.moj.gov.cn/zxxfyasf/202608/t20260831_539090.html)
+
+> Which household service would you forget to update if your number changed tomorrow?
 
 **A question for readers.** What did you have to lose online before you realized its value?
 
@@ -514,7 +588,15 @@ Original topic “Recognizing scams” · Suggested ages 45–65 · [Plan my nex
 
 **Another way forward.** If you feel pressured, pause. Seek independent professional advice before deciding whether to sign.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E70](../evidence.md#e70)　Who covers the hospital bill and who shows up?**
+
+**Law or regulation**　Mainland China’s elder rights law addresses care when an older person is ill. With the older person’s consent, those responsible may make an agreement that respects the law and that person’s wishes. [China’s elder rights law · Arts. 15, 20](https://jnmz.jinan.gov.cn/col/col8421/jnsjbylfwqd2025xdb/ylfwqdzcyj/art/2026/art_1ba3688fa91b4a9688a5dc17ba6edba7.html)
+
+**What this can tell us**　These provisions give no universal split. A family’s mediated agreement depends on its circumstances and preferences.
+
+**Published account**　An older man in Henan lived with his daughter. His sons believed she had received his cattle earnings. After mediators visited him, the family agreed that she would provide daily care and the sons would contribute living and hospital costs. [Henan court · Mediation](https://rmft.court.gov.cn/2050/gzdt/2333.jhtml)
+
+> If the older person spoke first, what would they ask someone to help them do?
 
 **A question for readers.** What do you wish your family would ask before planning your future?
 
@@ -538,7 +620,15 @@ Original topic “Family money and future wishes” · Suggested ages 55–70 ·
 
 **Another way forward.** After a visit, ask what you can supply later and by when. Getting care comes before sorting receipts.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E71](../evidence.md#e71)　In hospital away from home, what can you check?**
+
+**Guidance**　China’s national guidance on cross-province settlement asks eligible applicants to check the insurance location, treatment location, plan and registration category through official channels. [China’s National Healthcare Security Administration](https://www.nhsa.gov.cn/art/2025/3/16/art_14_16010.html)
+
+**What this can tell us**　This case took place within Hubei. Check local requirements, participating hospitals and coverage with the insurer and hospital. Urgent care comes first.
+
+**Published account**　A worker hospitalized unexpectedly in Wuhan was unsure about reimbursement. The Suizhou insurance helpline guided him through Hubei’s official registration service. He settled directly when discharged. [Suizhou government · Helpline case](https://www.suizhou.gov.cn/zwgk/xxgk/shgysyjs/sblyxx/ylbz/202506/t20250610_1339469.shtml)
+
+> If a relative could make one inquiry for you, what would you want them to find out?
 
 **A question for readers.** Which piece of paper or phone call helped you through the busiest day?
 
@@ -598,7 +688,25 @@ Original topic “Simple household accounts” · Suggested ages 25–35 · [Pla
 
 **Another way forward.** Start with the document used most often. For formal authority or estate documents, check with a qualified local professional.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E69](../evidence.md#e69)　What else depends on this phone number?**
+
+**Guidance**　Apple’s Legacy Contact process requires an access key and a death certificate. It excludes some data, including passwords and passkeys in iCloud Keychain. [Apple Support · Legacy Contacts](https://support.apple.com/zh-cn/102631)
+
+**What this can tell us**　Phone numbers, account data and assets have different processes. A family index can list purposes and official support channels. Keep passwords, codes and keys out of it.
+
+**Published account**　After a mother died in Heilongjiang, her children found her number linked to banking, payments and home broadband. A transfer required documentation. The three siblings settled who would use the number through court mediation. [China’s legal information portal](https://legalinfo.moj.gov.cn/zxxfyasf/202608/t20260831_539090.html)
+
+> Which household service would you forget to update if your number changed tomorrow?
+
+**[Evidence and experience · E77](../evidence.md#e77)　Who covers when the usual carer is unavailable?**
+
+**Guidance**　Carers UK suggests agreeing on emergency contacts, current treatments and where to find medication details with the person receiving care. Confirm arrangements with those willing to help. [Carers UK · Contingency planning](https://www.carersuk.org/help-and-advice/practical-support/creating-a-contingency-plan)
+
+**What this can tell us**　Store plans securely and share with permission. Check current instructions with the care team. Keep medication lists, addresses and contacts out of public comments.
+
+**Published account**　After 15 weeks in hospital following a stroke, John came home needing help with daily tasks. Two years later his wife’s career break was ending. A full-time return would require someone to be there with him during the day. [Carers UK · A carer’s account](https://www.carersuk.org/northern-ireland/leaving-work-was-the-only-choice-i-had)
+
+> If you swapped roles today, what daily task would only one of you know how to do?
 
 **A question for readers.** Which document was hardest to find when you stepped in for someone?
 

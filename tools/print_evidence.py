@@ -44,7 +44,7 @@ def output(en):
     p.setTitle(series+' · '+title)
     p.setCreator(series)
     p.setAuthor(series)
-    p.setSubject(t('研究、指引、公告与有出处的公开案例','Research, guidance, dated notices and published accounts'))
+    p.setSubject(t('研究、专业指引、法规、公告与有出处的公开案例','Research, guidance, law, dated notices and published accounts'))
     def measure(s,size,face):return pdfmetrics.stringWidth(s,face,size)
     def text(x,y,s,size=11,face=normal,c=ink,limit=None,align='left',url=None):
         w=measure(s,size,face)
@@ -104,6 +104,10 @@ def output(en):
     def foot(page=1):
         rule(785)
         text(left,805,t('回目录','Contents'),10,bold,sea,url='toc'+str(page))
+        if p.getPageNumber()<=tables:
+            i=p.getPageNumber()
+            if i>1:text(235,805,t('上页目录','Previous index'),10,bold,sea,url='toc'+str(i-1))
+            if i<tables:text(353,805,t('下页目录','Next index'),10,bold,sea,url='toc'+str(i+1))
         text(left+65,805,t('在线查阅','Open online'),10,bold,sea,url=web+'evidence')
         text(right,805,f'{p.getPageNumber():02}    /    {len(rows)+tables:02}',10,bold,grey,align='right')
         p.showPage()
@@ -112,7 +116,7 @@ def output(en):
         text(left,94,title,28,heading)
         text(left,121,t(f'{n} 组对照    /    {m} 个相关窗口',f'{n} pairs    /    {m} topics'),12,bold,rust)
         code(web+'evidence',right-70,58,70)
-        blurb=t('年龄区间只作提醒。先看研究对象和适用范围，再读别人当时的处境。专业指引提供思路，公告只适用于相应批次。点击题目阅读，点击出处核对原文。','Ages are prompts. Check what was measured and whose experience you are reading. Guidance offers options. Notices apply to one cycle. Select a title, then follow the links to the originals.') if ix==0 else t('案例依据公开记录转述，部分来自服务机构。个人经历无法证明因果。涉及医疗、财务或法律判断，请咨询专业人士。对照中的当事人与研究参加者来自不同来源。','Accounts are summaries, some published by service providers. One experience cannot establish cause. Consult a qualified professional about medical, financial or legal decisions.')
+        blurb=t('年龄区间只作提醒。先看研究对象和适用范围，再读别人当时的处境。指引提供思路，法规有适用地域，公告有批次。点击题目阅读，点击出处核对原文。','Ages are prompts. Check what was measured and whose experience you are reading. Guidance offers options. Notices apply to one cycle. Select a title, then follow the links to the originals.') if ix==0 else t('案例依据公开记录转述，部分来自服务机构。个人经历无法证明因果。涉及医疗、财务或法律判断，请咨询专业人士。对照中的当事人与研究参加者来自不同来源。','Accounts are summaries, some published by service providers. One experience cannot establish cause. Consult a qualified professional about medical, financial or legal decisions.')
         y=paragraph(left,153,blurb,11.1,normal,stone,span,16.5)
         assert y<=208
         for i,row in enumerate(rows[ix*per:(ix+1)*per]):
@@ -122,7 +126,7 @@ def output(en):
             text(left+38,y,row['title'],11.7,bold,ink,span-155,url=row['id'])
             text(right-34,y,row['kind'],9.2,normal,grey,82,align='right')
             text(right,y,f'{ix*per+i+1+tables:02}',10,bold,sea,align='right',url=row['id'])
-        foot(2 if ix==0 and tables>1 else 1)
+        foot(1)
     for ix,row in enumerate(rows):
         rid=row['id'];url=web+'evidence/'+rid
         head(rid,rid+'   '+row['title'],title+'   /   '+rid)

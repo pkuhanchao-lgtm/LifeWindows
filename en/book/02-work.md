@@ -45,7 +45,15 @@ Adults can post on GitHub. Your username and your words will be public. Omit ide
 
 **Another way forward.** If you have left already, check how you will cover the next round of living expenses. Shrink the experiment to a week.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E55](../evidence.md#e55)　Could the first orders fit into a weekend?**
+
+**Longitudinal study**　A study of business entry found higher survival among people who started a business alongside paid work and later moved into full-time self-employment than among those who switched directly. [Raffiee & Feng · 2014](https://journals.aom.org/doi/abs/10.5465/amj.2012.0522)
+
+**What this can tell us**　The groups could differ beforehand. A side project offers no guarantee. Check employment terms, conflicts, local rules and what you can afford to lose.
+
+**Published account**　Kevin and David worked in finance. To try a fresh dog food service, they spent weekends preparing meals and delivering them to customers themselves. [British Business Bank · Founders](https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box)
+
+> Could you handle one order from first inquiry to delivery alongside your current work?
 
 **A question for readers.** How did you decide whether to keep going for another week or start applying for jobs?
 
@@ -81,6 +89,16 @@ Original topic “Taking time off to experiment” · Suggested ages 18–25 · 
 
 > What took up most of your time once you started the job?
 
+**[Evidence and experience · E53](../evidence.md#e53)　Can a graduate go back for a different major?**
+
+**Guidance**　In 2020 China’s Ministry of Education described who second bachelor’s programs primarily served. Groups included qualifying new graduates and certain graduates from the previous three years who held a degree and were not employed. [China’s Ministry of Education · 2020](https://www.moe.gov.cn/jyb_xwfb/s271/202005/t20200529_460330.html)
+
+**What this can tell us**　Check current programs, employment rules and dates with the institution. Another two years of study also carries living costs and forgone income.
+
+**Published account**　Two alumni returned to explain how they entered programs in taxation and economics. One discussed choosing another field. The other went through two years of courses and how to prepare for admission. [Dongfang College · Alumni panel](https://jrjm.zufedfc.edu.cn/info/1077/6701.htm)
+
+> Does the job you want require another degree or evidence that you can do the work?
+
 **A question for readers.** What small detail made you switch careers or decide to stay?
 
 [Read three fictional accounts](../stories/W022.md)
@@ -107,7 +125,15 @@ Original topic “Changing fields” · Suggested ages 25–32 · [Plan my next 
 
 **Another way forward.** Find the first version where expectations diverged. Give the remaining choices to the person who can decide.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E51](../evidence.md#e51)　Who will remember all the steps next time?**
+
+**Guidance**　GitHub documents how issue and pull request templates can tell contributors which information to include. A starting point is to extract the questions that recur on every handoff. [GitHub Docs · Templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
+
+**What this can tell us**　Teams still need to agree on who approves and delivers a change. Keep private client details out of reusable forms.
+
+**Published account**　GitHub’s Asia-Pacific events team had to avoid wrong links and misspelled campaign names. They made separate forms for webinars and in-person events. A change to the process now has an author, a reviewer and a record of the decision. [GitHub · APAC events](https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/)
+
+> If you took next week off, who could use the blank form, and who would approve the result?
 
 **A question for readers.** Who had more say over the outcome than you expected?
 
@@ -183,7 +209,25 @@ Original topic “Learning from senior colleagues” · Suggested ages 25–35 �
 
 **Another way forward.** Check the terms of your main job and the rights to any materials. Start with a small request you are free to decline.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E55](../evidence.md#e55)　Could the first orders fit into a weekend?**
+
+**Longitudinal study**　A study of business entry found higher survival among people who started a business alongside paid work and later moved into full-time self-employment than among those who switched directly. [Raffiee & Feng · 2014](https://journals.aom.org/doi/abs/10.5465/amj.2012.0522)
+
+**What this can tell us**　The groups could differ beforehand. A side project offers no guarantee. Check employment terms, conflicts, local rules and what you can afford to lose.
+
+**Published account**　Kevin and David worked in finance. To try a fresh dog food service, they spent weekends preparing meals and delivering them to customers themselves. [British Business Bank · Founders](https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box)
+
+> Could you handle one order from first inquiry to delivery alongside your current work?
+
+**[Evidence and experience · E59](../evidence.md#e59)　A reliable small client offers a much bigger job**
+
+**Guidance**　Freelancers Union suggests writing down scope, rates and payment terms, then getting approval for changes. A consultant can also specify what falls outside the engagement. [Freelancers Union · Payment guide](https://freelancersunion.org/the-freelancers-guide-to-getting-paid-on-time/)
+
+**What this can tell us**　This is US guidance. Local law and the actual agreement determine obligations and remedies.
+
+**Published account**　A designer had been paid promptly on several small jobs. Then one assignment grew to include print materials and a website. Two installments arrived. After repeated reminders, she reports waiting 120 days to get paid. [Freelancers Union · Member account](https://blog.freelancersunion.org/2015/09/23/who-one-freelancer-called-after-waiting-120-days-get-paid/)
+
+> The last time someone asked for one small extra, did you agree on a new delivery date or fee?
 
 **A question for readers.** After counting conversations and revisions, what did that first payment really buy you?
 
@@ -209,7 +253,15 @@ Original topic “Your first paid side project” · Suggested ages 25–35 · [
 
 **Another way forward.** An account can come back after a long gap. Start with an old lesson that is still useful.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E50](../evidence.md#e50)　Was the feedback button the problem?**
+
+**Guidance**　The UK government service manual recommends giving a participant a specific task and watching where they hesitate. One follow-up is to ask what they expected a click to do. [GOV.UK · Usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)
+
+**What this can tell us**　One tester cannot represent everyone. The four versions below ran in succession, so changes over time and in the audience could matter.
+
+**Published account**　The UK driving test team tried four labels. With “Give feedback,” 10% clicked through to the next page. With “Finish,” 65% did. Those figures count clicks, before anyone completed the survey. [DVSA · Booking service](https://insidegovuk.blog.gov.uk/2014/04/23/book-a-practical-driving-test-how-changing-the-wording-on-one-button-increased-clickthroughs-by-600/)
+
+> If you could watch one person use your first public release for two minutes, which step would you watch?
 
 **A question for readers.** What did you think no one would read, only to find a stranger using it?
 
@@ -311,7 +363,15 @@ Original topic “Transferable skills” · Suggested ages 30–40 · [Plan my n
 
 **Another way forward.** Start with one small handoff. In the debrief, discuss what was delivered and which information was missing.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E56](../evidence.md#e56)　Does leading mean planning every step?**
+
+**Field study**　Google studied 180 engineering and sales teams. Among the factors associated with effectiveness was clarity about expectations, how to meet them and the consequences of the work. [Google re:Work · Team study](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness/)
+
+**What this can tell us**　One company’s study cannot establish an ideal schedule. Clear expectations can coexist with autonomy.
+
+**Published account**　An engineering leader describes six-week cycles. Teams identify a goal and test a prototype before building. The teams choose how to organize their work within each cycle. [LeadDev · Engineering team](https://zporigin.leaddev.com/culture/encouraging-autonomy-within-engineering-teams)
+
+> The last time you took a task back, was the gap in expectations, authority or knowing when to ask for help?
 
 **A question for readers.** What surprised you the first time you handed a task over completely?
 
@@ -335,7 +395,15 @@ Original topic “Early leadership” · Suggested ages 28–35 · [Plan my next
 
 **Another way forward.** No orders yet? Work backward from something you bought yourself. List the costs each party took on.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E57](../evidence.md#e57)　Selling ten bags to shoppers or ten to a store**
+
+**Guidance**　The US Small Business Administration suggests checking demand, location, alternatives and pricing. When a sales channel changes, check who pays and who places the next order. [US Small Business Administration](https://legacy.sba.gov/es/guia-de-negocios/planifique-su-empresa/investigacion-de-mercado-y-analisis-competitivo)
+
+**What this can tell us**　Sales share does not reveal profit. Local rules, payment timing and costs vary by channel.
+
+**Published account**　Kaminski started with an inspected home kitchen, bagging and labeling granola herself. She later rented commercial space. By the time of the profile, nearly 80% of her sales came through wholesale distribution. [SBA · Best Ever Granola](https://legacy.sba.gov/success-story/your-mark-get-set-bake-granola-business)
+
+> If a shop needed a refill next week, which part of the job would take longer than you could spare?
 
 **A question for readers.** Which impressive-looking order changed your mind once you ran the numbers?
 
@@ -359,7 +427,15 @@ Original topic “Understanding business models” · Suggested ages 25–35 · 
 
 **Another way forward.** If the requirements keep changing, keep a written record and compare one outside role.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E58](../evidence.md#e58)　What could someone else explain about your work?**
+
+**Guidance**　GitLab’s public handbook describes promotions as recognition for people already operating at the next level. Ask for an example of a result another person could verify. [GitLab compensation handbook](https://handbook.gitlab.com/handbook/total-rewards/compensation/)
+
+**What this can tell us**　These companies have different processes. Outcomes also depend on roles and budgets. Additional work alone cannot guarantee promotion.
+
+**Published account**　Joy recalls preparing her own case against an engineering rubric at Box. Her manager added a separate recommendation. An unsuccessful review came with feedback and the chance to appeal or try again. [StaffEng · Joy Ebertz](https://staffeng.com/stories/joy-ebertz/)
+
+> Which before-and-after result would make sense to someone who has never worked with you?
 
 **A question for readers.** What did you hear in a conversation that told you whether there was room to grow?
 
@@ -447,7 +523,25 @@ Original topic “Finding a mentor” · Suggested ages 22–30 · [Plan my next
 
 **Another way forward.** Agree again on which decisions each person can make. Give everyone a way to raise concerns.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E56](../evidence.md#e56)　Does leading mean planning every step?**
+
+**Field study**　Google studied 180 engineering and sales teams. Among the factors associated with effectiveness was clarity about expectations, how to meet them and the consequences of the work. [Google re:Work · Team study](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness/)
+
+**What this can tell us**　One company’s study cannot establish an ideal schedule. Clear expectations can coexist with autonomy.
+
+**Published account**　An engineering leader describes six-week cycles. Teams identify a goal and test a prototype before building. The teams choose how to organize their work within each cycle. [LeadDev · Engineering team](https://zporigin.leaddev.com/culture/encouraging-autonomy-within-engineering-teams)
+
+> The last time you took a task back, was the gap in expectations, authority or knowing when to ask for help?
+
+**[Evidence and experience · E60](../evidence.md#e60)　Which responsibilities can stay with the person who covered?**
+
+**Guidance**　Atlassian’s transition plan helps a team record responsibilities and pass on working knowledge. Start with something people repeatedly ask you to explain. [Atlassian · Transition planning](https://www.atlassian.com/software/confluence/templates/transition-plan)
+
+**What this can tell us**　Temporary cover and a permanent departure have different access requirements. Use approved channels for accounts and confidential information.
+
+**Published account**　Before seven weeks away, a Buffer manager documented processes and recorded videos. On returning, the manager asked teammates what should change. A temporary contact for an outside agency kept the role. [Buffer · Seven weeks away](https://buffer.com/resources/time-off-after-hiring/)
+
+> If you were away next week, which partner would still know only your name?
 
 **A question for readers.** What took you longest to let go of as a new manager?
 
@@ -471,7 +565,15 @@ Original topic “Your first management role” · Suggested ages 28–35 · [Pl
 
 **Another way forward.** Walk people through a public example and ask for feedback. Check the scope of any professional qualifications the work requires.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E59](../evidence.md#e59)　A reliable small client offers a much bigger job**
+
+**Guidance**　Freelancers Union suggests writing down scope, rates and payment terms, then getting approval for changes. A consultant can also specify what falls outside the engagement. [Freelancers Union · Payment guide](https://freelancersunion.org/the-freelancers-guide-to-getting-paid-on-time/)
+
+**What this can tell us**　This is US guidance. Local law and the actual agreement determine obligations and remedies.
+
+**Published account**　A designer had been paid promptly on several small jobs. Then one assignment grew to include print materials and a website. Two installments arrived. After repeated reminders, she reports waiting 120 days to get paid. [Freelancers Union · Member account](https://blog.freelancersunion.org/2015/09/23/who-one-freelancer-called-after-waiting-120-days-get-paid/)
+
+> The last time someone asked for one small extra, did you agree on a new delivery date or fee?
 
 **A question for readers.** Which request did you turn down that made a client trust you more?
 
@@ -533,7 +635,15 @@ Original topic “Recovering from a layoff” · Suggested ages 30–45 · [Plan
 
 **Another way forward.** Change one part of delivery. On your next order, record whether it saved time.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E57](../evidence.md#e57)　Selling ten bags to shoppers or ten to a store**
+
+**Guidance**　The US Small Business Administration suggests checking demand, location, alternatives and pricing. When a sales channel changes, check who pays and who places the next order. [US Small Business Administration](https://legacy.sba.gov/es/guia-de-negocios/planifique-su-empresa/investigacion-de-mercado-y-analisis-competitivo)
+
+**What this can tell us**　Sales share does not reveal profit. Local rules, payment timing and costs vary by channel.
+
+**Published account**　Kaminski started with an inspected home kitchen, bagging and labeling granola herself. She later rented commercial space. By the time of the profile, nearly 80% of her sales came through wholesale distribution. [SBA · Best Ever Granola](https://legacy.sba.gov/success-story/your-mark-get-set-bake-granola-business)
+
+> If a shop needed a refill next week, which part of the job would take longer than you could spare?
 
 **A question for readers.** Which free extra ended up taking nearly all your time?
 
@@ -559,15 +669,15 @@ Original topic “Sustainable independent work” · Suggested ages 30–45 · [
 
 **Another way forward.** Set a date to reassess. Apply for one related role to see what response you get.
 
-**[Evidence and experience · E28](../evidence.md#e28)　The job I accepted in autumn was gone by May**
+**[Evidence and experience · E28](../evidence.md#e28)　Five offers in autumn. Why start over in May?**
 
 **Longitudinal study**　Researchers linked Canadian university and employment records. Graduates entering a recession experienced an initial earnings loss that took roughly eight to ten years to fade on average. [NBER · Canadian graduates study](https://www.nber.org/papers/w12159)
 
 **What this can tell us**　The data cover Canada from 1982 to 1999. They cannot forecast an individual’s pay today or establish that delaying a job search is preferable.
 
-**Published account**　A student in China chose one of five offers during autumn recruitment. Near graduation the company cancelled the position. Campus recruiting was almost over, and many other openings required experience. She found herself between two hiring cycles. [Hualong.com · Graduate interview](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
+**Published account**　Two graduates in China studied chemistry. One chose from five offers and signed in November for a July start. In late May the job vanished. Campus hiring was nearly over. The other went back for a two-year software engineering degree after working and graduated with nearly ten offers. [Hualong.com · Graduate interview](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
 
-> What alternative had you kept open? Was it still there when you needed it?
+> When did you realize an option had disappeared? Did you find a way back?
 
 **A question for readers.** Which sign finally helped you decide to stay or go?
 
@@ -593,7 +703,15 @@ Original topic “An industry downturn” · Suggested ages 30–50 · [Plan my 
 
 **Another way forward.** Start a routine with an old friend or a community activity. A new title can wait.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E60](../evidence.md#e60)　Which responsibilities can stay with the person who covered?**
+
+**Guidance**　Atlassian’s transition plan helps a team record responsibilities and pass on working knowledge. Start with something people repeatedly ask you to explain. [Atlassian · Transition planning](https://www.atlassian.com/software/confluence/templates/transition-plan)
+
+**What this can tell us**　Temporary cover and a permanent departure have different access requirements. Use approved channels for accounts and confidential information.
+
+**Published account**　Before seven weeks away, a Buffer manager documented processes and recorded videos. On returning, the manager asked teammates what should change. A temporary contact for an outside agency kept the role. [Buffer · Seven weeks away](https://buffer.com/resources/time-off-after-hiring/)
+
+> If you were away next week, which partner would still know only your name?
 
 **A question for readers.** What small part of your old routine did you miss most?
 
@@ -759,7 +877,15 @@ Original topic “Work after automation” · Suggested ages 25–45 · [Plan my
 
 **Another way forward.** Reserve time offline again. For crises or medical concerns, encourage prompt help from qualified services.
 
-Editorial prompt. No source and account pair has been added here yet.
+**[Evidence and experience · E81](../evidence.md#e81)　Who listens to the listener after a shift?**
+
+**Guidance**　Samaritans asks volunteers to be honest about the support available. Experienced mentors join new volunteers on their first shifts to answer questions and offer feedback. [Samaritans · Listening volunteers](https://www.samaritans.org/support-us/volunteer/become-samaritans-listening-volunteer/)
+
+**What this can tell us**　The service provides training and a team. Independent creators need their own limits on hours, scope and referrals. Protect the privacy of anyone who confides in you.
+
+**Published account**　Laura debriefs with her shift leader after night shifts. After a difficult call she sometimes contacts the leader again later that day. Colleagues have reminded her that listening itself is part of the work. [Samaritans · Laura](https://www.samaritans.org/news/lauras-story-through-darkness-and-daylight-samaritans-volunteers-are-here-to-listen-247/)
+
+> Which support routes have you checked for situations beyond your role?
 
 **A question for readers.** What did you fear losing the first time you signed off on time? What actually happened?
 

@@ -20,6 +20,8 @@ pages=[p for p in root.rglob('*.md') if not {'.git','node_modules','dist','.venv
 anchors={}
 for p in pages:
     s=p.read_text(encoding='utf8')
+    if p.name in {'README.md','README.en.md'}:
+        assert r'\n' not in s, (p, 'Literal newline escape in Markdown')
     anchors[p]=set(re.findall(r'<a id="([^"]+)">',s))
     anchors[p].update(re.sub(r'[^\w\- ]','',t.lower()).strip().replace(' ','-') for t in re.findall(r'^#+ (.*)$',s,flags=re.M))
 links=0
@@ -164,18 +166,20 @@ for fname in ('engine.cjs','engine.en.cjs'):
     assert aliases and len(set(aliases))==len(aliases),'Duplicate search alias in '+fname
 pairs=load('evidence')
 covered=set(w for x in pairs for w in x['windows'])
-assert {s['window'] for s in S}<=covered
+assert {s['window'] for s in S}<=covered==valid and len(covered)==108
 assert len({x[key]['url'] for x in pairs for key in ('source','account')})==2*len(pairs)
 guides=sum(x['kind']=='guide' for x in pairs)
 notices=sum(x['kind']=='notice' for x in pairs)
-research=len(pairs)-guides-notices
-assert f'{len(pairs)} 组对照覆盖 {len(covered)} 个窗口，含 {research} 组研究、{guides} 组专业指引和 {notices} 组历史公告' in read('README.md')
-assert f'{len(pairs)} pairs across {len(covered)} of 108 topics**, with {research} research summaries, {guides} pieces of guidance' in read('README.en.md')
+laws=sum(x['kind']=='rule' for x in pairs)
+research=len(pairs)-guides-notices-laws
+contents=(len(pairs)+17)//18
+assert f'{len(pairs)} 组对照覆盖 {len(covered)} 个窗口，含 {research} 组研究、{guides} 组专业指引、{laws} 组法律法规和 {notices} 组历史公告' in read('README.md')
+assert f'{len(pairs)} pairs covering all {len(covered)} topics**, with {research} research summaries, {guides} guidance documents, {laws} laws or regulations' in read('README.en.md')
 assert len([x for x in pairs if x.get('rates')])==4
 for lang,prefix,suffix in [('zh','',''),('en','en/','-en')]:
     lib=read(prefix+'evidence.md')
     pdf=(root/f'downloads/LifeWindows-evidence{suffix}.pdf').read_bytes()
-    assert pdf.startswith(b'%PDF') and len(re.findall(rb'/Type\s*/Page\b',pdf))==len(pairs)+2 and b'/JavaScript' not in pdf
+    assert pdf.startswith(b'%PDF') and len(re.findall(rb'/Type\s*/Page\b',pdf))==len(pairs)+contents and b'/JavaScript' not in pdf
     cli=json.loads(read('skills/life-windows/assets/guide'+('.en' if lang=='en' else '')+'.json'))
     for path in (prefix+'index.html','downloads/LifeWindows'+suffix+'.html'):
         packed=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',read(path),re.S).group(1))
@@ -194,5 +198,5 @@ for lang,prefix,suffix in [('zh','',''),('en','en/','-en')]:
             assert x['id'].lower() in anchors[root/(prefix+'evidence.md')]
             for field in x[lang].values():assert field in lib and field in (book_en if lang=='en' else book)
             for field in ('source','account'):assert x[field]['url'] in lib
-print(f'{len(pairs)} pairs · {len(covered)} topics · {research} research, {guides} guidance, {notices} dated notices · {2*len(pairs)} source URLs')
-print(f'{len(pages)} Markdown files · {links} links · {doc_count} EPUB documents · {164+2*(len(pairs)+2)} print pages · {len(tsv)+len(cards)} study cards')
+print(f'{len(pairs)} pairs · {len(covered)} topics · {research} research, {guides} guidance, {laws} legal sources, {notices} dated notices · {2*len(pairs)} source URLs')
+print(f'{len(pages)} Markdown files · {links} links · {doc_count} EPUB documents · {164+2*(len(pairs)+contents)} print pages · {len(tsv)+len(cards)} study cards')

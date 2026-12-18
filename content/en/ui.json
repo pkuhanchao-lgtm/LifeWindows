@@ -1066,5 +1066,13 @@
   "国考": "civil-service",
   "研究组别的比例，不能预测个人结果。": "Study group rates cannot predict an individual outcome.",
   "组结果": "pair",
-  "打印对照册 PDF": "Print companion PDF"
+  "打印对照册 PDF": "Print companion PDF",
+  "有实证研究": "With studies or reviews",
+  "有法规或公告": "With laws or notices",
+  "一个人在入职前被解约，另一个人工作后又读了两年本科。": "One job vanished before the start date. Another graduate went back for a second degree.",
+  "法律法规": "Laws and regulations",
+  "研究、指引、法规与个人经历，各能说明什么？": "What can each kind of source tell you?",
+  "研究要看对象、指标和限制。专业指引提供做法。法规有适用地区，公告有具体批次，请核实当前原文。": "Check who was studied, which outcomes were measured and where the findings stop. Guidance offers practical steps. Check current laws in your area and dates for your application cycle.",
+  "试试校招、换牙、照护或 W004": "Try hiring, teeth, caregiving or W004",
+  "当时你怎么选的？": "What happened in your case?"
 }

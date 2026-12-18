@@ -269,14 +269,14 @@ function explore(){
   const F=filters
   return `${intro('原版索引　 /　 '+state.profile.age+' 岁视角'+(state.profile.done?'':' · 示例'),'查一个窗口','试试“辞职”“买房”“父母”或编号 W022。可叠加筛选。',link('home','调整年龄与处境'))}
     <div class="filters panel">${field('关键词','search',input('search','搜索标题、处境、关键字或编号',F.q,'type="search" maxlength="90"'))}
-    <div class="selects">${[['area','领域',[['','全部领域'],...areas]],['stage','年龄阶段',[['','全部阶段'],...phases.map((x,i)=>[i,x])]],['tag','现实处境',[['','所有处境'],...T.map(t=>[t.id,t.title])]],['time','起步时间',[['','不限用时'],[5,'5 分钟内'],[10,'10 分钟内'],[15,'15 分钟内']]],['focus','查看方式',[['','按匹配排序'],['id','按原版编号'],['target','我的目标'],['hard','难以撤回'],['proof','有依据和亲历'],['story','有三篇示范'],['star','已收藏']]]].map(([key,label,o])=>field(label,'f-'+key,select('f-'+key,o,F[key]))).join('')}</div></div>
+    <div class="selects">${[['area','领域',[['','全部领域'],...areas]],['stage','年龄阶段',[['','全部阶段'],...phases.map((x,i)=>[i,x])]],['tag','现实处境',[['','所有处境'],...T.map(t=>[t.id,t.title])]],['time','起步时间',[['','不限用时'],[5,'5 分钟内'],[10,'10 分钟内'],[15,'15 分钟内']]],['focus','查看方式',[['','按匹配排序'],['id','按原版编号'],['target','我的目标'],['hard','难以撤回'],['proof','有实证研究'],['rules','有法规或公告'],['story','有三篇示范'],['star','已收藏']]]].map(([key,label,o])=>field(label,'f-'+key,select('f-'+key,o,F[key]))).join('')}</div></div>
   <div id="matches">${matches()}</div>`
 }
 function matches(){
   const F=filters
   const all=rows().filter(({w,stage,mark})=>(!F.area||F.area===w.area)&&(!F.tag||w.tags.includes(F.tag))&&
     (F.stage===''||+F.stage===stage)&&(!F.time||w.minutes<=+F.time)&&E.termsMatch(w,F.q,T)&&
-    (F.focus==='target'?mark==='目标':F.focus==='hard'?w.weight>=80:F.focus==='proof'?forTopic(w.id).length>0:F.focus==='story'?S.some(s=>s.window===w.id):F.focus==='star'?state.bookmarks.includes(w.id):true))
+    (F.focus==='target'?mark==='目标':F.focus==='hard'?w.weight>=80:F.focus==='proof'?forTopic(w.id).some(c=>c.group==='research'):F.focus==='rules'?forTopic(w.id).some(c=>['dates','law'].includes(c.group)):F.focus==='story'?S.some(s=>s.window===w.id):F.focus==='star'?state.bookmarks.includes(w.id):true))
   if(F.focus==='id')all.sort((a,b)=>a.w.id.localeCompare(b.w.id))
   return `<div class="line section"><h2 aria-live="polite">${all.length} 个窗口</h2>${btn('clearF','重置筛选','','textlink')}</div>
   ${F.focus==='hard'?'<p class="fine">依原 App 主观不可逆度 80 分及以上筛选，与科学风险或个人概率无关。</p>':''}
@@ -411,16 +411,18 @@ function topicEvidence(w){
   </section>`
 }
 function pairIntro(){
-  const first=citations[0]
+  const first=citations.find(c=>c.id==='E28')||citations[0]
   return `<section class="pairCall"><div>
     ${sub(pairTitle+'　/　'+citations.length+' 组对照')}
     <h2>${link(pairRoute(first),h(first.title)+' '+ic('right',19),'under')}</h2>
-    <p>先看研究测了什么，再看一个家庭当时怎么选。</p>
+    <p>一个人在入职前被解约，另一个人工作后又读了两年本科。</p>
   </div><div class="flex">${link('W061','孩子换牙','btn small')}${link('W004','大学申请','btn small')}${link('evidence','浏览全部对照 '+ic('right',16),'textlink')}</div></section>`
 }
 function matchingPairs(){
   const q=pairQuery.q.trim().toLowerCase()
-  const matches=citations.filter(c=>(!pairQuery.group||c.group===pairQuery.group)&&(!q||
+  const leads=['E28','E20','E01','E06','E53','E27']
+  const list=[...leads.map(id=>citations.find(c=>c.id===id)).filter(Boolean),...citations.filter(c=>!leads.includes(c.id))]
+  const matches=list.filter(c=>(!pairQuery.group||c.group===pairQuery.group)&&(!q||
     [c.id,c.kind,c.title,c.finding,c.limit,c.story,c.ask,c.sourceName,c.caseName].some(t=>t.toLowerCase().includes(q))||
     c.windows.some(k=>E.termsMatch(win(k),q,T))))
   return `<div class="line section"><h2 aria-live="polite">${matches.length} ${matches.length===1?'组结果':'组对照'}</h2>
@@ -432,18 +434,18 @@ function matchingPairs(){
       </a>`).join('')||empty('没有符合全部条件的对照','试试其他词，或清除筛选。')}</div>`
 }
 function evidenceIndex(){
-  const choose=[['','全部类型'],['research','研究'],['guidance','专业指引'],['dates','特定批次公告']]
+  const choose=[['','全部类型'],['research','研究'],['guidance','专业指引'],['law','法律法规'],['dates','特定批次公告']]
   return `<div class="guidePairs">
     ${intro(citations.length+' 组对照　/　'+pairCount+' 个相关窗口',pairTitle,
       '年龄是一个提醒。先看研究回答了哪一个问题，再想想案例里的人和你有哪些不同。',link('explore','查全部窗口'))}
     <div class="flex">${out(`${WEB}downloads/LifeWindows-evidence${en?'-en':''}.pdf`,'打印对照册 PDF')}${link('stories','读同题投稿','textlink')}</div>
-    <details class="pairMethod"><summary>研究、指引与案例，分别能说明什么？</summary>
-      <p>研究要看对象、指标和限制。专业指引给出做法。公告只适用于相应地点和批次，请复查当期原文。</p>
+    <details class="pairMethod"><summary>研究、指引、法规与个人经历，各能说明什么？</summary>
+      <p>研究要看对象、指标和限制。专业指引提供做法。法规有适用地区，公告有具体批次，请核实当前原文。</p>
       <p>公开案例来自当事人自述、访谈或机构记录，部分由服务方发布。它们和虚构示范、读者投稿分别呈现。个人经历不代表普遍结果。</p>
       <p>涉及个人医疗、法律或财务判断，请咨询专业人士。纠错请引用公开链接，勿提交病历、儿童信息或私人日记。</p>
     </details>
     <div class="proofFilters">
-    ${field('搜问题或经历','pairSearch',input('pairSearch','试试整牙、第一份工作或 W004',pairQuery.q,'type="search" maxlength="80"'))}
+    ${field('搜问题或经历','pairSearch',input('pairSearch','试试校招、换牙、照护或 W004',pairQuery.q,'type="search" maxlength="80"'))}
     ${field('资料类型','pairKind',select('pairKind',choose.map(([k,n])=>[k,n+' · '+citations.filter(c=>!k||c.group===k).length]),pairQuery.group))}
     </div><div id="pairResults">${matchingPairs()}</div>
   </div>`
@@ -458,7 +460,11 @@ function evidenceItem(c){
       <p class="fine context">年龄区间只作提醒。案例按原文转述，个体经历无法证明因果。</p>
       ${pairBox(c,true)}
       <div class="backTopics">${c.windows.map(k=>link(k,k+' · '+h(win(k).title)+' '+ic('right',15),'textlink')).join('')}</div>
-      <div class="flex">${link('write/'+k+'/2','写下自己的选择','btn primary')}${link('stories/'+k,'读同题投稿','textlink')}</div>
+      <div class="choiceReply">
+       <strong>当时你怎么选的？</strong>
+       <div class="flex">${kinds.slice(0,3).map((name,i)=>link('write/'+k+'/'+i,ic('pen',15)+' '+name,'btn small')).join('')}
+         ${link('stories/'+k,'读同题投稿','textlink small')}</div>
+      </div>
       <p class="fine">公开投稿仅限成年人。请勿填写儿童资料、真实姓名或病历。</p>
     </article>
   </div>`

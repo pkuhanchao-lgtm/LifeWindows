@@ -12,11 +12,17 @@ You have until Friday to accept a transfer. You’ve wanted the job for two year
 
 ## [Evidence and real stories](en/evidence.md)
 
-**[Does a checkup mean braces right away?](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E01)** A parent can look this up without sharing a child’s age or medical history. See what the studies measured, then [meet a family who thought they had to wait until age 12](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E02).
+**She signed in November and was due to start in July. In May, the company called to cancel.**
 
-There are **36 pairs across 52 of 108 topics**, with 18 research summaries, 16 pieces of guidance and two past notices. Ages are prompts. Check the current rules for actual deadlines. Each account has its own source, separate from the 45 fictional examples and reader posts.
+A chemistry graduate in China chose one of five offers. By May, campus recruiting was nearly over, and most other jobs required experience. The same reporter interviewed another chemistry graduate who went back to school for two years after working. He finished his software engineering degree with nearly ten offers.
 
-[Browse all pairs](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence) · [Print the companion](downloads/LifeWindows-evidence-en.pdf) · [College applications](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W004) · [A job offer disappears in May](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E28) · [A call every week](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E30)
+[Compare the two paths and the research](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E28) · [Who could apply for a second degree?](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E53)
+
+What happened with your first job offer? [I missed it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W038/0) · [I went for it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W038/1) · [I’m still deciding](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W038/2)
+
+There are **82 pairs covering all 108 topics**, with 32 research summaries, 44 guidance documents, 4 laws or regulations and 2 notices for past application cycles. Age ranges are prompts. Check current rules for actual deadlines. A single account can relate to several decisions. Each has its own source, separate from the 45 fictional examples and reader posts.
+
+[Browse all pairs](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence) · [Print the companion](downloads/LifeWindows-evidence-en.pdf) · [College applications](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W004) · [A job offer disappears in May](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E28) · [A call every week](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E30) · [When to ask about teeth](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W061)
 
 ## Start with a decision
 

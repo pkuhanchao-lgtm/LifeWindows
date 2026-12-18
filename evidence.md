@@ -2,7 +2,7 @@
 
 [首页](README.md) · [English](en/evidence.md) · [按关键词筛选](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence)
 
-**36 组对照，涉及 108 个窗口中的 52 个。** 其中研究 18 组，专业指引 16 组，特定批次的公告 2 组。
+**82 组对照，覆盖全部 108 个窗口。** 其中研究 32 组、专业指引 44 组、法律法规 4 组、特定批次的公告 2 组。
 
 先看研究实际测量了什么、结论到哪里为止，再读有人在怎样的条件下作了选择。案例与研究取自不同来源。
 
@@ -43,7 +43,7 @@
 - [E25 · 两个人住进一套房，电费一人一半吗？](#e25)　专业指引
 - [E26 · 这次来电，我可以不接吗？](#e26)　访谈研究
 - [E27 · 没赶上这一届，下一条路怎么走？](#e27)　历史公告
-- [E28 · 秋招定下的岗位，五月底突然没了](#e28)　追踪研究
+- [E28 · 秋招拿到 5 份录用通知，为什么到五月又开始投简历？](#e28)　追踪研究
 - [E29 · 简历上那句“沟通能力强”，能换成哪件事？](#e29)　专业指引
 - [E30 · 固定每星期聊一回，真能让人不孤单吗？](#e30)　系统综述
 - [E31 · 换了升降桌，一天到底少坐了多久？](#e31)　系统综述
@@ -52,6 +52,52 @@
 - [E34 · 第一份工作，入职时默认勾选了什么？](#e34)　现场研究
 - [E35 · 交过材料，和办完了，是一回事吗？](#e35)　专业指引
 - [E36 · 大一开学，问谁第一句才不会觉得自己太外行？](#e36)　随机试验
+- [E37 · 洗头时掉了一把头发，医生会问什么？](#e37)　专业指引
+- [E38 · 去看别的病，可以先不谈体重吗？](#e38)　专业指引
+- [E39 · 肚子不舒服，到了诊室先说哪件事？](#e39)　专业指引
+- [E40 · 因为痘痘不想出门，也值得说给医生听吗？](#e40)　系统综述
+- [E41 · 为什么两个人同岁，医生给的筛查建议不同？](#e41)　专业指引
+- [E42 · 出院了，还有一份报告谁来追？](#e42)　专业指引
+- [E43 · 第一次去求助，得把那件事从头讲一遍吗？](#e43)　专业指引
+- [E44 · 把“膝盖不好”说成“弯下去穿袜子很难”](#e44)　系统综述
+- [E45 · 同一只鸟，你能用几种办法做出来？](#e45)　系统综述
+- [E46 · 先答应我，这次别突然点我的名](#e46)　系统综述
+- [E47 · 合上书再聊，才知道自己漏了哪句](#e47)　实验研究
+- [E48 · 一吵起来，身体先给了什么信号？](#e48)　实验研究
+- [E49 · 往后退两步，画里多了什么？](#e49)　专业指引
+- [E50 · 没人给反馈，可能只是没点那个按钮](#e50)　专业指引
+- [E51 · 下次办活动，谁还记得那十几步？](#e51)　专业指引
+- [E52 · 难得轻松了一天，才发现平时有多紧绷](#e52)　实验研究
+- [E53 · 本科毕业后，换专业还有哪条路？](#e53)　专业指引
+- [E54 · 两张行业趋势图，能直接放在一起比吗？](#e54)　专业指引
+- [E55 · 第一批订单能不能先放在周末做？](#e55)　追踪研究
+- [E56 · 当了负责人，还要替大家安排每一步吗？](#e56)　现场研究
+- [E57 · 自己卖十袋，和让商店进十袋货](#e57)　专业指引
+- [E58 · 晋升会上，哪件事能由别人替你讲清？](#e58)　专业指引
+- [E59 · 小单次次结清，换成大单还照老规矩吗？](#e59)　专业指引
+- [E60 · 休假七周，回来后哪些事不用再接手？](#e60)　专业指引
+- [E61 · 等到明天，还想买这双鞋吗？](#e61)　专业指引
+- [E62 · 亲人拎着垃圾袋来帮忙，为什么更难受了？](#e62)　专业指引
+- [E63 · 房租每月到账，房东能消失一个月吗？](#e63)　专业指引
+- [E64 · 发薪日和交账单那天，总差几天](#e64)　专业指引
+- [E65 · 攒够首付的那天，还一定要买吗？](#e65)　专业指引
+- [E66 · 朋友借的钱，银行为什么找我还？](#e66)　法律法规
+- [E67 · 收入明细上，怎么有一家没去过的公司？](#e67)　专业指引
+- [E68 · 只想用一次滤镜，怎么付了一整年？](#e68)　法律法规
+- [E69 · 一张手机卡停掉以前，先想想它连着什么](#e69)　专业指引
+- [E70 · 陪护的时间和住院的账，哪一项先摊开说？](#e70)　法律法规
+- [E71 · 人在外地住院，出院前能先核对什么？](#e71)　专业指引
+- [E72 · 奶奶送完孩子，还赶得上楼下的舞蹈课吗？](#e72)　法律法规
+- [E73 · 两个孩子都要接，省下的通勤时间够不够？](#e73)　调查研究
+- [E74 · 第一个孩子搬走，还是最后一个孩子搬走？](#e74)　追踪研究
+- [E75 · 分开后的第一张账单，谁还在付？](#e75)　专业指引
+- [E76 · 年龄差了几十岁，第一次打电话聊什么？](#e76)　现场研究
+- [E77 · 平时照顾人的那位，突然出不了门怎么办？](#e77)　专业指引
+- [E78 · 如果今晚要住院，家里的狗谁来接？](#e78)　专业指引
+- [E79 · 前两次能跟着搬，第三次呢？](#e79)　追踪研究
+- [E80 · “我没想好”和“我不想要”，听起来一样吗？](#e80)　调查研究
+- [E81 · 听完别人的难处，自己下班后找谁说？](#e81)　专业指引
+- [E82 · 少写三个零，谁能看见更正？](#e82)　专业指引
 
 ---
 
@@ -69,7 +115,7 @@
 
 > 如果是你小时候，会希望大人先听你说哪一种不舒服？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E01) · [English](en/evidence.md#e01) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W061/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E01) · [English](en/evidence.md#e01) · [回目录](#index)
 
 ---
 
@@ -87,7 +133,7 @@
 
 > 如果医生说先观察，你最想问清哪个变化需要提前回来？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E02) · [English](en/evidence.md#e02) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W061/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E02) · [English](en/evidence.md#e02) · [回目录](#index)
 
 ---
 
@@ -105,7 +151,7 @@
 
 > 如果当年有过类似的经历，谁先发现了？最难解决的又是哪一步？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E03) · [English](en/evidence.md#e03) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W062/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E03) · [English](en/evidence.md#e03) · [回目录](#index)
 
 ---
 
@@ -123,7 +169,7 @@
 
 > 你第一次发现喜欢一件事和愿意天天做它有差别，是什么时候？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E04) · [English](en/evidence.md#e04) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W004/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E04) · [English](en/evidence.md#e04) · [回目录](#index)
 
 ---
 
@@ -141,7 +187,7 @@
 
 > 你是被哪张表卡住的？当时最希望有人坐在旁边帮你看哪一格？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E05) · [English](en/evidence.md#e05) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W004/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E05) · [English](en/evidence.md#e05) · [回目录](#index)
 
 ---
 
@@ -159,7 +205,7 @@
 
 > 你查到过哪条资格要求，让你改变了报或不报的决定？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E06) · [English](en/evidence.md#e06) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W100/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E06) · [English](en/evidence.md#e06) · [回目录](#index)
 
 ---
 
@@ -177,7 +223,7 @@
 
 > 你上岗后才知道，最耗时间的工作其实是什么？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E07) · [English](en/evidence.md#e07) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W022/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E07) · [English](en/evidence.md#e07) · [回目录](#index)
 
 ---
 
@@ -195,7 +241,7 @@
 
 > 隔了一段时间再出发，你保留了哪项老本事，又放下了哪个旧目标？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E08) · [English](en/evidence.md#e08) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W028/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E08) · [English](en/evidence.md#e08) · [回目录](#index)
 
 ---
 
@@ -213,7 +259,7 @@
 
 > 你在哪份工作里发现，多走过的这几年恰好派上了用场？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E09) · [English](en/evidence.md#e09) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W101/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E09) · [English](en/evidence.md#e09) · [回目录](#index)
 
 ---
 
@@ -231,7 +277,7 @@
 
 > 你试过交给 AI 的哪一步，算上返工以后还划算？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E10) · [English](en/evidence.md#e10) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W003/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E10) · [English](en/evidence.md#e10) · [回目录](#index)
 
 ---
 
@@ -249,7 +295,7 @@
 
 > 哪次跟用户见面以后，你把原计划中的一件事删了？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E11) · [English](en/evidence.md#e11) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W032/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E11) · [English](en/evidence.md#e11) · [回目录](#index)
 
 ---
 
@@ -267,7 +313,7 @@
 
 > 回想上一次手头突然紧了，哪笔钱能让你少做一个艰难的选择？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E12) · [English](en/evidence.md#e12) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W041/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E12) · [English](en/evidence.md#e12) · [回目录](#index)
 
 ---
 
@@ -285,7 +331,7 @@
 
 > 你愿意为一天里哪一段能和家人一起过的时间，换个住处？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E13) · [English](en/evidence.md#e13) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W043/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E13) · [English](en/evidence.md#e13) · [回目录](#index)
 
 ---
 
@@ -303,7 +349,7 @@
 
 > 如果家里人接到这种电话，最方便独立核实的号码放在哪儿？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E14) · [English](en/evidence.md#e14) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W056/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E14) · [English](en/evidence.md#e14) · [回目录](#index)
 
 ---
 
@@ -321,7 +367,7 @@
 
 > 如果要把“我最近好累”说具体，你会讲哪件小事？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E15) · [English](en/evidence.md#e15) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W064/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E15) · [English](en/evidence.md#e15) · [回目录](#index)
 
 ---
 
@@ -339,7 +385,7 @@
 
 > 有哪种工作上的小调整，会让你更容易开口说出自己的需要？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E16) · [English](en/evidence.md#e16) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W068/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E16) · [English](en/evidence.md#e16) · [回目录](#index)
 
 ---
 
@@ -357,7 +403,7 @@
 
 > 你最想保留下来的日常能力，是能去哪儿，做哪件事？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E17) · [English](en/evidence.md#e17) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W070/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E17) · [English](en/evidence.md#e17) · [回目录](#index)
 
 ---
 
@@ -375,7 +421,7 @@
 
 > 你曾经以为哪个声音是它自己消失了？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E18) · [English](en/evidence.md#e18) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W079/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E18) · [English](en/evidence.md#e18) · [回目录](#index)
 
 ---
 
@@ -393,7 +439,7 @@
 
 > 小时候大人说过哪句话，让你觉得还可以再讲一点？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E19) · [English](en/evidence.md#e19) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W084/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E19) · [English](en/evidence.md#e19) · [回目录](#index)
 
 ---
 
@@ -411,7 +457,7 @@
 
 > 哪件旧东西一拿出来，家里人就会讲起同一段往事？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E20) · [English](en/evidence.md#e20) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E20) · [English](en/evidence.md#e20) · [回目录](#index)
 
 ---
 
@@ -429,7 +475,7 @@
 
 > 如果只能先聊五分钟，你希望家人先明白哪件对你重要的事？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E21) · [English](en/evidence.md#e21) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W087/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E21) · [English](en/evidence.md#e21) · [回目录](#index)
 
 ---
 
@@ -447,7 +493,7 @@
 
 > 如果下周三不用上班，你想留给自己什么，又想约谁见一面？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E22) · [English](en/evidence.md#e22) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W040/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E22) · [English](en/evidence.md#e22) · [回目录](#index)
 
 ---
 
@@ -465,7 +511,7 @@
 
 > 工作刚有变动的时候，哪项你原来不知道的帮助最有用？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E23) · [English](en/evidence.md#e23) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W036/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E23) · [English](en/evidence.md#e23) · [回目录](#index)
 
 ---
 
@@ -483,7 +529,7 @@
 
 > 当一件很想做的事没有确定的日期，你还愿意为自己保留哪项计划？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E24) · [English](en/evidence.md#e24) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W066/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E24) · [English](en/evidence.md#e24) · [回目录](#index)
 
 ---
 
@@ -501,7 +547,7 @@
 
 > 哪一笔小钱，最能看出两个人对“公平”的理解不一样？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E25) · [English](en/evidence.md#e25) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W082/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E25) · [English](en/evidence.md#e25) · [回目录](#index)
 
 ---
 
@@ -519,7 +565,7 @@
 
 > 在一段让你为难的关系里，你想把下一次接触的主动权留给谁？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E26) · [English](en/evidence.md#e26) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W086/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E26) · [English](en/evidence.md#e26) · [回目录](#index)
 
 ---
 
@@ -537,13 +583,13 @@
 
 > 如果今年去不了，哪门课或哪项资格能替下一次留住机会？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E27) · [English](en/evidence.md#e27) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W004/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E27) · [English](en/evidence.md#e27) · [回目录](#index)
 
 ---
 
 <a id="e28"></a>
 
-## E28　秋招定下的岗位，五月底突然没了
+## E28　秋招拿到 5 份录用通知，为什么到五月又开始投简历？
 
 [W038 行业低谷，还要等多久](https://pkuhanchao-lgtm.github.io/LifeWindows/#W038) · [W014 给选择留一条退路](https://pkuhanchao-lgtm.github.io/LifeWindows/#W014)
 
@@ -551,11 +597,11 @@
 
 **适用边界**　数据来自加拿大 1982 至 1999 年间的记录。不能给今天某个毕业生预报收入，也无法据此断言多等一年再就业更好。
 
-**公开案例**　国内一名毕业生秋招时从五份录用意向中选了一份。临近毕业，公司通知岗位取消。她重新打开招聘网站时，校招已接近尾声，很多社招岗位又要求有经验。她一下子夹在了两种招聘之间。 [华龙网 · 毕业生采访](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
+**公开案例**　同一篇采访里，两个人都学过化学。一个姑娘从 5 份录用通知里选了一份，11 月签约，约好 7 月上班。5 月下旬岗位取消。校招快结束了，很多社招岗位又要经验。另一个人已经工作，后来回校读了两年软件工程，第二次毕业拿到近 10 份录用通知。 [华龙网 · 毕业生采访](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
 
-> 那年你给自己留了哪条退路？真到要用的时候，它还在吗？
+> 你在哪一天发现，自己少了一个选择？后来有没有把它找回来？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E28) · [English](en/evidence.md#e28) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W038/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E28) · [English](en/evidence.md#e28) · [回目录](#index)
 
 ---
 
@@ -573,7 +619,7 @@
 
 > 你改过的哪句话，让别人终于明白你在上一份工作里做了什么？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E29) · [English](en/evidence.md#e29) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W024/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E29) · [English](en/evidence.md#e29) · [回目录](#index)
 
 ---
 
@@ -591,7 +637,7 @@
 
 > 如果只约一个人下周再聊，你想接着上次的哪句话说？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E30) · [English](en/evidence.md#e30) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W083/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E30) · [English](en/evidence.md#e30) · [回目录](#index)
 
 ---
 
@@ -609,7 +655,7 @@
 
 > 你真正能换个姿势的机会，藏在一天里的哪个固定动作里？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E31) · [English](en/evidence.md#e31) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W065/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E31) · [English](en/evidence.md#e31) · [回目录](#index)
 
 ---
 
@@ -627,7 +673,7 @@
 
 > 如果要向医生复述那次测量，你记得时间、当时的身体感受和后续安排吗？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E32) · [English](en/evidence.md#e32) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W067/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E32) · [English](en/evidence.md#e32) · [回目录](#index)
 
 ---
 
@@ -645,7 +691,7 @@
 
 > 你关掉过哪个提醒，后来又特意把它打开了？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E33) · [English](en/evidence.md#e33) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W104/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E33) · [English](en/evidence.md#e33) · [回目录](#index)
 
 ---
 
@@ -663,7 +709,7 @@
 
 > 你入职时直接跳过的哪一页，其实值得找人一起算一遍？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E34) · [English](en/evidence.md#e34) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W045/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E34) · [English](en/evidence.md#e34) · [回目录](#index)
 
 ---
 
@@ -681,7 +727,7 @@
 
 > 你手里的哪张回执，能证明对方已经收到，而你还在等结果？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E35) · [English](en/evidence.md#e35) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W054/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E35) · [English](en/evidence.md#e35) · [回目录](#index)
 
 ---
 
@@ -699,4 +745,832 @@
 
 > 如果只能请一个比你早走两年的人看一件东西，你想拿什么给对方看？
 
-核对日期 2026-12-18 · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E36) · [English](en/evidence.md#e36) · [回目录](#index)
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W033/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E36) · [English](en/evidence.md#e36) · [回目录](#index)
+
+---
+
+<a id="e37"></a>
+
+## E37　洗头时掉了一把头发，医生会问什么？
+
+[W063 头发变化让人焦虑时](https://pkuhanchao-lgtm.github.io/LifeWindows/#W063)
+
+**专业指引**　美国皮肤科学会介绍，皮肤科医生会问脱发出现了多久、变化快不快，并检查头皮等部位。同一个人可能同时有几种原因。 [美国皮肤科学会](https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat)
+
+**适用边界**　单次掉发的数量和年龄都不足以判断原因。变化突然或令人担心时，可以直接就医，无需先攒够照片。
+
+**公开案例**　Tanya 在上班时摸到后脑有一小块头发没了。当晚洗头又掉了好几把。她先在网上查，后来才由皮肤科医生确认是斑秃。 [Alopecia UK · Tanya 自述](https://www.alopecia.org.uk/blog/tanya-tells-us-about-her-experience-with-alopecia)
+
+> 你还记得最早察觉变化的那一天，手边在做什么吗？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W063/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E37) · [English](en/evidence.md#e37) · [回目录](#index)
+
+---
+
+<a id="e38"></a>
+
+## E38　去看别的病，可以先不谈体重吗？
+
+[W069 别让体重秤替你做决定](https://pkuhanchao-lgtm.github.io/LifeWindows/#W069)
+
+**专业指引**　英国 NICE 建议医护人员每次讨论体重问题或测量前都先征得本人同意，注意谈话方式，避免评判。 [英国 NICE · NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity)
+
+**适用边界**　这是关于如何开展对话的建议。是否需要测量、评估哪些风险，需要结合本次就诊目的来谈。
+
+**公开案例**　Georgia 说自己一直知道体重不能定义她，难受的是别人的眼光。她在互助组织遇到有相似经历的人，终于觉得自己不再那么孤单。 [Obesity UK · Georgia 自述](https://obesityuk.org.uk/about-us/patient-advocates/georgia-finch/)
+
+> 除了秤上的数字，你希望这次就诊能帮你改善哪件日常小事？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W069/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E38) · [English](en/evidence.md#e38) · [回目录](#index)
+
+---
+
+<a id="e39"></a>
+
+## E39　肚子不舒服，到了诊室先说哪件事？
+
+[W071 肠胃不舒服，先整理线索](https://pkuhanchao-lgtm.github.io/LifeWindows/#W071)
+
+**专业指引**　英国 NHS 指出，炎症性肠病和肠易激综合征有些症状相似。便中出现血或黏液等情况应就医，大量出血或出现大血块需立即急诊。 [英国 NHS · 炎症性肠病](https://www.nhs.uk/conditions/inflammatory-bowel-disease/)
+
+**适用边界**　这里的记录只为方便回忆。症状相似无法确定病因。不要为了记满几天而推迟求医。
+
+**公开案例**　Jenny 十几岁时就发现便血，跑厕所的次数越来越多，生活受到影响。她回忆最初得到过别的解释，后来才确诊溃疡性结肠炎。 [Jenny · 本人自述](https://www.crohnsandcolitis.org.uk/news-stories/blog-posts/jennys-story)
+
+> 哪一个变化最影响你的生活，却最容易在诊室里漏掉？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W071/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E39) · [English](en/evidence.md#e39) · [回目录](#index)
+
+---
+
+<a id="e40"></a>
+
+## E40　因为痘痘不想出门，也值得说给医生听吗？
+
+[W073 皮肤变化和外貌压力](https://pkuhanchao-lgtm.github.io/LifeWindows/#W073)
+
+**系统综述**　一项汇总 42 项研究的分析发现，痤疮与抑郁、焦虑有统计关联。不同年龄、地区和研究环境下，关联强度有差异。 [Samuels 等 · JAAD 2020](https://pubmed.ncbi.nlm.nih.gov/32088269/)
+
+**适用边界**　相关性不能证明谁导致谁，更不能据此推断某个人的心理状态。生活受到怎样的影响，值得单独说出来。
+
+**公开案例**　Giorgia 说她好几次因为皮肤状况没接到模特工作。她仍然想站上台，于是报名参加当地的一场比赛，后来拿了奖。 [英国皮肤基金会 · Giorgia](https://www.britishskinfoundation.org.uk/resources/read-beauty-pageant-winner-giorgias-story-of-her-struggle-with-acne)
+
+> 如果能先解决一种困扰，你最希望重新自在地做什么？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W073/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E40) · [English](en/evidence.md#e40) · [回目录](#index)
+
+---
+
+<a id="e41"></a>
+
+## E41　为什么两个人同岁，医生给的筛查建议不同？
+
+[W075 关注骨骼健康，先核对需要](https://pkuhanchao-lgtm.github.io/LifeWindows/#W075)
+
+**专业指引**　美国预防服务工作组建议，65 岁及以上女性接受骨质疏松筛查。未满 65 岁的绝经后女性，若有风险因素，先评估骨折风险，风险增高时也建议筛查。 [美国预防服务工作组 · 2025](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening)
+
+**适用边界**　这是美国针对未确诊且无脆性骨折史等人群的预防建议。已有骨折等情况要单独评估。男性常规筛查的证据尚不足。
+
+**公开案例**　接近 70 岁的 Daphne 一直很活跃。做完骨密度检查，听到陌生的评分和骨折风险，她那一晚完全没睡着。她后来记得最清楚的是当时如何得知结果。 [英国皇家骨质疏松学会 · Daphne](https://theros.org.uk/blog/my-diagnosis-left-me-stunned-daphnes-story/)
+
+> 下次拿到报告，哪个数字你想请医生用一件日常活动解释？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W075/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E41) · [English](en/evidence.md#e41) · [回目录](#index)
+
+---
+
+<a id="e42"></a>
+
+## E42　出院了，还有一份报告谁来追？
+
+[W077 长期复诊，怎样不断档](https://pkuhanchao-lgtm.github.io/LifeWindows/#W077)
+
+**专业指引**　美国医疗研究与质量局的随访工具把下一次联系的时间、方式以及谁需要跟进，列入医疗团队安排。离开前可以问清还有哪些结果没回来。 [美国医疗研究与质量局 · 工具 6](https://www.ahrq.gov/health-literacy/improve/precautions/tool6.html)
+
+**适用边界**　各机构的通知做法不同。没有收到电话，不能据此判断结果正常。医疗团队仍有责任跟进。
+
+**公开案例**　一位患者出院后，有项检验需要重做。患者和接手的医生都不知道还在等结果。半年后，住院医生整理桌面时翻出原报告，才发现这件事被漏掉了。 [AHRQ PSNet · 失访复盘](https://psnet.ahrq.gov/web-mm/lost-black-hole)
+
+> 如果约好的日期过去还没消息，你知道向哪一个部门查吗？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W077/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E42) · [English](en/evidence.md#e42) · [回目录](#index)
+
+---
+
+<a id="e43"></a>
+
+## E43　第一次去求助，得把那件事从头讲一遍吗？
+
+[W078 一段旧经历还在影响今天](https://pkuhanchao-lgtm.github.io/LifeWindows/#W078)
+
+**专业指引**　美国国家创伤后应激障碍中心介绍，在一种聚焦当下的治疗中，来访者第一次见面时可以选择是否谈起那段经历，重点可以放在眼前的困难上。 [美国退役军人事务部 · PCT](https://www.ptsd.va.gov/understand_tx/present_centered_therapy.asp)
+
+**适用边界**　这是特定疗法的安排。不同服务的流程可能不同，可以先问保密范围和暂停方式。不能凭一段回忆给自己下诊断。
+
+**公开案例**　在一段只有 19 秒的访谈里，退役军人 Ron Whitcomb 谈的是承认自己需要帮助有多难。他把这一步看作自己做过的最勇敢的事。 [AboutFace · Ron Whitcomb](https://ptsd.va.gov/apps/AboutFace/whats-next-step/)
+
+> 不必写下经过。第一次联系时，你想先确认哪件事？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W078/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E43) · [English](en/evidence.md#e43) · [回目录](#index)
+
+---
+
+<a id="e44"></a>
+
+## E44　把“膝盖不好”说成“弯下去穿袜子很难”
+
+[W080 关节不舒服，还能做喜欢的事吗](https://pkuhanchao-lgtm.github.io/LifeWindows/#W080)
+
+**系统综述**　一份有关膝骨关节炎的综述纳入 139 项试验。与不治疗、常规照护或少量教育相比，陆上运动组在结束时的身体功能平均好约 12.5 分，量表满分 100 分。 [Cochrane · CD004376](https://www.cochrane.org/evidence/CD004376_exercise-effective-therapy-treat-knee-osteoarthritis)
+
+**适用边界**　这是其中一组比较的平均值，改善对个人是否明显仍有不确定性。新出现的关节疼痛要另行判断，具体活动安排需因人而异。
+
+**公开案例**　Jeff 说膝盖痛到连穿袜子、系鞋带都很难，楼梯要一级一级挪。他后来又能出门走路、打高尔夫。他的个人经历还包括其他处理方式。 [Arthritis UK · Jeff](https://www.arthritis-uk.org/information-and-support/arthritis-stories/jeffs-story-how-a-tens-machine-helped-him-manage-knee-osteoarthritis/)
+
+> 你最想保留的那件事里，到底是哪个动作先难了起来？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W080/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E44) · [English](en/evidence.md#e44) · [回目录](#index)
+
+---
+
+<a id="e45"></a>
+
+## E45　同一只鸟，你能用几种办法做出来？
+
+[W001 把一门手艺练到能交付](https://pkuhanchao-lgtm.github.io/LifeWindows/#W001)
+
+**系统综述**　一项跨领域的荟萃分析发现，刻意练习与表现之间的关系因领域而异。比如，练习可以解释音乐表现差异的约 21%，运动表现差异的约 18%。 [Macnamara 等 · 2014](https://pubmed.ncbi.nlm.nih.gov/24986855/)
+
+**适用边界**　这些比例描述群体内的差异，不能换算成个人该练几小时，更不能推出开始学手艺的年龄上限。
+
+**公开案例**　伦敦 V&A 博物馆想让观众看懂银器制作，请年轻匠人围绕同一个鹧鸪图案展示三种工艺。成品上常混在一起的手法，这次被拆成了三部短片。 [英国 V&A 博物馆 · 银器工艺](https://www.vam.ac.uk/blog/museum-life/connecting-with-historic-silver-through-modern-making)
+
+> 如果第一件交给别人看的作品只练一种手法，你会挑哪一种？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W001/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E45) · [English](en/evidence.md#e45) · [回目录](#index)
+
+---
+
+<a id="e46"></a>
+
+## E46　先答应我，这次别突然点我的名
+
+[W002 第一次在众人面前发言](https://pkuhanchao-lgtm.github.io/LifeWindows/#W002)
+
+**系统综述**　一份纳入 30 项随机试验、共 1,355 人的综述发现，针对公众讲话恐惧的心理干预总体有帮助，研究中也有借助技术开展的干预。 [Ebrahimi 等 · 2019](https://pubmed.ncbi.nlm.nih.gov/30930813/)
+
+**适用边界**　综述评估的是成套干预。一次上台或一条录音练习的效果不能由此推定。
+
+**公开案例**　Lark 第一次旁听就被临时点名，要谈一个她根本不认识的人。她回家觉得自己搞砸了。多年后有人再邀她去，先答应不点她的名。她去了，后来还加入了演讲俱乐部。 [Toastmasters · Lark Doley 访谈](https://www.toastmasters.org/magazine/magazine-issues/2018/sep2018/16-interview)
+
+> 如果第一次可以自己选，先听一场、照稿读一段，还是请熟人陪练？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W002/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E46) · [English](en/evidence.md#e46) · [回目录](#index)
+
+---
+
+<a id="e47"></a>
+
+## E47　合上书再聊，才知道自己漏了哪句
+
+[W005 重新读完一本书](https://pkuhanchao-lgtm.github.io/LifeWindows/#W005) · [W016 听见圈子外的声音](https://pkuhanchao-lgtm.github.io/LifeWindows/#W016)
+
+**实验研究**　两项实验让学生读短文，然后重读或试着凭记忆复述。五分钟后测验，重读组表现较好。隔两天或一周再测，先前练过回忆的组记得更多。 [Roediger 与 Karpicke · 2006](https://pubmed.ncbi.nlm.nih.gov/16507066/)
+
+**适用边界**　短文记忆实验衡量的是记住了什么。它不能说明读书会一定让人坚持阅读，也不能决定怎样解读一本书。
+
+**公开案例**　英国一个监狱读书项目的参与者说，大家读同一本书，自己漏掉的地方别人会提起来。另一位读者最珍惜的是，读完一本以后有人愿意坐下来谈它。 [英国国家读写信托 · 读者反馈](https://cdn.literacytrust.org.uk/media/documents/2015_07_07_free_research_-_books_unlocked_2014-15_Nd7XMwf.pdf)
+
+> 你上次和别人读出完全不同意思的，是哪一段？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W005/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E47) · [English](en/evidence.md#e47) · [回目录](#index)
+
+---
+
+<a id="e48"></a>
+
+## E48　一吵起来，身体先给了什么信号？
+
+[W007 给冲突留一段缓冲](https://pkuhanchao-lgtm.github.io/LifeWindows/#W007)
+
+**实验研究**　研究者请 81 对伴侣参加游戏，双方可以选择发给对方的刺耳声音有多响。强制短暂停顿，包括只停五秒，减少了相互加码的行为。 [圣安德鲁斯大学 · 伴侣实验](https://news.st-andrews.ac.uk/archive/cheaper-than-couples-counselling-take-a-five-second-break)
+
+**适用边界**　这是低强度冲突的实验任务。五秒并非日常争执的统一规则。遇到威胁或暴力时，优先离开危险并寻求安全支持。
+
+**公开案例**　伴侣咨询师 Zach Brittle 描述自己的信号很具体，争执激烈时，后背会开始出汗。他建议事先商量暂停办法，也约好什么时候回来接着谈。 [Gottman Institute · Zach 自述](https://www.gottman.com/blog/manage-conflict-part-4/)
+
+> 在一场安全的谈话里，你希望怎么开口说自己得先缓一缓？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W007/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E48) · [English](en/evidence.md#e48) · [回目录](#index)
+
+---
+
+<a id="e49"></a>
+
+## E49　往后退两步，画里多了什么？
+
+[W008 训练自己的眼光](https://pkuhanchao-lgtm.github.io/LifeWindows/#W008)
+
+**专业指引**　美国国家美术馆用欧姬芙画的花引导观众先看一会儿，找出最先注意到的地方。她曾围绕这种花画过六幅作品，取景越来越近。 [美国国家美术馆 · 观看练习](https://www.nga.gov/educational-resources/jack-in-pulpit-georgia-okeeffe)
+
+**适用边界**　这是博物馆提供的一种观察练习。它无法给审美打分，也没有规定什么时候学才有效。
+
+**公开案例**　一位观众回忆，小时候在大都会艺术博物馆被莫奈的《菊花》留住。走近看是一笔一笔的颜料，退后才看到亮桌面上的一瓶花。来回试了好几次，后来真的成了画家。 [大都会艺术博物馆 · 观众来信](https://www.metmuseum.org/perspectives/met-stories-connection)
+
+> 你愿意带另一个人走近哪张图，指给他看哪一笔？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W008/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E49) · [English](en/evidence.md#e49) · [回目录](#index)
+
+---
+
+<a id="e50"></a>
+
+## E50　没人给反馈，可能只是没点那个按钮
+
+[W011 先承受一次小拒绝](https://pkuhanchao-lgtm.github.io/LifeWindows/#W011) · [W026 第一次把作品放到网上](https://pkuhanchao-lgtm.github.io/LifeWindows/#W026)
+
+**专业指引**　英国政府服务手册建议，让试用者完成一个具体任务，观察他们怎样做、卡在哪里。问题可以从“你刚才以为点了会发生什么”开始。 [英国政府服务手册 · 可用性测试](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)
+
+**适用边界**　观察能暴露问题，单个试用者无法代表所有人。下面四个版本先后上线，用户构成和时间也可能影响结果。
+
+**公开案例**　英国驾考预约团队试了四种按钮文字。写着“给反馈”时，10% 的人点到下一页。写着“完成”时，其中一个版本有 65% 的人点过去。这是点击率，还没算谁真正填了问卷。 [英国驾考预约服务 · 实测记录](https://insidegovuk.blog.gov.uk/2014/04/23/book-a-practical-driving-test-how-changing-the-wording-on-one-button-increased-clickthroughs-by-600/)
+
+> 第一次公开作品后，如果只能旁观一个人用两分钟，你最想看哪一步？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W011/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E50) · [English](en/evidence.md#e50) · [回目录](#index)
+
+---
+
+<a id="e51"></a>
+
+## E51　下次办活动，谁还记得那十几步？
+
+[W013 让一次劳动可以复用](https://pkuhanchao-lgtm.github.io/LifeWindows/#W013) · [W023 分清谁能拍板，谁要交付](https://pkuhanchao-lgtm.github.io/LifeWindows/#W023)
+
+**专业指引**　GitHub 的协作指南说明，问题和变更请求可以各设模板，让提交者知道要提供哪些信息。可以先把一次交付拆成下次还会问到的几项。 [GitHub Docs · 模板](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates)
+
+**适用边界**　这是协作工具的使用方式。谁能批准变更、谁负责交付，需要团队自行约定，模板里也不应留下客户私密资料。
+
+**公开案例**　GitHub 亚太区活动团队担心贴错链接或写错活动名，给线上讲座和线下活动分别建了表。流程变动时，由一人说明改动，另一人检查，决定也有了可以回看的记录。 [GitHub 亚太区活动团队 · 复盘](https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/)
+
+> 如果你下周休假，谁能接过这张空表，又由谁确认最后一版？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W013/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E51) · [English](en/evidence.md#e51) · [回目录](#index)
+
+---
+
+<a id="e52"></a>
+
+## E52　难得轻松了一天，才发现平时有多紧绷
+
+[W019 在忙乱里听见自己的需求](https://pkuhanchao-lgtm.github.io/LifeWindows/#W019)
+
+**实验研究**　一项脑成像实验让参与者观看带有负面情绪的图片。给情绪命名时，与其他编码任务相比，研究者观察到杏仁核反应减弱。 [Lieberman 等 · 2007](https://pubmed.ncbi.nlm.nih.gov/17576282/)
+
+**适用边界**　实验测的是特定任务中的脑活动。它无法证明写下一个词就能缓解长期压力，或说明一个人是否需要治疗。
+
+**公开案例**　Jessica 为英国公益组织 Mind 写过一篇关于压力的文章。她说，写那篇文章时还没意识到自己一直处于压力中。偶尔有一天放松下来，她才注意到平常心跳快、思绪停不住。 [Mind · Jessica 自述](https://www.mind.org.uk/information-support/your-stories/supervising-my-stress/)
+
+> 最近有没有一个特别轻松的片刻，让你看清自己平时在扛什么？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W019/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E52) · [English](en/evidence.md#e52) · [回目录](#index)
+
+---
+
+<a id="e53"></a>
+
+## E53　本科毕业后，换专业还有哪条路？
+
+[W017 把两段经历接起来](https://pkuhanchao-lgtm.github.io/LifeWindows/#W017) · [W022 想转行，先试一件真活](https://pkuhanchao-lgtm.github.io/LifeWindows/#W022)
+
+**专业指引**　中国教育部 2020 年的政策解读介绍了第二学士学位的主要招生对象，包括符合条件的当年本科毕业生，以及近三年毕业并获学士学位、当时未就业的部分往届生。 [教育部 · 2020 年答记者问](https://www.moe.gov.cn/jyb_xwfb/s271/202005/t20200529_460330.html)
+
+**适用边界**　这是当时的政策说明。具体开放哪些专业、工作经历是否影响申请、何时截止，要向当年招生院校核实。再读两年也有生活和收入成本。
+
+**公开案例**　在一次校友分享会上，两位毕业生介绍了自己分别进入税收学和经济学专业的经历。一位讲为什么选第二个专业，另一位把两年的课程和备考内容拆开给学弟学妹看。 [浙江财经大学东方学院 · 校友分享](https://jrjm.zufedfc.edu.cn/info/1077/6701.htm)
+
+> 你想换的那份工作，究竟缺一个学位，还是缺一段做过这件事的经历？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W017/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E53) · [English](en/evidence.md#e53) · [回目录](#index)
+
+---
+
+<a id="e54"></a>
+
+## E54　两张行业趋势图，能直接放在一起比吗？
+
+[W020 看清行业里反复出现的事](https://pkuhanchao-lgtm.github.io/LifeWindows/#W020)
+
+**专业指引**　美国劳工统计局提醒，历次就业预测可能用到不同的行业和职业分类，历史数据和预测办法也会修订。对照两张图前，先查它们怎么划行业。 [美国劳工统计局 · 就业预测说明](https://www.bls.gov/emp/frequently-asked-questions.htm)
+
+**适用边界**　总体就业趋势很难回答某个项目组会不会保留。美国的分类和用工情形也不能原样套到其他地区。
+
+**公开案例**　奥斯汀一家游戏工作室的 Anne 回忆，线上会议里员工的摄像头和麦克风都关着。接到裁员通知后，同事们趁聊天频道关闭前赶紧互相道别。 [卫报 · 游戏开发者访谈](https://www.theguardian.com/games/2026/sep/01/xbox-layoffs-microsoft)
+
+> 在你熟悉的行业，哪类工作换了一个名字还在，哪一道工序真的没人再做了？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W020/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E54) · [English](en/evidence.md#e54) · [回目录](#index)
+
+---
+
+<a id="e55"></a>
+
+## E55　第一批订单能不能先放在周末做？
+
+[W021 想辞职试一次，先试多久](https://pkuhanchao-lgtm.github.io/LifeWindows/#W021) · [W025 第一笔副业订单](https://pkuhanchao-lgtm.github.io/LifeWindows/#W025)
+
+**追踪研究**　一项创业路径研究发现，先保留受雇工作、同时经营业务，后来转为全职自雇的人，比直接从受雇转为全职自雇的人更可能持续经营。 [Raffiee 与 Feng · 2014](https://journals.aom.org/doi/abs/10.5465/amj.2012.0522)
+
+**适用边界**　两组人原有条件可能不同。研究不能保证先做副业就会成功。开始前要核实合同、利益冲突、合规要求和能承担的损失。
+
+**公开案例**　Kevin 和 David 原本在金融行业工作。他们想试试能否给别人家的狗做鲜食。起初两个人趁周末备餐，再亲自送到客户手里。 [英国商业银行 · 创业者访谈](https://www.british-business-bank.co.uk/our-impact/case-studies/butternut-box)
+
+> 如果暂时不辞职，最小的一单怎样从接洽一路做到交付？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W021/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E55) · [English](en/evidence.md#e55) · [回目录](#index)
+
+---
+
+<a id="e56"></a>
+
+## E56　当了负责人，还要替大家安排每一步吗？
+
+[W029 第一次带人做项目](https://pkuhanchao-lgtm.github.io/LifeWindows/#W029) · [W034 从自己会做到带队交付](https://pkuhanchao-lgtm.github.io/LifeWindows/#W034)
+
+**现场研究**　Google 的内部研究考察了工程和销售领域的 180 个团队。团队成员是否清楚预期、完成过程和工作结果，是研究者归纳的团队效能相关因素之一。 [Google re:Work · 团队研究](https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness/)
+
+**适用边界**　这是特定公司的内部研究，不能证明采用某种排期就能提高团队表现。目标清楚和成员自主可以同时存在。
+
+**公开案例**　一位技术负责人写到，团队用六周为一轮。开始前说清楚想改善什么，做原型验证。轮内具体怎样组织工作，留给团队自己决定。 [LeadDev · 工程团队复盘](https://zporigin.leaddev.com/culture/encouraging-autonomy-within-engineering-teams)
+
+> 上次你忍不住把活接回来，缺的是交付标准、决策权限，还是求助时机？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W029/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E56) · [English](en/evidence.md#e56) · [回目录](#index)
+
+---
+
+<a id="e57"></a>
+
+## E57　自己卖十袋，和让商店进十袋货
+
+[W030 看懂一门生意怎么运转](https://pkuhanchao-lgtm.github.io/LifeWindows/#W030) · [W037 把第一单变成可持续的工作](https://pkuhanchao-lgtm.github.io/LifeWindows/#W037)
+
+**专业指引**　美国小企业管理局的市场调查指引建议先核实需求、客户在哪里、可选的替代品与价格。换一种卖法，可以重新查一遍谁付款、谁补货。 [美国小企业管理局 · 市场调查](https://legacy.sba.gov/es/guia-de-negocios/planifique-su-empresa/investigacion-de-mercado-y-analisis-competitivo)
+
+**适用边界**　这是调查思路。个案披露的销售占比不能用来估算利润，进入零售渠道还要核实当地规则、账期和成本。
+
+**公开案例**　Kaminski 起步时在通过检查的自家厨房烤麦片，自己装袋、贴标签。后来租下商用场地。报道时，她的销售额已有近八成来自批发。 [美国小企业管理局 · 谷物食品创业者](https://legacy.sba.gov/success-story/your-mark-get-set-bake-granola-business)
+
+> 假如下周有店来补货，你现在最费时间的那一步还能自己做完吗？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W030/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E57) · [English](en/evidence.md#e57) · [回目录](#index)
+
+---
+
+<a id="e58"></a>
+
+## E58　晋升会上，哪件事能由别人替你讲清？
+
+[W031 升不上去，先问清下一档](https://pkuhanchao-lgtm.github.io/LifeWindows/#W031)
+
+**专业指引**　GitLab 的公开手册把已经在承担下一职级工作作为晋升判断的依据。问清一项别人可以核实的成果，有助于把职级描述翻译成具体工作。 [GitLab 公开薪酬手册](https://handbook.gitlab.com/handbook/total-rewards/compensation/)
+
+**适用边界**　每家公司都有自己的评审方式和岗位预算。这里介绍的两家企业流程各异。承担更多工作并不构成晋升承诺。
+
+**公开案例**　Joy 回忆在 Box 申请晋升时，工程师自己对照标准整理材料，经理另写推荐意见。评审若未通过，会有反馈，还可以补交信息或下次再试。 [StaffEng · Joy Ebertz 访谈](https://staffeng.com/stories/joy-ebertz/)
+
+> 如果评审的人没跟你共事过，哪一项前后变化最值得给他看？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W031/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E58) · [English](en/evidence.md#e58) · [回目录](#index)
+
+---
+
+<a id="e59"></a>
+
+## E59　小单次次结清，换成大单还照老规矩吗？
+
+[W035 把经验变成咨询服务](https://pkuhanchao-lgtm.github.io/LifeWindows/#W035) · [W025 第一笔副业订单](https://pkuhanchao-lgtm.github.io/LifeWindows/#W025)
+
+**专业指引**　美国自由职业者组织建议把工作范围、价格和付款条件写清，范围改变时再确认变更。咨询服务也可以把不包含的工作列出来。 [Freelancers Union · 付款指引](https://freelancersunion.org/the-freelancers-guide-to-getting-paid-on-time/)
+
+**适用边界**　这份指引来自美国。合同效力、付款要求和追索渠道要按所在地与具体约定核实。
+
+**公开案例**　一位设计师接过同一客户好几次小单，结款都很快。后来客户把名片、折页和网站放到一单里。前两笔到账，尾款催了又催。她回忆，等了 120 天才收到钱。 [自由职业者 · 收款复盘](https://blog.freelancersunion.org/2015/09/23/who-one-freelancer-called-after-waiting-120-days-get-paid/)
+
+> 上次客户说“顺手再加一个”，你有没有问过交期和费用要怎样变？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W035/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E59) · [English](en/evidence.md#e59) · [回目录](#index)
+
+---
+
+<a id="e60"></a>
+
+## E60　休假七周，回来后哪些事不用再接手？
+
+[W039 离开熟悉岗位前的交接](https://pkuhanchao-lgtm.github.io/LifeWindows/#W039) · [W034 从自己会做到带队交付](https://pkuhanchao-lgtm.github.io/LifeWindows/#W034)
+
+**专业指引**　Atlassian 的交接计划建议把岗位转换中的职责与知识写下来，方便接手的人延续工作。可以从最常有人问的那件小事写起。 [Atlassian · 交接计划](https://www.atlassian.com/software/confluence/templates/transition-plan)
+
+**适用边界**　这是帮助团队交接的工具。短期离岗和正式离职的权限处理不同，账号和保密资料应走组织规定的渠道。
+
+**公开案例**　Buffer 一位负责人休假前补写了流程，还录了视频。回来后挨个问同事哪些事值得重排。原本暂时代管的外部机构联系工作，后来索性留给了接手人。 [Buffer · 七周离岗复盘](https://buffer.com/resources/time-off-after-hiring/)
+
+> 下周你不在，哪位合作方还会照旧只找你一个人？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W039/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E60) · [English](en/evidence.md#e60) · [回目录](#index)
+
+---
+
+<a id="e61"></a>
+
+## E61　等到明天，还想买这双鞋吗？
+
+[W012 把冲动和下单分开](https://pkuhanchao-lgtm.github.io/LifeWindows/#W012) · [W042 弄清自己愿意为什么付钱](https://pkuhanchao-lgtm.github.io/LifeWindows/#W042)
+
+**专业指引**　澳大利亚 Moneysmart 建议，在销售压力下先看这笔钱会不会挤掉账单和其他目标，再问自己现在是否需要。拿不准时给自己一点考虑时间。 [澳大利亚 Moneysmart](https://moneysmart.gov.au/budgeting/avoiding-sales-pressure)
+
+**适用边界**　延迟多久由自己定。下文的 24 小时是作者试过的办法，不能套到紧急需求或价格有明确时限的所有场合。
+
+**公开案例**　一名学生收到工资到账通知，很快打开好几个购物软件，连尺码不对的鞋都放进了购物篮。后来改成先放一天，第二天再决定。多出来的时间让这名学生开始算这笔钱够不够花。 [卫报 · 消费者自述](https://www.theguardian.com/money/2025/dec/01/the-one-change-that-worked-i-used-to-be-a-compulsive-shopper-until-i-hit-upon-a-simple-trick)
+
+> 哪笔开销隔一天你还愿意付，哪一笔当天晚上就忘了？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W012/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E61) · [English](en/evidence.md#e61) · [回目录](#index)
+
+---
+
+<a id="e62"></a>
+
+## E62　亲人拎着垃圾袋来帮忙，为什么更难受了？
+
+[W015 腾出家里的空间](https://pkuhanchao-lgtm.github.io/LifeWindows/#W015)
+
+**专业指引**　英国公益组织 Mind 提醒，帮助有囤积困难的人时，要尊重本人对物品的决定。看上去不值钱的东西，主人可能很在意。 [英国 Mind · 如何支持他人](https://www.mind.org.uk/information-support/types-of-mental-health-problems/hoarding/helping-someone-who-hoards/)
+
+**适用边界**　普通杂乱不能据此诊断为囤积障碍。若有消防或通行等安全隐患，应及时寻求适当的专业协助。
+
+**公开案例**　一位当事人说，家里久未招待亲友吃饭，自己既难为情又内疚。亲人想帮忙，直接带着垃圾袋上门，反而让这位当事人更受打击。 [Mind · 当事人口述，第 7 页](https://www.mind.org.uk/media/12454/hoarding-2022.pdf)
+
+> 如果只腾出一小块地方，你希望它先能用来做什么？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W015/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E62) · [English](en/evidence.md#e62) · [回目录](#index)
+
+---
+
+<a id="e63"></a>
+
+## E63　房租每月到账，房东能消失一个月吗？
+
+[W046 有多少收入真的不用你盯](https://pkuhanchao-lgtm.github.io/LifeWindows/#W046)
+
+**专业指引**　澳大利亚 Moneysmart 建议，考虑出租房时同时估算空置期、维修保养和委托管理等成本。没租客时，有些开支仍然要付。 [澳大利亚 Moneysmart · 出租房](https://moneysmart.gov.au/property-investment/buying-an-investment-property)
+
+**适用边界**　资料来自澳大利亚，案例在英国。税费、维修和安全责任依当地规则与合同而变。这里没有给出预期回报率。
+
+**公开案例**　Patrick 当初想为收入和退休作准备。他回忆，即使安全检查办妥，也会惦记万一发生火灾，住在里面的人怎么办。后来他算了自己的收入，也重新想了想当房东的责任，最终退出。 [卫报 · 一位房东的选择](https://www.theguardian.com/money/2012/feb/03/why-quite-buy-to-let)
+
+> 你手里的这项收入，如果七天收不到消息，谁得替你接电话？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W046/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E63) · [English](en/evidence.md#e63) · [回目录](#index)
+
+---
+
+<a id="e64"></a>
+
+## E64　发薪日和交账单那天，总差几天
+
+[W047 账单开始挤在同一天](https://pkuhanchao-lgtm.github.io/LifeWindows/#W047)
+
+**专业指引**　美国消费者金融保护局的工作表建议，把收入日和各笔账单的到期日放在同一本日历上，再判断是否值得询问出账方能不能调日期。 [美国消费者金融保护局 · 账单表](https://files.consumerfinance.gov/f/documents/cfpb_request-change-bill-due-date_worksheet.pdf)
+
+**适用边界**　改日期不等于减少欠款，是否允许、何时生效要向出账方确认。若收入本身不够支付，应尽早联系正规支持渠道。
+
+**公开案例**　Matt 做咖啡师时排班不固定，很难计划支出。家人帮他还掉部分借款，他答应每月还 50 英镑。但先付完家用，剩下的钱仍不够，他又开始借钱。 [StepChange · Matt 自述](https://www.stepchange.org/about-us/who-we-help/matt.aspx)
+
+> 把下次进账圈起来，它之前有哪一笔钱需要先想办法？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W047/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E64) · [English](en/evidence.md#e64) · [回目录](#index)
+
+---
+
+<a id="e65"></a>
+
+## E65　攒够首付的那天，还一定要买吗？
+
+[W048 把“赚到一百万”换算成生活](https://pkuhanchao-lgtm.github.io/LifeWindows/#W048)
+
+**专业指引**　英国 MoneyHelper 建议按用途和预计用钱时间区分储蓄目标。日常备用、计划旅行、准备买房，动用这笔钱的时间各不相同。 [英国 MoneyHelper · 储蓄目标](https://www.moneyhelper.org.uk/en/savings/how-to-save/getting-into-the-savings-habit)
+
+**适用边界**　购房来信里的价格和贷款条件只属于当时当地的情形。这笔账要按你自己的现金流和最新条件重算。
+
+**公开案例**　两位读者一起为第一套房存了几年钱。眼看要买，贷款报价却上调了。交易没成，重新算下来，当时继续租房每月能多留 400 英镑。他们开始想，存下来的首付还可以用来做什么。 [卫报 · 首套房读者来信](https://www.theguardian.com/money/2008/apr/05/firsttimebuyers)
+
+> 把目标金额遮住，你最想用这笔钱买回生活里的哪种自由？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W048/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E65) · [English](en/evidence.md#e65) · [回目录](#index)
+
+---
+
+<a id="e66"></a>
+
+## E66　朋友借的钱，银行为什么找我还？
+
+[W049 签名之前弄清最坏后果](https://pkuhanchao-lgtm.github.io/LifeWindows/#W049)
+
+**法律法规**　中国内地民法典第 688 条规定了连带责任保证。债务人不履行到期债务或发生约定情形时，债权人可以要求保证人在其保证范围内承担责任。 [中国民法典 · 第 688 条](https://www.court.gov.cn/zixun/xiangqing/233181.html)
+
+**适用边界**　保证方式、范围和期间都很重要。仅凭纸上有签名，无法判断个人责任。准备签字或已经出现纠纷，应请专业人士核对原件。
+
+**公开案例**　一位朋友向银行借了 20 万元，杨某在合同里明确承诺为本息承担连带保证责任。借款人失联后，法院判决杨某负连带清偿责任。执行时，杨某的财产被查封、冻结。 [河南永城市法院 · 借款纠纷](https://ycsfy.hncourt.gov.cn/public/detail.php?id=3264)
+
+> 签名旁边写的是哪一种身份，最坏情况下自己要承担什么？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W049/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E66) · [English](en/evidence.md#e66) · [回目录](#index)
+
+---
+
+<a id="e67"></a>
+
+## E67　收入明细上，怎么有一家没去过的公司？
+
+[W052 第一次自己处理申报](https://pkuhanchao-lgtm.github.io/LifeWindows/#W052)
+
+**专业指引**　中国内地税务部门就 2025 年度汇算说明，对一条或多条申报信息有异议，可按实际情况通过个人所得税应用提交申诉理由和相关信息。 [广西税务 · 2025 年度汇算答疑](https://guangxi.chinatax.gov.cn/nsfw/nszx/rdwd/202607/t20260713_435823.html)
+
+**适用边界**　不熟悉的单位名称需要核实。收入性质、代发关系和当期办理方法请向官方渠道确认。不要公开身份证件、工资单或账户截图。
+
+**公开案例**　湖北一名纳税人办理 2022 年度汇算时发现异常。税务部门要求有关单位说明劳动合同和付款流水，对方无法提供。单位随后更正了申报，纳税人也办完了汇算。 [国家税务总局 · 案例二](https://www.chinatax.gov.cn/chinatax/n810219/c102025/c5196168/content.html)
+
+> 第一次核对收入，你最想先弄清哪一行的来历？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W052/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E67) · [English](en/evidence.md#e67) · [回目录](#index)
+
+---
+
+<a id="e68"></a>
+
+## E68　只想用一次滤镜，怎么付了一整年？
+
+[W053 收入降了，哪些开支可以先停](https://pkuhanchao-lgtm.github.io/LifeWindows/#W053) · [W042 弄清自己愿意为什么付钱](https://pkuhanchao-lgtm.github.io/LifeWindows/#W042)
+
+**法律法规**　中国内地消费者权益保护法实施条例第 10 条要求，使用自动续费等方式的经营者应在接受服务前和续费等日期前，以显著方式提醒消费者。 [消费者权益保护法实施条例 · 第 10 条](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2024/art_0aea188276a44f0baf940ab95ee00e0a.html)
+
+**适用边界**　初次付费和自动续费是两个环节。能否退款还要看订单、条款和实际过程。先从官方订阅记录核对付款周期与下次日期。
+
+**公开案例**　郑州一位消费者为了用一个滤镜下载修图应用。她以为试用一周后才开始收费，却发现已扣了 98 元年费。向客服提出退款时，又被告知已经使用过服务。 [法治日报 · 会员试用调查](https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202404/t20240401_496829.html)
+
+> 有哪一笔固定支出，你到现在还以为是按次付的？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W053/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E68) · [English](en/evidence.md#e68) · [回目录](#index)
+
+---
+
+<a id="e69"></a>
+
+## E69　一张手机卡停掉以前，先想想它连着什么
+
+[W055 整理留在网上的资产](https://pkuhanchao-lgtm.github.io/LifeWindows/#W055) · [W060 留一张找得到的家庭清单](https://pkuhanchao-lgtm.github.io/LifeWindows/#W060)
+
+**专业指引**　Apple 的遗产联系人流程要求访问密钥和死亡证明。可申请的数据有范围限制，iCloud 钥匙串里的密码和通行密钥不在其中。 [Apple 支持 · 遗产联系人](https://support.apple.com/zh-cn/102631)
+
+**适用边界**　这是特定平台的机制。手机号码使用权、账户资料和财产分别适用不同的流程。给家人的索引只记用途和官方入口，不写密码、验证码或密钥。
+
+**公开案例**　黑龙江一位母亲离世后，孩子们发现她的号码还连着银行卡、支付工具和家里宽带。过户需要证明，三姐弟对谁继续用这个号意见不一，后来经法院调解才谈妥。 [司法部智慧普法 · 手机号纠纷](https://legalinfo.moj.gov.cn/zxxfyasf/202608/t20260831_539090.html)
+
+> 如果明天换号，哪一个家里常用的服务最容易被忘掉？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W055/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E69) · [English](en/evidence.md#e69) · [回目录](#index)
+
+---
+
+<a id="e70"></a>
+
+## E70　陪护的时间和住院的账，哪一项先摊开说？
+
+[W057 和家人谈钱，先谈意愿](https://pkuhanchao-lgtm.github.io/LifeWindows/#W057) · [W096 家人之间的费用和财产](https://pkuhanchao-lgtm.github.io/LifeWindows/#W096)
+
+**法律法规**　中国内地老年人权益保障法规定赡养人对患病老人的治疗、护理等责任。经老人同意，赡养人之间可以订立赡养协议，内容须符合法律和老人意愿。 [老年人权益保障法 · 第 15、20 条](https://jnmz.jinan.gov.cn/col/col8421/jnsjbylfwqd2025xdb/ylfwqdzcyj/art/2026/art_1ba3688fa91b4a9688a5dc17ba6edba7.html)
+
+**适用边界**　法律没有在这里给所有家庭规定同一个分摊比例。个别家庭的调解方案只能结合当时的意愿和条件来理解。
+
+**公开案例**　河南一位老人一直和女儿住。两位儿子觉得父亲曾把养牛的收入给了女儿。调解人员上门问了老人的想法，最后一家人商定由女儿照料生活，两位儿子出生活费并分担住院费用。 [河南人民法庭 · 赡养调解](https://rmft.court.gov.cn/2050/gzdt/2333.jhtml)
+
+> 如果请老人先说，眼下他最想有人陪他办的是什么事？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W057/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E70) · [English](en/evidence.md#e70) · [回目录](#index)
+
+---
+
+<a id="e71"></a>
+
+## E71　人在外地住院，出院前能先核对什么？
+
+[W058 家里突然需要一笔医疗费](https://pkuhanchao-lgtm.github.io/LifeWindows/#W058)
+
+**专业指引**　国家医保局介绍的跨省异地就医备案流程，需要核对参保地、就医地、险种和备案类别。符合条件者可通过官方渠道办理。 [国家医保局 · 跨省直接结算](https://www.nhsa.gov.cn/art/2025/3/16/art_14_16010.html)
+
+**适用边界**　案例发生在湖北省内，与跨省流程有区别。是否要备案、医院联网范围、结算待遇要向参保地和医院确认。急需救治时应先就医。
+
+**公开案例**　一位在武汉工作的参保人突发疾病住院，不清楚报销怎么办。随州医保热线指导他在湖北的官方小程序里完成备案，出院时办成了直接结算。 [随州市政府 · 医保热线记录](https://www.suizhou.gov.cn/zwgk/xxgk/shgysyjs/sblyxx/ylbz/202506/t20250610_1339469.shtml)
+
+> 如果家人现在能替你跑一个窗口，你希望他先问清哪件事？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W058/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E71) · [English](en/evidence.md#e71) · [回目录](#index)
+
+---
+
+<a id="e72"></a>
+
+## E72　奶奶送完孩子，还赶得上楼下的舞蹈课吗？
+
+[W089 两边父母都想帮忙](https://pkuhanchao-lgtm.github.io/LifeWindows/#W089) · [W095 祖辈来帮忙，怎样分工](https://pkuhanchao-lgtm.github.io/LifeWindows/#W095)
+
+**法律法规**　中国内地家庭教育促进法第 14 条明确，父母或其他监护人承担家庭教育的主体责任。共同生活且有完全民事行为能力的其他家庭成员协助配合。 [家庭教育促进法 · 第 14 条](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_5e7f62e58b53493da4a434e840eef947.html)
+
+**适用边界**　家庭教育责任不能直接换算成祖辈每天要带几个小时的孩子。要把老人自己的时间、身体情况和当地服务条件问清楚。
+
+**公开案例**　南京一位奶奶每天早上把 16 个月大的孙子送到社区中心三楼的托育点，自己下楼跳舞、参加合唱，中午在社区吃饭。儿子能安心上班，她也重新有了自己的活动。 [南京市卫健委 · 社区托育走访](https://wjw.nanjing.gov.cn/gzdt/202501/t20250106_5048186.html)
+
+> 如果先把每个人最不愿放弃的那半天圈出来，接送表会怎么排？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W089/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E72) · [English](en/evidence.md#e72) · [回目录](#index)
+
+---
+
+<a id="e73"></a>
+
+## E73　两个孩子都要接，省下的通勤时间够不够？
+
+[W090 家里再多一个孩子之前](https://pkuhanchao-lgtm.github.io/LifeWindows/#W090)
+
+**调查研究**　国家统计局 2018 年时间利用调查覆盖 11 个省市。在 25 至 34 岁受访居民中，每天陪伴照料孩子生活的平均时间为 76 分钟。男性平均 29 分钟，女性平均 115 分钟。 [国家统计局 · 2018 年时间利用调查](https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900224.html)
+
+**适用边界**　平均值含没有参加这项活动的人。它不能估算多养一个孩子会多花多少时间，也没有规定家里应该怎么分工。
+
+**公开案例**　一位技术支持人员有两个孩子，一个读初中，一个上幼儿园。她说每周两天在家办公，省下通勤时间，下午能接孩子。其余三个工作日由爸爸接送。 [新华网 · 两个孩子的接送](https://www.news.cn/local/2023-05/16/c_1129617048.htm)
+
+> 如果接送时间撞上临时会议，或者两个孩子一起生病，谁能换班？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W090/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E73) · [English](en/evidence.md#e73) · [回目录](#index)
+
+---
+
+<a id="e74"></a>
+
+## E74　第一个孩子搬走，还是最后一个孩子搬走？
+
+[W091 孩子离家后的第一个月](https://pkuhanchao-lgtm.github.io/LifeWindows/#W091)
+
+**追踪研究**　一项使用德国 1991 至 2016 年家庭追踪数据的研究区分了两次变化。在这批数据中，与父母幸福感持续下降相关的是第一个孩子搬走。 [德国家庭追踪数据 · PMID 39527853](https://pubmed.ncbi.nlm.nih.gov/39527853/)
+
+**适用边界**　不同家庭的反应不同。这个群体结果无法预测某位家长多久适应，也不能把独生子女家庭的两件事硬拆开。
+
+**公开案例**　一位母亲送儿子去大学几周后写信说，她并不担心儿子，反而不知道自己接下来怎么过。她一度想卖掉东西开房车旅行，又决定先缓一缓，不急着作重大决定。 [卫报 · 一位母亲的来信](https://www.theguardian.com/lifeandstyle/2019/oct/27/my-son-has-left-for-uni-and-now-i-want-to-fly-my-empty-next-mariella-frostrup)
+
+> 原来留给孩子的那段时间，你想先和谁一起过一次？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W091/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E74) · [English](en/evidence.md#e74) · [回目录](#index)
+
+---
+
+<a id="e75"></a>
+
+## E75　分开后的第一张账单，谁还在付？
+
+[W092 一段共同生活结束后](https://pkuhanchao-lgtm.github.io/LifeWindows/#W092)
+
+**专业指引**　英国 Citizens Advice 在英格兰的分居指引里，把住处、孩子的照护和分开后能否支付账单列为需要理清的问题。可以先确认今夜和接下来一周的安排。 [英国 Citizens Advice · 英格兰](https://www.citizensadvice.org.uk/family/how-to-separate1/deciding-what-to-do-when-you-separate/)
+
+**适用边界**　租约和债务责任取决于当地法律与文件。如果存在暴力、跟踪或控制，优先保障安全，寻求专业帮助。
+
+**公开案例**　Andy 和伴侣曾商量好一起还置办家用的信用卡账单。后来同一个星期里，他既分手又丢了工作。月初还过款，到了月中又得靠信用卡买吃的。 [StepChange · Andy 自述](https://www.stepchange.org/about-us/who-we-help/andy.aspx)
+
+> 这一周，有哪一件事你希望有人陪你一起核对？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W092/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E75) · [English](en/evidence.md#e75) · [回目录](#index)
+
+---
+
+<a id="e76"></a>
+
+## E76　年龄差了几十岁，第一次打电话聊什么？
+
+[W093 交一个年龄不同的朋友](https://pkuhanchao-lgtm.github.io/LifeWindows/#W093)
+
+**现场研究**　SAGE 项目让平均年龄分别为 85 岁和 23 岁的参与者每周见面，持续七周。与匹配的对照者相比，参与者报告了较好的主观幸福感和积极情绪。年龄偏见未见减少。 [SAGE 配对研究 · PMID 34839730](https://pubmed.ncbi.nlm.nih.gov/34839730/)
+
+**适用边界**　这是面对面活动的匹配比较，很难排除参与意愿等差异。下方是另一个电话项目，两者不能直接互证。
+
+**公开案例**　丈夫去世后，Sandra 通过志愿项目认识了 Sarena。报道时两人已经聊了九年。从天气、吃的，聊到谁家添了宝宝。后来 Sarena 还去了一个促进代际交流的公益组织工作。 [Age UK · Sandra 和 Sarena](https://www.ageuk.org.uk/discover/2025/august/a-true-friend-on-the-line/)
+
+> 你和年龄相差很远的朋友，最常聊到哪件小事？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W093/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E76) · [English](en/evidence.md#e76) · [回目录](#index)
+
+---
+
+<a id="e77"></a>
+
+## E77　平时照顾人的那位，突然出不了门怎么办？
+
+[W097 晚年两个人怎样相互照应](https://pkuhanchao-lgtm.github.io/LifeWindows/#W097) · [W060 留一张找得到的家庭清单](https://pkuhanchao-lgtm.github.io/LifeWindows/#W060)
+
+**专业指引**　Carers UK 建议和需要照护的人一起考虑，应急时找谁、正在接受哪些治疗、药物信息放在哪里。把实际安排告诉同意接手的人。 [Carers UK · 应急照护计划](https://www.carersuk.org/help-and-advice/practical-support/creating-a-contingency-plan)
+
+**适用边界**　应急清单要安全保管，按授权分享。接手者要核对最新医嘱。不要把用药、住址或联系方式贴在公开讨论中。
+
+**公开案例**　John 中风住院 15 周后回家，需要妻子协助许多日常活动。两年后她的职业休假即将结束，要回去做全职工作，得先找到白天能在家照看 John 的人。 [Carers UK · 照护者自述](https://www.carersuk.org/northern-ireland/leaving-work-was-the-only-choice-i-had)
+
+> 假如今天两个人得交换一下分工，有哪件每天做的事只有一方知道怎么做？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W097/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E77) · [English](en/evidence.md#e77) · [回目录](#index)
+
+---
+
+<a id="e78"></a>
+
+## E78　如果今晚要住院，家里的狗谁来接？
+
+[W098 迎接一只宠物之前](https://pkuhanchao-lgtm.github.io/LifeWindows/#W098)
+
+**专业指引**　英国兽医慈善机构 PDSA 建议，根据动物对环境的适应程度，比较亲友、上门看护和寄养等安排。有些动物更适合留在熟悉的地方。 [英国 PDSA · 临时照护](https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/pet-boarding-kennels-and-holiday-care)
+
+**适用边界**　每只动物的需要不同。机构服务有地域和资格限制。先确认接手人愿意、有能力照料，也要把临时费用算进去。
+
+**公开案例**　主人住院后，灵缇犬 Timmy 先住进临时寄养家庭。后来需要长期安置。第一次去新家时，双方提前说好，万一相处不合适，Timmy 还能回寄养家庭。 [The Cinnamon Trust · Timmy](https://cinnamon.org.uk/memorial-to-timmy-%F0%9F%A7%A1/)
+
+> 你安排过的临时照护，有没有一个双方都接受的备用方案？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W098/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E78) · [English](en/evidence.md#e78) · [回目录](#index)
+
+---
+
+<a id="e79"></a>
+
+## E79　前两次能跟着搬，第三次呢？
+
+[W105 为一段感情放弃多少合适](https://pkuhanchao-lgtm.github.io/LifeWindows/#W105)
+
+**追踪研究**　一项以异性双职工伴侣为研究重点的分析发现，女方前一年的主观幸福感较低与后来搬迁的可能性较高有关，关联强度随双方收入情况而异。 [双职工家庭迁移研究 · PMID 35069053](https://pubmed.ncbi.nlm.nih.gov/35069053/)
+
+**适用边界**　研究观察的是哪些家庭后来搬了家。它回答不了搬家能否让谁过得更好，也没有规定谁该让步。
+
+**公开案例**　一位作者写到，妻子读博时，他在附近找临时工作。妻子后来换城市，他也申请调动。等到自己有了生意和本地人脉，再搬一次的代价已经不同。 [卫报 · 随伴侣搬家自述](https://www.theguardian.com/higher-education-network/blog/2012/aug/10/academic-spouses-two-body-problem)
+
+> 以前答应过的安排，今天多了哪一项当时还不存在的代价？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W105/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E79) · [English](en/evidence.md#e79) · [回目录](#index)
+
+---
+
+<a id="e80"></a>
+
+## E80　“我没想好”和“我不想要”，听起来一样吗？
+
+[W106 不婚、不育，还是暂时没想好](https://pkuhanchao-lgtm.github.io/LifeWindows/#W106)
+
+**调查研究**　在皮尤研究中心 2024 年的美国调查中，18 至 49 岁、没有孩子且认为自己将来不大可能有孩子的受访者里，57% 把自己不想要孩子列为重要原因。 [皮尤研究中心 · 2024](https://www.pewresearch.org/social-trends/2024/07/25/the-experiences-of-u-s-adults-who-dont-have-children/)
+
+**适用边界**　这个比例只针对上述受访者，不能代表所有同龄人。可以同时有多个原因，调查也不预测一个人将来会不会改变想法。
+
+**公开案例**　作者 Jenny 回忆，两人刚认识时，伴侣 David 想过当父亲，自己却没有这样的愿望。多年里他们反复聊起这件事。她也承认，即便相处这么久，仍不能代替他回答内心的感受。 [卫报 · Jenny Mustard 自述](https://www.theguardian.com/lifeandstyle/2023/aug/13/jenny-mustard-i-have-never-wanted-to-have-children)
+
+> 你最希望对方听清的是现在的决定，还是自己仍有疑问的那一部分？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W106/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E80) · [English](en/evidence.md#e80) · [回目录](#index)
+
+---
+
+<a id="e81"></a>
+
+## E81　听完别人的难处，自己下班后找谁说？
+
+[W107 靠倾听和内容工作，怎样守住边界](https://pkuhanchao-lgtm.github.io/LifeWindows/#W107)
+
+**专业指引**　Samaritans 的志愿者说明要求诚实讲清能够提供的支持。新志愿者最初几次值班有经验丰富的伙伴陪同，可以提问、获得反馈。 [Samaritans · 倾听志愿者说明](https://www.samaritans.org/support-us/volunteer/become-samaritans-listening-volunteer/)
+
+**适用边界**　这是有培训和团队支持的志愿服务。个人创作者无法照搬机构能力。应说明可回应的时段、能力范围和转介途径，并保护诉说者隐私。
+
+**公开案例**　Laura 上完夜班会和带班人回顾值班情况。遇到很难放下的来电，有时白天还会再联系带班人。她说有人提醒自己，把话听完也是工作的一部分。 [Samaritans · Laura 自述](https://www.samaritans.org/news/lauras-story-through-darkness-and-daylight-samaritans-volunteers-are-here-to-listen-247/)
+
+> 当事情超过你能承担的范围，你有哪些已确认的支持渠道？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W107/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E81) · [English](en/evidence.md#e81) · [回目录](#index)
+
+---
+
+<a id="e82"></a>
+
+## E82　少写三个零，谁能看见更正？
+
+[W108 公开说错话以后怎么办](https://pkuhanchao-lgtm.github.io/LifeWindows/#W108)
+
+**专业指引**　美联社的新闻准则要求，发现错误要尽快说明，明确标为更正，让订阅方和读者都能看见。修订说明最好能定位到原先出错的地方。 [美联社 · 新闻准则，第 10 页](https://www.ap.org/wp-content/uploads/2026/02/THE-ASSOCIATED-PRESS-STATEMENT-OF-NEWS-VALUES-AND-PRINCIPLES-1.pdf)
+
+**适用边界**　这是新闻机构的编辑标准。个人公开更正时也要保护相关人员，避免再次扩散隐私或未经证实的细节。
+
+**公开案例**　英国《卫报》一则更正说明，编辑把一笔金额换算成英镑时，把 4.58 亿写成了 45.8 万。更正里列出原报道、日期和版面，还说清楚这个错误只出现在印刷版。 [卫报 · 2026 年 12 月 1 日更正](https://www.theguardian.com/news/2026/dec/01/corrections-and-clarifications)
+
+> 如果有人只看过你最早发出的那一版，他从哪里能知道后来改了什么？
+
+核对日期 2026-12-18 · [写我的选择](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W108/2) · [对照阅读](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E82) · [English](en/evidence.md#e82) · [回目录](#index)
