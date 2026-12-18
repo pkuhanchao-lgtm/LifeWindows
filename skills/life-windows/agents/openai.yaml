@@ -1,0 +1,4 @@
+interface:
+  display_name: "人生窗口期"
+  short_description: "按年龄和现实处境查值得先看的选择、能试的小动作与补救办法"
+  default_prompt: "用 $life-windows 帮我查一查，31 岁想转行又要接孩子，先试哪一步？"
