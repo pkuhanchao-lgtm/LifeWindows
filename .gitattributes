@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.jpg binary
+*.pdf binary
+*.epub binary
+index.html linguist-generated=true
+sw.js linguist-generated=true
+downloads/*.html linguist-generated=true
+downloads/*.tsv linguist-generated=true
+skills/life-windows/assets/guide.json linguist-generated=true
+skills/life-windows/scripts/engine.cjs linguist-generated=true
+assets/qr.json linguist-generated=true

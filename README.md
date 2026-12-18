@@ -1,0 +1,80 @@
+# 人生窗口期
+
+**到我这个年纪，眼下最值得抓住的，究竟是哪几件事？**
+
+[**查我的窗口 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**看别人怎么选**](stories/README.md)　·　[**写下我的经历**](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2)　·　[English](README.en.md)
+
+[![人生窗口期，一扇打开的窗，海边两条路](assets/cover.jpg)](https://pkuhanchao-lgtm.github.io/LifeWindows/)
+
+选年龄、性别（可略）和一到三种处境。从 **108 个窗口** 里，先看跟你有关的三件事。每件事都回答四个问题。为什么是现在？再等等会怎样？今天能试哪一步？已经错过，还能怎么办？
+
+查阅和记录都不用注册。**直接在 GitHub 读**，从 [年龄索引](book/age.md)、[22 种处境](book/README.md) 或 [同题故事](stories/README.md) 开始。
+
+## 如果只有一分钟
+
+找一张家里的旧照片。下次打电话时，问一句 **“拍照那天，站在镜头后面的是谁？”**
+
+有些人还有机会问。有些人只能请亲友帮忙，给记得的细节署名，给拿不准的地方留空。有人更难回答的问题是，为了多见父母几次，该不该放弃手里的工作？
+
+| 同一扇窗 | 三种选择 · 虚构示范 |
+| --- | --- |
+| 错过了 | [那条 47 秒的语音，我一直留到周末](stories/W085.md#s001) |
+| 抓住了 | [我第一次听见母亲说，她也逃过课](stories/W085.md#s002) |
+| 正纠结 | [回老家拿一半工资，还是每月多回去一次](stories/W085.md#s003) |
+
+**你最庆幸及时问过谁一句什么话？** [写下那一刻](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/1)　·　[听听读者的回答](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue+in%3Atitle+W085)
+
+## 你最近在想哪件事？
+
+| 如果你正好在这里 | 先留住一个选择 | 再读别人的路 |
+| --- | --- | --- |
+| 快毕业，选专业还是选学校 | [先去看毕业后做什么](book/01-learning.md#w004) | [志愿填下去以后](stories/W004.md) |
+| 想转行，又不能断收入 | [先做一件新岗位的真活](book/02-work.md#w022) | [一页退货表让我换了工种](stories/W022.md#s005) |
+| 刚收到离职通知 | [先整理日期和自己的凭证](book/02-work.md#w036) | [要不要在饭桌上说我失业了](stories/W036.md#s012) |
+| 担心三十五岁后难找工作 | [查清岗位到底要什么](book/02-work.md#w101) | [我替招聘的人拒绝了自己](stories/W101.md#s040) |
+| 凑够了首付，还是不敢签 | [把租和买写在同一页](book/03-money.md#w043) | [我试过从新家到公司，忘了试回去](stories/W043.md#s007) |
+| 关系到了要一起生活的时候 | [先谈一个普通工作日](book/05-family.md#w082) | [我以为他也看见了空牛奶盒](stories/W082.md#s031) |
+| 家里一直催，自己还没想好 | [什么时候谈要不要孩子](book/04-health.md#w066) | [我们把“以后再说”听成了两种答案](stories/W066.md#s016) |
+| 一边带孩子，一边想换工作 | [孩子还愿意讲一天的小事](book/05-family.md#w084) | [转岗邀请只留三天，孩子下周入园](stories/W022.md#s006) |
+| 快退休，想不出以后每天干嘛 | [提前试过一个退休周三](book/02-work.md#w040) | [告别工位的三种选择](stories/W040.md) |
+
+按领域读　[教育与认知 22](book/01-learning.md) · [职业与发展 24](book/02-work.md) · [财富与资产 21](book/03-money.md) · [健康与身体 20](book/04-health.md) · [关系与家庭 21](book/05-family.md)
+
+也可以[从三个问题开始](https://pkuhanchao-lgtm.github.io/LifeWindows/#quiz)，或[搜“辞职”“失业”“父母”“考编”](https://pkuhanchao-lgtm.github.io/LifeWindows/#explore)。
+
+## 我想听你的那一版
+
+一件事就够了。**那天发生了什么？你手里有哪些选择？后来付了什么代价，或有了什么改变？你还想问谁一句什么？** 还没做决定也能写。最有用的一句常常是“当时，我其实还有个条件没说”。
+
+[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md) · [抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md) · [正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md) · [已释怀](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=04-let-go.md) · [在行动](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=05-tried.md) · [找搭子](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=06-partner.md)
+
+1. **写**　从任何窗口点“写经历”，或在上方直接选 GitHub 模板，把标题中的 W000 改为[对应编号](book/README.md)。例如 `[W022][正纠结] 转岗邀请只留三天`。
+2. **回**　到[读者投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues)给一条回应。先问一个问题，或讲清自己当时有哪些不同条件。别替人做决定。
+3. **再来**　30 天后回到原帖留一句“后来”。一个月前担心的事真的发生了吗？如果改了主意，哪条新信息让你改的？
+
+互动版的[故事广场](https://pkuhanchao-lgtm.github.io/LifeWindows/#stories)按需读取 GitHub 的公开投稿与评论。仓库里 **15 组、45 篇原创示范** 都是虚构故事，和读者原帖分开。我们没有把私人日记或旧社区数据搬到这里。
+
+> [!IMPORTANT]
+> 公开互动限成年人。GitHub 会显示账号，文字可能被搜索、转存。请隐去真实姓名、单位、联系方式、精确地址以及涉及他人和未成年人的信息。只想留给自己的话，请写进[私人日记](https://pkuhanchao-lgtm.github.io/LifeWindows/#me/notes)。[投稿、撤回与举报](CONTRIBUTING.md)
+
+## 今天先做一点
+
+- [重养自己](https://pkuhanchao-lgtm.github.io/LifeWindows/#care)　心里很乱时，先给自己一分钟。也可以做三分钟练习，按自己的节奏走完 [28 天计划](book/care.md)。
+- [重塑计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#action)　把一个窗口拆成三步，写下实际结果。可以改步骤、设日历提醒、中途停下。
+- [我的进度](https://pkuhanchao-lgtm.github.io/LifeWindows/#me)　找回日记、目标、收藏、草稿、阅读和行动记录。浏览器内默认明文保存，换设备前请[导出加密备份](https://pkuhanchao-lgtm.github.io/LifeWindows/#me/settings)。
+
+“快关闭”和“已错过”沿用原 App 的年龄分组。它们只用来找题。性别只帮助找相近视角。你核实过的报名、答复或办理期限会优先出现。医疗、财务和法律问题请向合资格的专业人士核实。[查看排序和边界](docs/method.md) · [核查来源](docs/sources.md)
+
+## 带走一份
+
+[下载离线互动版 HTML](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.html) · [打印手册 PDF](downloads/LifeWindows.pdf) · [电子书 EPUB](https://github.com/pkuhanchao-lgtm/LifeWindows/raw/refs/heads/main/downloads/LifeWindows.epub) · [Anki 复习卡](downloads/LifeWindows.tsv) · [命令行与 AI 助手](skills/life-windows/SKILL.md) · [使用和构建](docs/usage.md)
+
+下载 HTML 后用浏览器打开，无需服务器。阅读、查询、日记、计划都能离线使用。GitHub 投稿、回复和加载新内容需要联网。离线文件和在线版的记录相互独立。
+
+## 一起把它做得更有用
+
+如果这里漏掉了你人生中一个真正有代价的时刻，请[提一个新窗口](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=07-window.yml)。也欢迎[指出过时信息或不公平的假设](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=08-fix.yml)。有帮助的话，点亮 **Star** 留作下次查阅，或只把一扇窗分享给正需要它的人。
+
+本项目由 iPhone [《重养日记》](https://apps.apple.com/cn/app/id6767187881) 1.0 发展而来。[功能对应表](docs/features.md) · [隐私说明](PRIVACY.md) · [参与守则](CODE_OF_CONDUCT.md) · [贡献指南](CONTRIBUTING.md)
+
+感谢 [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) 对仓库直读、跨格式阅读和公开纠错方式的启发。这里的窗口、示范故事和查询工具独立编写。

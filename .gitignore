@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+.env*
+*.p8
+*.pem
+*.p12
+*.mobileprovision
+*.xcarchive
+LifeWindows-PRIVATE*
+LifeWindows-LOCKED*
+*.log
+*.ics
+reports/
+dist/

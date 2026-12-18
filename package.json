@@ -1,0 +1,12 @@
+{
+  "name": "life-windows-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "人生窗口期 · 读别人的选择，查自己的窗口",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "python3 tools/build.py --check && node --test tests/*.test.cjs && python3 tests/verify.py"
+  },
+  "devDependencies": {"jsdom": "26.1.0"}
+}
