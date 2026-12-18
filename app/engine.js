@@ -1,7 +1,7 @@
 /* Pure functions shared by the browser and the command-line reader. */
 (function (root) {
   'use strict'
-  const phases = ['快关闭','正当时','未开放','已错过']
+  const phases = ['临近上沿','现在可看','提前了解','区间之后']
   const kinds = ['错过了','抓住了','正纠结','已释怀','在行动','找搭子']
   const channels = ['意难平','翻盘局','选择题','避坑局','行动局','找搭子','共情墙']
   const genders = ['未透露','女','男','非二元','自定义']
@@ -14,7 +14,8 @@
     return day(d)
   }
   const delta = (d,t) => Math.round((Date.parse(d+'T12:00Z')-Date.parse(t+'T12:00Z'))/86400000)
-  const phase = (w,age) => age < w.lo ? 2 : age > w.hi ? 3 : w.hi-age <=3 ? 0 : 1
+  // Medical questions and current eligibility do not expire at the reader’s age.
+  const phase = (w,age) => w.byNeed ? 1 : age < w.lo ? 2 : age > w.hi ? 3 : w.hi-age <=3 ? 0 : 1
   const fresh = () => ({
     schema:1, revision:0, profile:{age:28,gender:genders[0],situations:[],deadline:null,done:false},
     status:{},notes:[],trail:[],revisits:[],liked:[],muted:[],hidden:[],bookmarks:[],drafts:[],feedback:[],posts:[],
@@ -25,6 +26,8 @@
   const validIssue = s => typeof s==='string' && /^[1-9]\d{0,8}$/.test(s)
   const isAge = n=> Number.isInteger(n) && n>=0 && n<=100
   const aliases = {
+    '整牙':[61], '正畸':[61], '儿童正畸':[61], '小孩整牙':[61], '孩子整牙':[61], '牙套':[61], '换牙':[61], '看牙':[61], '孩子近视':[62], '视力':[62,79],
+    '高考志愿':[4], '申请大学':[4], '大学申请':[4], '择业':[4,21,22], '专业选择':[4], '第一份工作':[4,24,28,38], '校招':[4,24,28,38], '应届生':[4,24,28,38,100], '第一份offer':[4,24,28,38], '国考':[100],
     '辞职':[22,27,36,41,44,53],'跳槽涨薪':[31,22,28],'裸辞':[22,36,41,44,53],'迷茫':[4,21,22,27,28,108],'转行':[22,27,28,35,36,101,102], '换工作':[22,28,31,36,38],'跳槽':[22,31,28],'空窗':[28,36,54],'裁员':[36,101,102,44],
     '失业':[36,44,53,102], '考研':[4,21,9], '买房':[43,103,49], '租房':[43,103,41],
     '房贷':[43,49,103,44], '存钱':[41,42,59], '负债':[47,49], '生孩子':[66,90,106], '生娃':[66,84,90,106],
@@ -67,7 +70,8 @@
       if(match.length)reasons.push(match.map(x=>x.title).join('、'))
       if(!selected.length && starter>=0)reasons.push('该阶段的编辑选题')
       if(mark==='目标')reasons.push('你设过目标')
-      if(stage===0)reasons.push('接近参考区间末尾')
+      if(w.byNeed)reasons.push(['W004','W100'].includes(w.id)?'查本期公告':'看实际需要')
+      else if(stage===0)reasons.push('接近参考区间末尾')
       else if(stage===1)reasons.push('在参考年龄内')
       else if(stage===2)reasons.push('可提前了解')
       else reasons.push('可以换条路再试')

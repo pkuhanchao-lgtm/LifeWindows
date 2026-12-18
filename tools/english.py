@@ -71,17 +71,19 @@ def compile_text(source,labels,web):
           .replace('//Guide//ZH','//Guide//EN')
           .replace('or<a href','or <a href')
           .replace('const aliases = {',"""const aliases = {
-    'housing':[43,103,49], 'home':[43,103,49], 'house':[43,103,49], 'buying':[43,103,49], 'property':[43,103,49],
+    'first':[4,24,28,38], 'apply':[4,100], 'hiring':[24,28,38,101], 'housing':[43,103,49], 'home':[43,103,49], 'house':[43,103,49], 'buying':[43,103,49], 'property':[43,103,49],
     'career-change':[22,27,28,35,36], 'change':[22,27,28,35,36], 'changing':[22,27,28,35,36],
     'switching':[22,27,28,35,36], 'unemployed':[36,44,53,102], 'laid':[36,101,102,44], 'off':[36,101,102,44],
     'layoffs':[36,101,102,44], 'redundancy':[36,101,102,44], 'fired':[36,101,102,44], 'burnout':[64,78,101],
-    'relocate':[103,43], 'moving':[103,43,82], 'kids':[84,90,95,106], 'child':[84,90,95,106],
+    'relocate':[103,43], 'moving':[103,43,82], 'kids':[61,62,84,90,95,106], 'child':[61,62,84,90,95,106], 'children':[61,62,66,84,90,95,106], 'vision':[62,79],
     'mom':[85,86,87], 'mum':[85,86,87], 'dad':[85,86,87], 'photos':[85], 'elderly':[85,87,99],
     'retire':[40,54,87,99], 'retirement':[40,54,87,99], 'pregnancy':[66,84,90], 'college':[4,21,9],
     'university':[4,21,9], 'couples':[81,82,89], 'dating':[81,82,105], 'moving-in':[82,89], 'partner':[81,82,89],""")
+          .replace("'childfree':[66,106],","")
           .replace("'divorce':[92,88,81],'dating':[81,82,105]","'divorce':[92,88,81]")
+          .replace("'applications':[4]","'applications':[4,100]")
           .replace("'career':[22,17,28]","'career':[22,17,28,27,35,36]")
-          .replace("'job':[22,31,28]","'job':[22,31,28,36,101,102]")
+          .replace("'job':[22,31,28]","'job':[4,24,28,38,22,31,36,101,102]")
           .replace("'Your deadline is in '+due+' days'","'Your deadline is in '+due+(due===1?' day':' days')"))
     # English sentence boundaries often cross template expressions in the shared reader.
     joins=[

@@ -115,7 +115,7 @@ Age ranges are editorial suggestions. Check real dates and eligibility for yours
 
 ### [Health and everyday habits · 20 topics](04-health.md)
 
-- [W061 Is a dental assessment still worth asking for?](../book/04-health.md#w061)
+- [W061 When should we ask about braces?](../book/04-health.md#w061)
 - [W062 Your child says the board is blurry](../book/04-health.md#w062)
 - [W063 When hair loss is on your mind](../book/04-health.md#w063)
 - [W064 What keeps taking your bedtime?](../book/04-health.md#w064)

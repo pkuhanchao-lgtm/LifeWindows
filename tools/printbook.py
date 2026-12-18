@@ -1,6 +1,7 @@
 """Build the linked, printable Chinese guide. Provide two static Noto Sans SC TrueType faces."""
 from __future__ import annotations
 import argparse
+import evidence
 from collections import defaultdict
 from pathlib import Path
 import os
@@ -214,7 +215,8 @@ def window_item(w,y):
     bookmark(k)
     box(edge,y,45,23,ink,4);text(edge+22.5,y+15,k,10.2,white,'B','center')
     text(edge+58,y+18,w['title'],18,ink,'B',limit=span-130)
-    text(edge,y+44,f"参考 {w['lo']}–{w['hi']} 岁    /    原题《{w['original']}》",10.2,muted)
+    range_text=('以当期公告为准' if k in ('W004','W100') else '按实际需要评估') if w.get('byNeed') else f"参考 {w['lo']}–{w['hi']} 岁"
+    text(edge,y+44,f"{range_text}    /    原题《{w['original']}》",10.2,muted)
     text(edge,y+76,w['signal'],13.3,ink,'B',limit=span)
     def row(pos,label,content,em=False):
         if em:box(edge-3,y+pos-19,span+6,47,mint,7)
@@ -227,7 +229,9 @@ def window_item(w,y):
     row(256,'想问问你',w['question'])
     x=button(edge+7,y+304,'打开互动版',WEB+'#'+k)
     x=button(x,y+304,'去读投稿',WEB+'#stories/'+k)
-    x=button(x,y+304,'记录两种选择','decide')
+    paired=evidence.related(k)
+    if paired:x=button(x,y+304,'依据和案例',WEB+'#evidence/'+paired[0]['id'])
+    else:x=button(x,y+304,'记录两种选择','decide')
     x=button(x,y+304,'帮这条挑错',WEB+'#review/'+k)
     if k in groups:button(x,y+304,'三篇同题故事    '+str(pages['s'+k])+' 页','s'+k,10,rust)
     else:button(x,y+304,'写一篇经历',WEB+'#write/'+k+'/2')

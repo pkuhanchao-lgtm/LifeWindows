@@ -1,5 +1,11 @@
 # 更新记录
 
+## 依据与亲历 · 2026 年 12 月 18 日
+
+- [36 组双语对照](evidence.md)出现在 52 个窗口里。原文链接、核对日期、研究人群、适用范围与独立案例可以逐条核对。4 组带比例图。另 56 条保留编辑提醒与补充入口。45 篇虚构示范继续单列。
+- 年龄只供查询。替孩子查时用家长自己的年龄。W061、W062 看实际需要，W004、W100 看当期公告。不会用家长的年龄给孩子判定过期。手动填写的个人日期优先。
+- 用户在[对照库](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence)可以按关键词或资料类型筛选、切换语言、打开单组链接和纠错。网页版、离线包、GitHub 正文、命令行与 EPUB 同步。[中文对照册](downloads/LifeWindows-evidence.pdf)和[英文对照册](downloads/LifeWindows-evidence-en.pdf)各 38 页。
+
 ## 英文全本 · 2026 年 12 月 18 日
 
 - 新增 [Is Now the Right Time?](README.en.md) 和[英文互动版](https://pkuhanchao-lgtm.github.io/LifeWindows/en/)。全站、查询、日记、故事、挑错、转岗三问和两张分享卡均有英文入口。保留 LifeWindows 仓库与旧地址。

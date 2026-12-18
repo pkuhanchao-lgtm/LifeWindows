@@ -489,3 +489,57 @@ test('encrypted backup from English is accepted in Chinese and the other way aro
     assert.equal(b.w.localStorage.getItem(KEY),null,'Preview does not overwrite existing data')
   }
 })
+
+test('paired sources and reported experiences stay separate, navigable and local in both languages',async t=>{
+ for(const en of [false,true]){
+  const {doc,w,get,act,fill,all,routeTo,calls}=start(t,{route:'evidence',en,offline:true})
+  const records=JSON.parse(get('#data').textContent).evidence
+  assert.equal(all('.pairCard').length,records.length)
+  const pdf=get('main a[href*="LifeWindows-evidence"]')
+  assert.equal(pdf.href,'https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-evidence'+(en?'-en':'')+'.pdf')
+  fill('pairSearch','W004')
+  assert.equal(all('.pairCard').length,3)
+  fill('pairKind','dates')
+  assert.equal(all('.pairCard').length,1)
+  fill('pairSearch','secret-local-string')
+  assert.equal(all('.pairCard').length,0)
+  assert(!Array.from(doc.links).some(x=>x.href.includes('secret-local-string')))
+  assert(!JSON.stringify(w.localStorage).includes('secret-local-string'))
+  act('resetPairs')
+  for(const r of records){
+    await routeTo('evidence/'+r.id)
+    assert.equal(get('h1').textContent,r.title)
+    assert.deepEqual(all('.sourceLink').map(x=>x.href),[r.sourceURL,r.caseURL])
+    assert.ok(get('.account').textContent.includes(r.story))
+    assert.ok(get('.basis').textContent.includes(r.limit))
+    assert.equal(all('.ratePlot').length,r.plot?1:0)
+    if(r.plot)assert.deepEqual(all('.rateRow strong').map(x=>x.textContent),r.plot.values.map(x=>x+'%'))
+    assert.ok(get('#header .langSwitch').href.endsWith('#evidence/'+r.id))
+    assert.ok(new URL(get('.proofMeta a').href).searchParams.get('title').includes(r.id))
+  }
+  for(const bad of ['evidence/unknown','evidence/E01/more','evidence/E01%3Fprivate']){
+   await routeTo(bad);assert.equal(all('.pairDetail').length,0)
+  }
+  await routeTo('W001')
+  assert.equal(all('.noPair').length,1)
+  await routeTo('W061')
+  assert.equal(all('[data-evidence]').length,2)
+  assert.equal(all('.ruler').length,0)
+  await routeTo('explore');fill('f-focus','proof')
+  assert.equal(parseInt(get('#matches h2').textContent),new Set(records.flatMap(r=>r.windows)).size)
+  assert.equal(calls.length,0)
+ }
+})
+test('a parent can read about teeth, eyesight and school applications without entering any child details',async t=>{
+ const {get,act,fill,routeTo,all,calls}=start(t)
+ fill('age','35');act('tag','育儿')
+ assert.equal(all('.familyHelp input').length,0)
+ assert.deepEqual(all('.familyHelp a').map(x=>x.hash),['#W061','#W062','#W004'])
+ for(const k of ['W061','W062','W004','W100']){
+  await routeTo(k)
+  assert.equal(all('.ruler').length,0)
+  assert.ok(get('.byneed').textContent.trim())
+  assert.ok(!get('.essay').textContent.includes('已错过'))
+ }
+ assert.equal(calls.length,0)
+})

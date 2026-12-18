@@ -1,5 +1,6 @@
 """Build the searchable English A4 edition with ReportLab. No external calls or user data."""
 import os
+import evidence
 from collections import defaultdict
 os.environ.setdefault('SOURCE_DATE_EPOCH','1797523200')
 from reportlab.pdfgen.canvas import Canvas
@@ -215,7 +216,8 @@ for topic,items,first in sets:
             k=w['id']
             assert pages[k]==p.getPageNumber()
             draw(k,top-6,11,bold,rust)
-            draw(f"Suggested ages {w['lo']}–{w['hi']}   /   {w['original']}",top-6,10,regular,mute,r,422,True)
+            range_text=('Check the current notice' if k in ('W004','W100') else 'Based on need') if w.get('byNeed') else f"Suggested ages {w['lo']}–{w['hi']}"
+            draw(f"{range_text}   /   {w['original']}",top-6,10,regular,mute,r,422,True)
             draw(w['title'],top-36,21.5,serif,ink,x,span)
             y=para(w['signal'],top-59,12,textface,sub,lead=15)-7
             for label,txt in [('If you wait',w['cost']),(str(w['minutes'])+' min to start',w['step']),('A way back',w['repair']),('Ask a reader',w['question'])]:
@@ -227,6 +229,8 @@ for topic,items,first in sets:
             a=link('Reader posts',top-303,web+'#stories/'+k,a)
             if k in groups:a=link('Three stories',top-303,pages['s'+k],a)
             refs=[i for i,s in enumerate(R) if k in s['windows']]
+            paired=evidence.related(k,True)
+            if paired:a=link('Evidence & story',top-303,web+'#evidence/'+paired[0]['id'],a)
             if refs:link('Sources',top-303,81+int(refs[0]>=10),a)
             if not pos:rule(top-328)
         p.showPage()

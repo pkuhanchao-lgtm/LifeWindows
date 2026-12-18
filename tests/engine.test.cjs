@@ -8,12 +8,13 @@ const d='2026-12-18'
 const pick=(s,t=d)=>E.shortlist(E.rank(data,s,t),s)
 
 test('108 distinct windows match the iOS category counts and the 28-year reference distribution',()=>{
-  const rows=E.rank(data,E.fresh(),d)
+  const source={...data,windows:data.windows.map(({byNeed,...w})=>w)}
+  const rows=E.rank(source,E.fresh(),d)
   assert.equal(new Set(rows.map(r=>r.w.id)).size,108)
   assert.deepEqual(E.phases.map((p,i)=>rows.filter(r=>r.stage===i).length),[10,46,43,9])
   const areas=[...new Set(data.windows.map(w=>w.area))]
   assert.deepEqual(areas.map(a=>data.windows.filter(w=>w.area===a).length),[22,24,21,20,21])
-  for(const w of data.windows){
+  for(const w of source.windows){
     assert.equal(E.phase(w,w.hi),0)
     assert.equal(E.phase(w,w.lo-1),2)
     assert.equal(E.phase(w,w.hi+1),3)
@@ -194,4 +195,22 @@ test('English lookup supports ordinary searches, direct stories, date priority a
   assert.equal(run('--age','30','--due','W099=2026-12-01').picks[0].id,'W099')
   assert(run('--id','W085').examples.every(s=>s.fiction&&s.url.includes('/en/#S')))
   assert.match(spawnSync(process.execPath,[src,'--en','--age','-1'],{encoding:'utf8'}).stderr,/Age must/)
+})
+
+test('a parent’s age never closes an assessment or rules out a public application',()=>{
+  const s=E.fresh()
+  const original=E.rank(data,s,d)
+  assert.deepEqual(E.phases.map((p,i)=>original.filter(r=>r.stage===i).length),[10,49,43,6])
+  assert.deepEqual(data.windows.filter(w=>w.byNeed).map(w=>w.id),['W004','W061','W062','W100'])
+  for(let age=0;age<=100;age++){
+    s.profile.age=age
+    const rows=E.rank(data,s,d)
+    for(const item of rows.filter(r=>r.w.byNeed)){
+      assert.equal(item.stage,1)
+      assert.equal(item.reasons.at(-1),['W004','W100'].includes(item.w.id)?'查本期公告':'看实际需要')
+    }
+  }
+  s.profile.deadline={window:'W100',date:'2026-12-19'}
+  assert.equal(pick(s)[0].w.id,'W100')
+  for(const term of ['小孩整牙','牙套','孩子整牙','正畸','换牙'])assert(E.termsMatch(data.windows[60],term,data.situations))
 })

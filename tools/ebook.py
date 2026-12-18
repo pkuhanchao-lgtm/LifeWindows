@@ -1,5 +1,6 @@
 """Build an EPUB 3 book with reflowable text and a full navigation tree."""
 from collections import defaultdict
+import evidence
 from html import escape as esc
 from io import BytesIO
 from xml.etree import ElementTree as ET
@@ -67,9 +68,11 @@ aside{padding:.5em 1em;border:1px solid #81928c;margin:1em 0}''')
             body=['<h1>'+esc(area)+'</h1><ul>'+''.join('<li>'+link('#'+a,b)+'</li>' for a,b in sub)+'</ul>']
             for w in subset:
                 k=w['id']
-                body.append(f'<section id="{k}"><h2>{k}　{esc(w["title"])}</h2><p><small>原题《{esc(w["original"])}》 · 参考 {w["lo"]}–{w["hi"]} 岁</small></p><blockquote>{esc(w["signal"])}</blockquote>')
-                for label,key in [('再等等会怎样？','cost'),(f'先用 {w["minutes"]} 分钟','step'),('已经错过，可以怎么补？','repair'),('想听你说','question')]:
+                range_text=('以当期公告为准' if k in ('W004','W100') else '按实际需要评估') if w.get('byNeed') else f'参考 {w["lo"]}–{w["hi"]} 岁'
+                body.append(f'<section id="{k}"><h2>{k}　{esc(w["title"])}</h2><p><small>原题《{esc(w["original"])}》 · {range_text}</small></p><blockquote>{esc(w["signal"])}</blockquote>')
+                for label,key in [('再等等会怎样？','cost'),(f'先用 {w["minutes"]} 分钟','step'),('还可以怎么做？','repair'),('想听你说','question')]:
                     body.append(f'<h3>{label}</h3><p>{esc(w[key])}</p>')
+                body.append(evidence.epub(k,False))
                 if k in stories:
                     body.append('<p>'+link('s'+k+'.xhtml','同一扇窗，三种选择')+'</p>')
                 refs=[link('sources.xhtml#r'+str(i),r['title']) for i,r in enumerate(R) if k in r['windows']]

@@ -44,7 +44,8 @@ for p in pages:
                 if href.startswith(online+'downloads/'):
                     assert (root/'downloads'/Path(u.path).name).is_file(),href
                 f=u.fragment.split('/')
-                assert not f[0] or f[0] in valid or f[0] in {'guide','home','me','write','results','explore','action','stories','quiz','pair','care','review'} or any(s['id']==f[0] for s in S),href
+                assert not f[0] or f[0] in valid or f[0] in {'guide','home','me','write','results','explore','action','stories','quiz','pair','care','review','evidence'} or any(s['id']==f[0] for s in S),href
+                if f[0]=='evidence':assert len(f)==1 or len(f)==2 and f[1] in {x['id'] for x in load('evidence')},href
                 if f[0]=='review':assert len(f)==1 or len(f)==2 and f[1] in valid,href
                 if f[0] in ['write','pair','stories'] and len(f)>1:assert f[1] in valid or f[1]=='wall',href
             if 'LifeWindows/issues/new?' in href:
@@ -157,4 +158,41 @@ for prefix in ('','en/'):
         assert (root/prefix/icon['src']).is_file()
     qr=json.loads(read('assets/qr'+('-en' if prefix else '')+'.json'))
     assert qr['base']==online+prefix and len(qr['codes'])==154
-print(f'{len(pages)} Markdown files · {links} links · {doc_count} EPUB documents · 164 print pages · {len(tsv)+len(cards)} study cards')
+for fname in ('engine.cjs','engine.en.cjs'):
+    block=read('skills/life-windows/scripts/'+fname).split('const aliases = {',1)[1].split('function termsMatch',1)[0]
+    aliases=re.findall(r"'([^']+)':",block)
+    assert aliases and len(set(aliases))==len(aliases),'Duplicate search alias in '+fname
+pairs=load('evidence')
+covered=set(w for x in pairs for w in x['windows'])
+assert {s['window'] for s in S}<=covered
+assert len({x[key]['url'] for x in pairs for key in ('source','account')})==2*len(pairs)
+guides=sum(x['kind']=='guide' for x in pairs)
+notices=sum(x['kind']=='notice' for x in pairs)
+research=len(pairs)-guides-notices
+assert f'{len(pairs)} 组对照覆盖 {len(covered)} 个窗口，含 {research} 组研究、{guides} 组专业指引和 {notices} 组历史公告' in read('README.md')
+assert f'{len(pairs)} pairs across {len(covered)} of 108 topics**, with {research} research summaries, {guides} pieces of guidance' in read('README.en.md')
+assert len([x for x in pairs if x.get('rates')])==4
+for lang,prefix,suffix in [('zh','',''),('en','en/','-en')]:
+    lib=read(prefix+'evidence.md')
+    pdf=(root/f'downloads/LifeWindows-evidence{suffix}.pdf').read_bytes()
+    assert pdf.startswith(b'%PDF') and len(re.findall(rb'/Type\s*/Page\b',pdf))==len(pairs)+2 and b'/JavaScript' not in pdf
+    cli=json.loads(read('skills/life-windows/assets/guide'+('.en' if lang=='en' else '')+'.json'))
+    for path in (prefix+'index.html','downloads/LifeWindows'+suffix+'.html'):
+        packed=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',read(path),re.S).group(1))
+        assert packed['evidence']==cli['evidence'] and len(packed['evidence'])==len(pairs)
+    with ZipFile(root/f'downloads/LifeWindows{suffix}.epub') as z:
+        chapters=[ET.fromstring(z.read(x)) for x in z.namelist() if re.match(r'EPUB/b0\d-',x)]
+        assert len(chapters)==5
+        sections={e.attrib['id']:e for ch in chapters for e in ch.iter() if e.tag.endswith('}section') and e.get('id') in valid}
+        assert set(sections)==valid
+        for x in pairs:
+            for k in x['windows']:
+                text=''.join(sections[k].itertext())
+                assert all(v in text for v in x[lang].values()),(lang,k,x['id'])
+                urls={e.get('href') for e in sections[k].iter()}
+                assert {x[p]['url'] for p in ('source','account')}<=urls
+            assert x['id'].lower() in anchors[root/(prefix+'evidence.md')]
+            for field in x[lang].values():assert field in lib and field in (book_en if lang=='en' else book)
+            for field in ('source','account'):assert x[field]['url'] in lib
+print(f'{len(pairs)} pairs · {len(covered)} topics · {research} research, {guides} guidance, {notices} dated notices · {2*len(pairs)} source URLs')
+print(f'{len(pages)} Markdown files · {links} links · {doc_count} EPUB documents · {164+2*(len(pairs)+2)} print pages · {len(tsv)+len(cards)} study cards')

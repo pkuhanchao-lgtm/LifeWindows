@@ -320,3 +320,93 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
 @media(max-width:600px){.actions .langSwitch{font-size:13px;padding-inline:5px}}
 @media(max-width:405px){.actions .fastwrite{display:none}}
 @media(max-width:340px){#header .bar{gap:5px}}
+
+.familyHelp{border:1px solid #bad1c4;border-radius:14px;background:#eef6ef;color:#173f36;margin:14px 0;padding:14px 16px;font-size:15px;line-height:1.6}
+.familyHelp details{border-top:1px solid #cadcd1;margin:7px 0 0}
+.familyHelp summary{font-size:15px;font-weight:650;cursor:pointer;padding:10px 0 5px;min-height:42px}
+.familyHelp details p{margin:0 0 5px}
+.familyHelp details a{display:inline-flex;padding:6px 0}
+.essay .byneed{padding:12px 14px;background:#eef6ef;color:#17463c;border-radius:10px}
+/* The study and the account remain paired even in a single-column view. */
+.pairCall,.storyProof,.backTopics,.proofMeta,.sourceLink,.proofLabel{display:flex;align-items:center;flex-wrap:wrap}
+.pairCall{margin-top:24px;padding:23px var(--space);gap:16px 32px;justify-content:space-between;border-radius:var(--round);background:var(--dark);color:var(--card)}
+.pairCall .eyebrow,.pairCall .textlink{color:#bfe8db}
+.pairCall h2{font-family:var(--serif);font-size:clamp(22px,2.1vw,29px);margin:6px 0}
+.pairCall .under{color:var(--white);text-decoration:none}
+.pairCall .under:hover,.pairCall .textlink:hover{color:#ffd4b4;text-decoration:underline}
+.pairCall p{color:#c8deda;font-size:15px}.pairCall .btn{color:var(--ink);background:#faf9f4}
+.pairCall .textlink{padding:8px 0}
+.storyProof{gap:6px 10px;margin-bottom:16px}
+.paired{margin:26px 0 28px;padding-top:18px;border-top:1px solid var(--line)}
+.paired .line{flex-wrap:wrap;gap:6px 12px}
+.paired h2{font:700 clamp(21px,2vw,25px)/1.43 var(--serif);margin-top:16px}
+.paired .context,.pairDetail .context{margin:4px 0 12px;max-width:68ch}
+.evidenceBox{container-type:inline-size;line-height:1.78;margin-top:14px}
+.pairSides,.pairListing,.proofFilters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.pairSides>section{min-width:0;display:flex;flex-direction:column;align-items:flex-start;border-radius:15px;padding:clamp(15px,3.2cqi,24px);gap:13px}
+.pairSides .basis{background:#e9f2ec}
+.pairSides .account{background:#fbefe4}
+.proofLabel,.sourceLink{gap:8px;color:#07544a;font-size:15px;line-height:1.5;font-weight:680}
+.proofLabel{letter-spacing:.04em}
+.sourceLink{margin-top:auto;font-size:14px;display:inline;overflow-wrap:anywhere;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.sourceLink svg{margin-left:4px}
+.sourceLink:hover{color:var(--dark);text-decoration-thickness:2px}
+.account :is(.proofLabel,.sourceLink){color:#8e3b22}
+.pairSides .limit{font-size:14px;color:#344e48;border-top:1px solid #b9d1c6;padding-top:11px}
+.limit strong{font-weight:680}
+.pairSides p+p{margin-top:0}
+.pairAsk{font-weight:600;margin:18px 0 10px;padding-left:14px;border-left:3px solid var(--rust)}
+.proofMeta{gap:4px 10px}.proofMeta .flex{gap:4px 15px}
+.paired .anotherPair,.pairMethod{margin:14px 0 0;border-top:1px solid var(--line);padding:14px 0 0}
+.anotherPair summary,.pairMethod summary{font-weight:650;font-size:16px;line-height:1.55;color:var(--teal)}
+.pairMethod p{color:var(--muted);margin:8px 0 0;max-width:80ch}
+.noPair{margin:15px 0 20px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.pairListing{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pairCard{border:1px solid var(--line);background:var(--card);border-radius:var(--round);padding:22px;display:flex;flex-direction:column;align-items:stretch;gap:13px;transition:border-color .15s ease}
+.pairCard:hover{border-color:var(--teal)}
+.pairCard .line{gap:8px}
+.pairCard h3{font:700 22px/1.43 var(--serif)}
+.pairCard p{font-size:15px;line-height:1.76;color:#374e4a}
+.pairCard small{margin-top:auto;padding-top:11px;border-top:1px solid var(--line)}
+.pairListing>.empty{grid-column:1/-1}
+.pairDetail{max-width:960px;margin:auto}
+.pairDetail h1{max-width:33ch}
+.backTopics{margin:18px 0;gap:8px 16px;padding-top:20px;border-top:1px solid var(--line)}
+.proofFilters{background:var(--card);margin:22px 0 14px;border:1px solid var(--line);border-radius:var(--round);padding:17px 20px;grid-template-columns:minmax(0,2fr) minmax(192px,1fr)}
+.proofFilters>*{min-width:0}
+@container (max-width:553px){.pairSides{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){.pairListing{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+  .pairCall{padding:19px 18px;margin-top:18px;gap:11px}
+  .pairCall .textlink{font-size:14px}
+  .pairCall .flex,.storyProof{gap:5px 9px}
+  .pairSides,.pairListing,.proofFilters{grid-template-columns:minmax(0,1fr)}
+  .pairListing{gap:13px}
+  .pairCard,.proofFilters{padding:16px}
+  .pairCard h3{font-size:20px}
+  .pairCard p,.pairSides p{font-size:16px}
+  .pairSides .limit{font-size:14px}
+  .paired .line{gap:3px 8px}
+  .paired{margin:14px 0 20px;padding-top:14px}
+  .pairDetail .line,.guidePairs .line{flex-wrap:wrap}
+}
+@media print{
+  .pairCall,.proofFilters,.proofMeta .flex,.backTopics,.storyProof{display:none}
+  .evidenceBox,.pairCard,.pairSides>section{break-inside:avoid}
+  .pairListing,.pairSides{display:block}
+  .sourceLink{color:#000}
+  .sourceLink:after{content:" (" attr(href) ")";font-size:9pt}
+}
+
+.ratePlot{margin:14px 0 0;padding:14px 17px;display:grid;gap:11px 23px;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:14px;background:#fff}
+.ratePlot figcaption,.ratePlot small{grid-column:1/-1}
+.ratePlot figcaption{font-size:15px;font-weight:670;line-height:1.55}
+.ratePlot small{font-size:13px;color:var(--muted)}
+.rateRow{display:flex;align-content:end;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;font-size:14px;line-height:1.4}
+.rateRow>div{flex:1 0 100%;height:9px;border-radius:6px;background:#e1e8e3;overflow:hidden}
+.rateRow i{background:#147363;height:100%;display:block;border-radius:6px}
+.rateRow+.rateRow i{background:#586e79}
+.pairDetail .essay h1{max-width:30ch;text-wrap:balance}
+.paired h2,.pairCall h2,.pairCard h3{text-wrap:balance}
+@container (max-width:460px){.ratePlot{grid-template-columns:1fr}}
+@media(max-width:520px){.ratePlot{grid-template-columns:minmax(0,1fr)}}

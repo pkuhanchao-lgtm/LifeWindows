@@ -1,5 +1,6 @@
 """English EPUB chapters. Packaging, table of contents and file checks are shared."""
 from collections import defaultdict
+import evidence
 from html import escape as esc
 from english import meta
 from english_readers import section_names
@@ -29,9 +30,11 @@ def chapters(data,files,entry,link,web,gh,toc):
         body=['<h1>'+esc(name)+'</h1><ul>'+''.join('<li>'+link('#'+k,b)+'</li>' for k,b in sub)+'</ul>']
         for w in subset:
             k=w['id']
-            body.append(f'<section id="{k}"><h2>{k} · {esc(w["title"])}</h2><p><small>Original topic “{esc(w["original"])}” · Suggested ages {w["lo"]}–{w["hi"]}</small></p><blockquote>{esc(w["signal"])}</blockquote>')
-            for label,field in [('What could waiting cost?','cost'),(f'Try this in {w["minutes"]} minutes','step'),('If the moment has passed','repair'),('A question for readers','question')]:
+            range_text=('Check the current notice' if k in ('W004','W100') else 'Based on need') if w.get('byNeed') else f'Suggested ages {w["lo"]}–{w["hi"]}'
+            body.append(f'<section id="{k}"><h2>{k} · {esc(w["title"])}</h2><p><small>Original topic “{esc(w["original"])}” · {range_text}</small></p><blockquote>{esc(w["signal"])}</blockquote>')
+            for label,field in [('What could waiting cost?','cost'),(f'Try this in {w["minutes"]} minutes','step'),('Another way forward','repair'),('A question for readers','question')]:
                 body.append(f'<h3>{label}</h3><p>{esc(w[field])}</p>')
+            body.append(evidence.epub(k,True))
             if k in stories:
                 body.append(links(link('s'+k+'.xhtml','Three fictional accounts')))
             refs=[link('sources.xhtml#r'+str(i),r['title']) for i,r in enumerate(R) if k in r['windows']]

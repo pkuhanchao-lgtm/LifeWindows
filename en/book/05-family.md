@@ -40,7 +40,17 @@ Adults can post on GitHub. Your username and your words will be public. Omit ide
 
 **Try this in 10 minutes.** Choose a small disagreement that feels safe. Write down your preference and where you could compromise.
 
-**If the moment has passed.** If speaking up could put you at risk, seek safe support first. You do not have to confront anyone alone.
+**Another way forward.** If speaking up could put you at risk, seek safe support first. You do not have to confront anyone alone.
+
+**[Evidence and experience · E26](../evidence.md#e26)　Do I have to pick up this time?**
+
+**Interview study**　A Cornell research project included in-depth interviews with 200 people who had experienced estrangement and another 100 who had reconciled. The latter described how they adjusted expectations and resumed contact. [Cornell University · Family estrangement interviews](https://news.cornell.edu/stories/2020/09/pillemer-family-estrangement-problem-hiding-plain-sight)
+
+**What this can tell us**　Interviewing people who reconciled cannot establish that everyone should try. Where there is abuse or danger, put safety first and seek appropriate local support.
+
+**Published account**　After losing her mother in her early twenties, a writer hoped her estranged father might come back into her life. Years later, a Christmas call left her shaking and in tears. She eventually gave herself permission to leave calls unanswered. [The Guardian · Personal essay 2024](https://www.theguardian.com/commentisfree/2024/jan/08/why-i-quit-estranged-father-mother-death)
+
+> Who do you want to decide when the next conversation happens?
 
 **A question for readers.** When did voicing a different opinion change how you saw your partner?
 
@@ -62,7 +72,17 @@ Original topic “Boundaries in relationships” · Suggested ages 18–28 · [P
 
 **Try this in 15 minutes.** Each sketch an ordinary Wednesday. Compare who cooks, who cleans up and who has time to spare.
 
-**If the moment has passed.** Already living together? Swap a few chores for a week. Use the time each took to reopen the conversation.
+**Another way forward.** Already living together? Swap a few chores for a week. Use the time each took to reopen the conversation.
+
+**[Evidence and experience · E25](../evidence.md#e25)　Should we split the electricity bill down the middle?**
+
+**Guidance**　Australia’s Moneysmart recommends talking through rent, bills and everyday costs before moving in, and understanding the responsibilities of a joint account. [Australian Securities and Investments Commission · Moneysmart](https://moneysmart.gov.au/family-and-relationships/relationships-and-money)
+
+**What this can tell us**　The guidance leaves the actual division open. Income, unpaid care and access to independent funds can all affect what feels fair.
+
+**Published account**　When a couple rented together in London, they adapted a spreadsheet originally built for one. They kept separate accounts. The partner earning about 70% of their combined income covered roughly 70% of shared bills such as water, power and internet. [The Guardian · Couples interview 2013](https://www.theguardian.com/money/2013/mar/02/whats-mine-is-mine-couples-cash)
+
+> Which small expense first showed you had different ideas of fairness?
 
 **A question for readers.** What did you take for granted that surprised you once you shared a home?
 
@@ -86,7 +106,17 @@ Original topic “Choosing a life together” · Suggested ages 25–32 · [Plan
 
 **Try this in 5 minutes.** Recall something you did together. Send an old friend a note that asks for nothing.
 
-**If the moment has passed.** Leave space if they do not reply. You could also try a local activity that meets regularly.
+**Another way forward.** Leave space if they do not reply. You could also try a local activity that meets regularly.
+
+**[Evidence and experience · E30](../evidence.md#e30)　Does a weekly call make people less lonely?**
+
+**Systematic review**　A review of 60 studies found modest reductions in loneliness associated with some group treatments and internet skills training for older adults living in the community. There was too little evidence to draw conclusions about telephone programmes. [Loneliness review · PMC11074098](https://pmc.ncbi.nlm.nih.gov/articles/PMC11074098/)
+
+**What this can tell us**　An uncertain average effect leaves room for a meaningful call. The type of contact one person enjoys may feel wrong for another.
+
+**Published account**　A retired teacher lived with her cat in rural England after her husband died. She was sceptical when someone suggested a regular phone friend. They got along from the beginning and became good friends over the years. [Age UK · Telephone friendship interview](https://www.ageuk.org.uk/discover/2023/june/crucial-connections/)
+
+> If you could pick one conversation to carry on next week, where would you pick it up?
 
 **A question for readers.** The last time you reconnected with an old friend, who said what first?
 
@@ -108,7 +138,17 @@ Original topic “Close friendships” · Suggested ages 28–35 · [Plan my nex
 
 **Try this in 10 minutes.** Put your phone out of reach for ten minutes. Let your child choose something to do and follow their lead.
 
-**If the moment has passed.** You can start today. Keep one small promise and let them decide whether to talk.
+**Another way forward.** You can start today. Keep one small promise and let them decide whether to talk.
+
+**[Evidence and experience · E19](../evidence.md#e19)　When a child only wants to tell you the beginning**
+
+**Guidance**　UNICEF suggests listening to a teenager’s account and asking open questions about feelings. Give them space if they do not want to talk yet. [UNICEF · Talking with teens](https://www.unicef.org/parenting/child-care/11-tips-communicating-your-teen)
+
+**What this can tell us**　This is communication guidance. The experience alongside it comes from a different parenting programme. No single sentence explains a family’s change.
+
+**Published account**　In Papua New Guinea, a parent described hitting the children in anger. After a course, the parent stopped hitting and practised listening. The change that stood out was how much more the youngest child listened in return. [UNICEF Papua New Guinea](https://www.unicef.org/png/stories/positive-parenting-program-preventing-violence-and-creating-positive-change-households)
+
+> What did an adult say that made it feel safe to tell them a little more?
 
 **A question for readers.** What small thing did you later learn your child had wanted you to see?
 
@@ -132,7 +172,17 @@ Original topic “Time with children” · Suggested ages 25–45 · [Plan my ne
 
 **Try this in 5 minutes.** Pick an old photograph. Ask, “Who was behind the camera that day?”
 
-**If the moment has passed.** If you can no longer ask them, invite a relative or friend to fill in one memory. Mark details that are uncertain.
+**Another way forward.** If you can no longer ask them, invite a relative or friend to fill in one memory. Mark details that are uncertain.
+
+**[Evidence and experience · E20](../evidence.md#e20)　Who still remembers that lullaby?**
+
+**Guidance**　The Library of Congress offers prompts for family interviews, including asking about songs a parent used to sing to a child. A sound or a photograph can open a conversation. [Library of Congress · Family prompts](https://blogs.loc.gov/families/2020/09/preserving-family-stories/)
+
+**What this can tell us**　These are prompts with no age requirement. Ask whether the person wants to talk. Get separate permission to record, keep or publish anything.
+
+**Published account**　A writer remembers hearing very little from a grandfather about the war until the family gathered around a television documentary in 1998. Looking back, the writer wished they had asked more questions and recorded his voice. [Library of Congress · Staff essay](https://blogs.loc.gov/folklife/2020/12/vhp-collections-we-love-john-boylan-kenneth-tinsley-and-anthony-lopez/)
+
+> What object brings out the same family story every time?
 
 **A question for readers.** What small question do you wish you had asked in time? Which one are you glad you asked?
 
@@ -158,7 +208,17 @@ Original topic “Time with parents” · Suggested ages 30–55 · [Plan my nex
 
 **Try this in 10 minutes.** Write down a comfortable length, a topic and a way to leave the next conversation.
 
-**If the moment has passed.** Keeping your distance is an option. Put safety first and talk to someone who respects your decision.
+**Another way forward.** Keeping your distance is an option. Put safety first and talk to someone who respects your decision.
+
+**[Evidence and experience · E26](../evidence.md#e26)　Do I have to pick up this time?**
+
+**Interview study**　A Cornell research project included in-depth interviews with 200 people who had experienced estrangement and another 100 who had reconciled. The latter described how they adjusted expectations and resumed contact. [Cornell University · Family estrangement interviews](https://news.cornell.edu/stories/2020/09/pillemer-family-estrangement-problem-hiding-plain-sight)
+
+**What this can tell us**　Interviewing people who reconciled cannot establish that everyone should try. Where there is abuse or danger, put safety first and seek appropriate local support.
+
+**Published account**　After losing her mother in her early twenties, a writer hoped her estranged father might come back into her life. Years later, a Christmas call left her shaking and in tears. She eventually gave herself permission to leave calls unanswered. [The Guardian · Personal essay 2024](https://www.theguardian.com/commentisfree/2024/jan/08/why-i-quit-estranged-father-mother-death)
+
+> Who do you want to decide when the next conversation happens?
 
 **A question for readers.** How did you find a distance that allowed both contact and safety?
 
@@ -184,7 +244,17 @@ Original topic “Finding distance in a family” · Suggested ages 30–45 · [
 
 **Try this in 15 minutes.** With their permission, ask whom they want present and which questions they want to raise with the care team.
 
-**If the moment has passed.** If care has already begun, ask the team to explain current options and local procedures. Record the person’s wishes separately.
+**Another way forward.** If care has already begun, ask the team to explain current options and local procedures. Record the person’s wishes separately.
+
+**[Evidence and experience · E21](../evidence.md#e21)　Who knows what care I would want?**
+
+**Randomized trial**　An Australian hospital randomized 309 older patients. Among the 56 who died within six months, care wishes were known and respected for 25 of 29 in the facilitated planning group and 8 of 27 receiving usual care. [BMJ · 2010 · c1345](https://pmc.ncbi.nlm.nih.gov/articles/PMC2844949/)
+
+**What this can tell us**　The denominator is those 56 people. The study involved trained support at one hospital. Check the local rules on representation and legal documents with a qualified professional.
+
+**Published account**　When a daughter asked her father what he wanted for Father’s Day, he asked her to write down her own care wishes. He had chosen his wife as his healthcare proxy in the US, hoping to spare his family some guesswork. [The Conversation Project · A father’s account](https://theconversationproject.org/tcp-blog/because-im-a-dad/)
+
+> If you had five minutes, what would you most want your family to understand?
 
 **A question for readers.** Which task did you divide up early that left you free to sit with them later?
 
@@ -208,7 +278,17 @@ Original topic “Planning care with a relative” · Suggested ages 45–55 · 
 
 **Try this in 10 minutes.** List three situations. For each, name a person or established service you could ask for help.
 
-**If the moment has passed.** Start with one mutual agreement. Ask the other person first, then make a backup plan.
+**Another way forward.** Start with one mutual agreement. Ask the other person first, then make a backup plan.
+
+**[Evidence and experience · E30](../evidence.md#e30)　Does a weekly call make people less lonely?**
+
+**Systematic review**　A review of 60 studies found modest reductions in loneliness associated with some group treatments and internet skills training for older adults living in the community. There was too little evidence to draw conclusions about telephone programmes. [Loneliness review · PMC11074098](https://pmc.ncbi.nlm.nih.gov/articles/PMC11074098/)
+
+**What this can tell us**　An uncertain average effect leaves room for a meaningful call. The type of contact one person enjoys may feel wrong for another.
+
+**Published account**　A retired teacher lived with her cat in rural England after her husband died. She was sceptical when someone suggested a regular phone friend. They got along from the beginning and became good friends over the years. [Age UK · Telephone friendship interview](https://www.ageuk.org.uk/discover/2023/june/crucial-connections/)
+
+> If you could pick one conversation to carry on next week, where would you pick it up?
 
 **A question for readers.** What do you most wish you had arranged before living on your own?
 
@@ -232,7 +312,9 @@ Original topic “Single life and support” · Suggested ages 22–35 · [Plan 
 
 **Try this in 15 minutes.** Each partner can name one kind of welcome help and one decision to keep. Talk about how you will explain it.
 
-**If the moment has passed.** Try a new arrangement in one situation. The rest of the family history can wait.
+**Another way forward.** Try a new arrangement in one situation. The rest of the family history can wait.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which small household rule eased an argument between generations?
 
@@ -254,7 +336,9 @@ Original topic “Boundaries with extended family” · Suggested ages 25–35 �
 
 **Try this in 15 minutes.** Put a pickup clash and a sick day onto a weekly calendar. Write down who could take over.
 
-**If the moment has passed.** If the child has arrived, start with the hardest stretch of the day. Tackle other arrangements later.
+**Another way forward.** If the child has arrived, start with the hardest stretch of the day. Tackle other arrangements later.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Who was missing from the original plan but ended up doing the most?
 
@@ -278,7 +362,9 @@ Original topic “Growing a family” · Suggested ages 30–45 · [Plan my next
 
 **Try this in 10 minutes.** Agree on a way to stay in touch that suits you both. Reserve a regular activity of your own.
 
-**If the moment has passed.** If you rarely speak these days, try a greeting that does not require an immediate reply.
+**Another way forward.** If you rarely speak these days, try a greeting that does not require an immediate reply.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What did you rediscover for yourself after your child left home?
 
@@ -302,7 +388,9 @@ Original topic “After children leave home” · Suggested ages 50–65 · [Pla
 
 **Try this in 10 minutes.** Name one thing that has to happen today and one thing you could ask someone to do beside you.
 
-**If the moment has passed.** Give yourself room to change your mind. Verify important paperwork separately and seek professional support when needed.
+**Another way forward.** Give yourself room to change your mind. Verify important paperwork separately and seek professional support when needed.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** During the hardest week, what did someone do that helped without intruding?
 
@@ -326,7 +414,9 @@ Original topic “Life after separation or bereavement” · Suggested ages 40�
 
 **Try this in 10 minutes.** Pick a public event around a shared interest. Bring one specific question you would like to ask.
 
-**If the moment has passed.** Start by showing each other how you do something. Neither of you needs to take the role of teacher.
+**Another way forward.** Start by showing each other how you do something. Neither of you needs to take the role of teacher.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What did a friend much older or younger than you change your mind about?
 
@@ -348,7 +438,17 @@ Original topic “Friendship across generations” · Suggested ages 35–55 · 
 
 **Try this in 15 minutes.** With permission, write down a person, an event and an approximate year for one old object.
 
-**If the moment has passed.** Record what you know. Separate guesses from firsthand memories and ask before sharing images.
+**Another way forward.** Record what you know. Separate guesses from firsthand memories and ask before sharing images.
+
+**[Evidence and experience · E20](../evidence.md#e20)　Who still remembers that lullaby?**
+
+**Guidance**　The Library of Congress offers prompts for family interviews, including asking about songs a parent used to sing to a child. A sound or a photograph can open a conversation. [Library of Congress · Family prompts](https://blogs.loc.gov/families/2020/09/preserving-family-stories/)
+
+**What this can tell us**　These are prompts with no age requirement. Ask whether the person wants to talk. Get separate permission to record, keep or publish anything.
+
+**Published account**　A writer remembers hearing very little from a grandfather about the war until the family gathered around a television documentary in 1998. Looking back, the writer wished they had asked more questions and recorded his voice. [Library of Congress · Staff essay](https://blogs.loc.gov/folklife/2020/12/vhp-collections-we-love-john-boylan-kenneth-tinsley-and-anthony-lopez/)
+
+> What object brings out the same family story every time?
 
 **A question for readers.** If you could write a label for only one family object, which would it be?
 
@@ -370,13 +470,15 @@ Original topic “Family history” · Suggested ages 45–65 · [Plan my next s
 
 **Try this in 15 minutes.** Ask everyone to mark when they are unavailable first. Find the gaps together.
 
-**If the moment has passed.** Arrange one definite break or shift change this week. Make it clear anyone can reopen the conversation.
+**Another way forward.** Arrange one definite break or shift change this week. Make it clear anyone can reopen the conversation.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** When did saying “I really can’t today” change the family schedule?
 
 [Public posts](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W095) · [Missed it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W095/0) · [Went for it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W095/1) · [Still deciding](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W095/2)
 
-Related reading · [Find out what matters for your bones](../book/04-health.md#w075) · [Is a dental assessment still worth asking for?](../book/04-health.md#w061)
+Related reading · [Find out what matters for your bones](../book/04-health.md#w075) · [When should we ask about braces?](../book/04-health.md#w061)
 
 Further reading · [World Health Organization · Ageing and health](https://www.who.int/news-room/fact-sheets/detail/ageing-and-health)
 
@@ -394,7 +496,9 @@ Original topic “Help from grandparents” · Suggested ages 55–75 · [Plan m
 
 **Try this in 15 minutes.** List expenses already incurred on one page and open questions on another. Review them only with people entitled to take part.
 
-**If the moment has passed.** Keep original records. If there is a dispute, consult a qualified local professional before drawing conclusions from a group chat.
+**Another way forward.** Keep original records. If there is a dispute, consult a qualified local professional before drawing conclusions from a group chat.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which single record would have prevented the most misunderstanding?
 
@@ -416,7 +520,9 @@ Original topic “Shared family expenses and property” · Suggested ages 40–
 
 **Try this in 10 minutes.** Walk each other through a routine. Show the official channels and how to ask for help, keeping credentials private.
 
-**If the moment has passed.** If it is becoming hard for you both, arrange for a trusted person or established service to take over one task.
+**Another way forward.** If it is becoming hard for you both, arrange for a trusted person or established service to take over one task.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What did you understand only after doing one of your partner’s everyday tasks?
 
@@ -440,7 +546,9 @@ Original topic “Supporting a partner in later life” · Suggested ages 65–8
 
 **Try this in 15 minutes.** Plan for three days away. Check who is willing to help and what it would cost.
 
-**If the moment has passed.** Already have a pet? Add a backup contact and the details of your usual vet.
+**Another way forward.** Already have a pet? Add a backup contact and the details of your usual vet.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** How did an ordinary workday with a pet differ from what you had imagined?
 
@@ -462,7 +570,17 @@ Original topic “Living with a pet” · Suggested ages 20–80 · [Plan my nex
 
 **Try this in 15 minutes.** Find the contact for one local community service. Agree on a way to check in with someone you trust.
 
-**If the moment has passed.** If earlier connections have faded, a regular activity in a familiar place can help you meet people nearby.
+**Another way forward.** If earlier connections have faded, a regular activity in a familiar place can help you meet people nearby.
+
+**[Evidence and experience · E22](../evidence.md#e22)　Who would you spend a Wednesday with after retirement?**
+
+**Guidance**　The US National Institute on Aging suggests regular contact, enjoyable activities and volunteering as possible ways to stay connected. [US National Institute on Aging](https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected)
+
+**What this can tell us**　People differ in how much company they want. Returning to work was this person’s choice. Retirement need not involve another job.
+
+**Published account**　A retiree applying to become a training officer cut a four-and-a-half-page CV down to two and a half. He says much of his job is listening. The variety and the people he works with are what he enjoys. [Centre for Ageing Better · Interview](https://ageing-better.org.uk/index.php/stories/colins-story)
+
+> If you had next Wednesday free, which part would you keep for yourself and whom might you see?
 
 **A question for readers.** What independence matters most to you, and what help would you welcome?
 
@@ -486,7 +604,9 @@ Original topic “Growing older alone” · Suggested ages 60–90 · [Plan my n
 
 **Try this in 15 minutes.** If the plan changed next month, where would you live, whom would you call and what would you live on? Write it down.
 
-**If the moment has passed.** Even after a move, you can rebuild contacts and resources of your own. Put safety first if you face control or threats.
+**Another way forward.** Even after a move, you can rebuild contacts and resources of your own. Put safety first if you face control or threats.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What once seemed like a required sacrifice until you learned you could negotiate?
 
@@ -508,7 +628,9 @@ Original topic “Independence in a relationship” · Suggested ages 18–32 ·
 
 **Try this in 10 minutes.** Consider marriage, raising children and companionship separately. Write your answer today and when you might revisit each.
 
-**If the moment has passed.** You can reopen an earlier agreement. If your wishes differ, discuss boundaries and give each other room to disagree.
+**Another way forward.** You can reopen an earlier agreement. If your wishes differ, discuss boundaries and give each other room to disagree.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** When did you finally get to say your whole answer? How did others respond?
 

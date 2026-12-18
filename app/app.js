@@ -86,7 +86,7 @@ function languageURL(){
   const base=file?(en?'./LifeWindows.html':'./LifeWindows-en.html'):(en?'../':'./en/')
   let route=active()
   // Only pass known routes. Never forward query strings, free text or an arbitrary fragment.
-  if(!/^(?:(?:home|results|quiz|care|action|guide|explore)|(?:W|S)\d{3}|G[1-9]\d{0,8}|(?:stories|review|pair)(?:\/(?:W\d{3}|wall))?|me(?:\/[a-zA-Z]{1,20})?|write(?:\/W\d{3}(?:\/[0-5](?:\/(?:wall|lesson))?)?)?)$/.test(route))route='home'
+  if(!/^(?:(?:home|results|quiz|care|action|guide|explore)|evidence(?:\/E\d{2,3})?|(?:W|S)\d{3}|G[1-9]\d{0,8}|(?:stories|review|pair)(?:\/(?:W\d{3}|wall))?|me(?:\/[a-zA-Z]{1,20})?|write(?:\/W\d{3}(?:\/[0-5](?:\/(?:wall|lesson))?)?)?)$/.test(route))route='home'
   if(navAnchor()==='write'&&compose?.id&&state.drafts.some(d=>d.id===compose.id)&&!file&&!volatile&&!stale&&!broken)route='write/draft/'+compose.id
   return base+'#'+route
 }
@@ -148,13 +148,13 @@ async function copy(text){
 
 const navs=[['home','windows','查窗口'],['stories','book','故事广场'],['care','heart','重养自己'],['action','flag','重塑计划'],['me','me','我的进度']]
 function frame(at){
-  const selected=E.validWindow(at)||['explore','results','quiz','review'].includes(at)?'home':/^([SG]\d+|write|stories|pair)$/.test(at)?'stories':at
+  const selected=E.validWindow(at)||['explore','results','quiz','review','evidence'].includes(at)?'home':/^([SG]\d+|write|stories|pair)$/.test(at)?'stories':at
   $('#header').innerHTML=`<div class="bar"><a href="#home" class="wordmark"><span class="mark">${ic('windows',25)}<b></b></span>人生窗口期</a>
     <nav aria-label="主导航">${navs.map(([key,icon,text])=>`<a href="#${key}" ${selected===key?'aria-current="page"':''}>${ic(icon,19)}${text}</a>`).join('')}</nav>
     <div class="actions">${languageLink()}<a href="#explore" aria-label="检索" class="iconbtn find">${ic('search',20)}<span class="hide-phone">检索</span></a>${link('write/W085/2',ic('pen',16)+' 写故事','textlink fastwrite')}${out(GH,'GitHub','gh')}</div></div><div id="warning" role="status"></div>`
   notice()
   $('#foot').innerHTML=`<div class="bar wrap"><div><b>人生窗口期</b><div class="fine">年龄仅供索引。决定之前，先看自己的条件。</div></div>
-    <div class="flex">${link('guide','关于与隐私','textlink')}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${languageLink()}${link('review','读者挑错','textlink')}${out(GH+'/issues/new/choose','其他反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
+    <div class="flex">${link('guide','关于与隐私','textlink')}${pairLink()}${out(GH+'/tree/main/book','读手册')}<a class="textlink" href="${WEB}downloads/LifeWindows-offline.zip" download="LifeWindows-offline.zip">离线版 ZIP ${ic('download',15)}</a>${out(GH+'/discussions','自由讨论')}${languageLink()}${link('review','读者挑错','textlink')}${out(GH+'/issues/new/choose','其他反馈')}${out('https://apps.apple.com/cn/app/id6767187881','重养日记')}</div></div>`
 }
 const rows=()=>E.rank(data,state),best=()=>E.shortlist(rows(),state)
 const dueLabel=w=>state.profile.deadline?.window===w.id?'个人期限 '+state.profile.deadline.date:''
@@ -174,11 +174,22 @@ function queryForm(){
     <div class="queryactions">${submit('查我的窗口 '+ic('right',21),'btn primary big')}${link('explore','浏览全部 108 个','textlink')}</div>
     <div class="fine privacy">${ic('lock',14)}仅在本机计算。性别用来找相近的故事，不限定机会。</div>`)
 }
+function familyHelp(){
+  if(!query.situations.includes('育儿'))return ''
+  const choices=[['W061','换牙与正畸'],['W062','看不清黑板'],['W004','选专业与申请']]
+  return `<section class="familyHelp" aria-label="给家长的三个问题">
+    <strong>替孩子查？年龄填你自己的就好。</strong>
+    <div class="fine">不用填写孩子的资料。</div>
+    ${choices.map(([id,label])=>`<details><summary>${label}</summary>
+      <p>${h(win(id).step)}</p>${link(id,'打开这条 '+ic('right',15),'textlink')}</details>`).join('')}
+  </section>`
+}
+const needLabel=w=>['W004','W100'].includes(w.id)?'查本期公告':'看实际需要'
 function tagOptions(){
   const want=['转行','求职','失业','在职','考试','毕业','经济','关系','生育','育儿','照护','退休']
   const topics=T.map(t=>t.id)
   const ordered=[...want,...topics.filter(t=>!want.includes(t))].filter((k,i)=>changes||i<want.length||query.situations.includes(k))
-  return `<div class="chips">${ordered.map(k=>pill('tag',k,topic(k),query.situations.includes(k))).join('')}${btn('alltags',changes?'收起 −':'更多处境 ＋','','pill more')}</div>`
+  return `<div class="chips">${ordered.map(k=>pill('tag',k,topic(k),query.situations.includes(k))).join('')}${btn('alltags',changes?'收起 −':'更多处境 ＋','','pill more')}</div>${familyHelp()}`
 }
 function home(){
   query=structuredClone(state.profile);changes=false
@@ -199,6 +210,7 @@ function home(){
   </section>
   ${state.revisits.some(x=>!x.completed&&x.due<=now())?`<section class="return flex">${link('me/revisits','你约过自己，回来看看后来怎样了 '+ic('right'),'textlink')}</section>`:''}
   ${last?`<section class="return flex">${link('results','上次查询　'+h(profileText(state.profile))+' '+ic('right'),'textlink')}${link('me','管理记录','textlink')}</section>`:''}
+  ${pairIntro()}
   <section class="readerInvite"><div>${sub('读者挑错　/　从 W022 开始')}<h2>试写第一行，15 分钟够吗？</h2></div>
     <div class="flex">${link('review/W022',ic('pen',16)+' 帮这条挑错','btn primary')}${out(POLL,'投票选下一题')}</div></section>
   <section class="homebase">${line('从一个具体问题开始',link('write/W022/2',ic('pen')+' 写我的选择','textlink'))}
@@ -216,7 +228,7 @@ function topicTile(w){
 function phaseStrip(rr){
   const p=state.profile
   return `<div class="phasegrid">${phases.map((x,i)=>btn('phase',`<div class="stamp c${i}">${x}</div><b>${rr.filter(r=>r.stage===i).length}</b> ${ic('out',16)}`,i,'phaseTile')).join('')}</div>
-  <p class="fine">按 ${p.age} 岁查看原版分组。“快关闭”指距参考区间末尾 0–3 年。“已错过”仍有补做入口。</p>`
+  <p class="fine">按 ${p.age} 岁看这些提示。接近上沿指距参考范围上端三年以内。过了范围，所有题目仍能打开。</p>`
 }
 function resultCard(r,i){
   const w=r.w
@@ -224,7 +236,7 @@ function resultCard(r,i){
    <div class="line">${sub('0'+(i+1)+'　 '+w.area)}<span class="muted meta">${w.minutes} 分钟起</span></div>
    <h2>${link(w.id,h(w.title),'under')}</h2>
    <div class="reasons">${groups(r.reasons)}</div>
-   <p class="hint">${h(w.signal)}</p><p class="actionCopy"><b>${r.due!==null?'先核期限':r.stage===3?'现在能补':'先做一步'}</b> ${h(r.due===null?(r.stage===3?w.repair:w.step):r.due<0?'先问能否补办或改期。'+w.repair:'核实日期和变更办法。'+w.step)}</p>
+   <p class="hint">${h(w.signal)}</p><p class="actionCopy"><b>${r.due!==null?'先核期限':r.stage===3?'也可尝试':'先做一步'}</b> ${h(r.due===null?(r.stage===3?w.repair:w.step):r.due<0?'先问能否补办或改期。'+w.repair:'核实日期和变更办法。'+w.step)}</p>
    <div class="flex last">${link(w.id,'打开窗口 '+ic('right'),'btn primary small')}${link('stories/'+w.id,ic('book')+' 读故事 · 写经历','textlink small')}</div>
    </article>`
 }
@@ -244,10 +256,10 @@ function results(){
   ${close.length?`<section>${line('和你的选择一起读',link('stories','更多故事 '+ic('right'),'textlink'))}<div class="grid three">${close.map(teaser).join('')}</div></section>`:''}
   <div class="flex section">${link('action','安排今天的三步','btn primary')}${f.length?btn('result-link','分享窗口清单'):''}${link('care','先缓一缓')}</div>`
 }
-function tagPhase(w){const i=phase(w,state.profile.age);return `<span class="stamp c${i}">${phases[i]}</span>`}
+function tagPhase(w){const i=phase(w,state.profile.age);return `<span class="stamp c${i}">${w.byNeed?needLabel(w):phases[i]}</span>`}
 function indexRow(w){
   return `<div class="indexrow">
-    <a href="#${w.id}" class="rowmain"><div class="meta">${w.id} · ${w.area}　 ${w.lo}–${w.hi} 岁 ${state.status[w.id]?'　'+state.status[w.id]:''}</div>
+    <a href="#${w.id}" class="rowmain"><div class="meta">${w.id} · ${w.area}　 ${w.byNeed?needLabel(w):`${w.lo}–${w.hi} 岁`} ${state.status[w.id]?'　'+state.status[w.id]:''}</div>
     <h3>${w.title} ${ic('out',16)}</h3><p>${w.step}</p></a>
     <div class="rowend">${tagPhase(w)}<small>${w.minutes} 分钟起</small>${link('stories/'+w.id,'故事与提问','textlink small')}</div></div>`
 }
@@ -257,14 +269,14 @@ function explore(){
   const F=filters
   return `${intro('原版索引　 /　 '+state.profile.age+' 岁视角'+(state.profile.done?'':' · 示例'),'查一个窗口','试试“辞职”“买房”“父母”或编号 W022。可叠加筛选。',link('home','调整年龄与处境'))}
     <div class="filters panel">${field('关键词','search',input('search','搜索标题、处境、关键字或编号',F.q,'type="search" maxlength="90"'))}
-    <div class="selects">${[['area','领域',[['','全部领域'],...areas]],['stage','年龄阶段',[['','全部阶段'],...phases.map((x,i)=>[i,x])]],['tag','现实处境',[['','所有处境'],...T.map(t=>[t.id,t.title])]],['time','起步时间',[['','不限用时'],[5,'5 分钟内'],[10,'10 分钟内'],[15,'15 分钟内']]],['focus','查看方式',[['','按匹配排序'],['id','按原版编号'],['target','我的目标'],['hard','难以撤回'],['story','有三篇示范'],['star','已收藏']]]].map(([key,label,o])=>field(label,'f-'+key,select('f-'+key,o,F[key]))).join('')}</div></div>
+    <div class="selects">${[['area','领域',[['','全部领域'],...areas]],['stage','年龄阶段',[['','全部阶段'],...phases.map((x,i)=>[i,x])]],['tag','现实处境',[['','所有处境'],...T.map(t=>[t.id,t.title])]],['time','起步时间',[['','不限用时'],[5,'5 分钟内'],[10,'10 分钟内'],[15,'15 分钟内']]],['focus','查看方式',[['','按匹配排序'],['id','按原版编号'],['target','我的目标'],['hard','难以撤回'],['proof','有依据和亲历'],['story','有三篇示范'],['star','已收藏']]]].map(([key,label,o])=>field(label,'f-'+key,select('f-'+key,o,F[key]))).join('')}</div></div>
   <div id="matches">${matches()}</div>`
 }
 function matches(){
   const F=filters
   const all=rows().filter(({w,stage,mark})=>(!F.area||F.area===w.area)&&(!F.tag||w.tags.includes(F.tag))&&
     (F.stage===''||+F.stage===stage)&&(!F.time||w.minutes<=+F.time)&&E.termsMatch(w,F.q,T)&&
-    (F.focus==='target'?mark==='目标':F.focus==='hard'?w.weight>=80:F.focus==='story'?S.some(s=>s.window===w.id):F.focus==='star'?state.bookmarks.includes(w.id):true))
+    (F.focus==='target'?mark==='目标':F.focus==='hard'?w.weight>=80:F.focus==='proof'?forTopic(w.id).length>0:F.focus==='story'?S.some(s=>s.window===w.id):F.focus==='star'?state.bookmarks.includes(w.id):true))
   if(F.focus==='id')all.sort((a,b)=>a.w.id.localeCompare(b.w.id))
   return `<div class="line section"><h2 aria-live="polite">${all.length} 个窗口</h2>${btn('clearF','重置筛选','','textlink')}</div>
   ${F.focus==='hard'?'<p class="fine">依原 App 主观不可逆度 80 分及以上筛选，与科学风险或个人概率无关。</p>':''}
@@ -281,7 +293,7 @@ const reviewSlots=[
 ]
 function critique(w,slot,reason){
   const [key,label]=reviewSlots.find(x=>x[0]===slot)||reviewSlots[0]
-  const quote=key==='age'?`参考区间 ${w.lo}–${w.hi} 岁`:key==='step'?`约 ${w.minutes} 分钟。${w.step}`:w[key]
+  const quote=key==='age'&&w.byNeed?needLabel(w):key==='age'?`参考区间 ${w.lo}–${w.hi} 岁`:key==='step'?`约 ${w.minutes} 分钟。${w.step}`:w[key]
   const reasons=[
     key==='step'?['时间不够',`给你 ${w.minutes} 分钟，做到哪一步就该停了？`]:
       ['不够清楚','哪几个字最容易让人误解？你会怎样说？'],
@@ -348,6 +360,111 @@ function copyReview(){
 }
 
 
+// Published accounts have their own identifiers. Never include journals or live posts in this collection.
+const citations=data.evidence
+const pairCount=new Set(citations.flatMap(c=>c.windows)).size
+const forTopic=k=>citations.filter(c=>c.windows.includes(k))
+const pairRoute=c=>'evidence/'+c.id
+const pairTitle='查依据，读亲历'
+const pairLink=()=>link('evidence',pairTitle+' '+ic('right',15),'textlink small')
+const pairFeedback=c=>GH+'/issues/new?template=08-fix.yml&title='+encodeURIComponent('['+c.windows[0]+'] '+c.id+' · '+(en?'Source check':'资料核对'))
+const pairQuery={q:'',group:''}
+function ratesPlot(c){
+  if(!c.plot)return ''
+  const {labels,values}=c.plot
+  return `<figure class="ratePlot">
+    <figcaption>${h(labels[0])}</figcaption>
+    ${values.map((value,i)=>`<div class="rateRow"><span>${h(labels[i+1])}</span><strong>${value}%</strong>
+     <div aria-hidden="true"><i style="width:${value}%"></i></div></div>`).join('')}
+    <small>研究组别的比例，不能预测个人结果。</small>
+  </figure>`
+}
+function pairBox(c,solo=false){
+  return `<div class="evidenceBox" data-evidence="${c.id}">
+    <div class="pairSides">
+      <section class="basis"><div class="proofLabel">${ic('book',17)}${h(c.kind)}</div>
+        <p>${h(c.finding)}</p>
+        <p class="limit"><strong>适用边界</strong>　${h(c.limit)}</p>
+        ${out(c.sourceURL,h(c.sourceName),'sourceLink')}
+      </section>
+      <section class="account"><div class="proofLabel">${ic('bubble',17)}公开案例</div>
+        <p>${h(c.story)}</p>
+        ${out(c.caseURL,h(c.caseName),'sourceLink')}
+      </section>
+    </div>
+    ${ratesPlot(c)}
+    <p class="pairAsk">${h(c.ask)}</p>
+    <div class="line proofMeta">
+      <span class="fine">${c.id} · 核对日期 ${c.checked}</span>
+      <div class="flex">${solo?'':link(pairRoute(c),'单独读这一组','textlink small')}${out(pairFeedback(c),'纠正这组资料','textlink small')}</div>
+    </div>
+  </div>`
+}
+function topicEvidence(w){
+  const list=forTopic(w.id)
+  if(!list.length)return `<div class="noPair"><p class="fine">编辑提醒，暂未配对收录这条的依据和公开案例。</p>${pairLink()}</div>`
+  return `<section class="paired">
+    <div class="line">${sub('依据和亲历')}${link('evidence','浏览全部对照 '+ic('right',15),'textlink small')}</div>
+    <p class="fine context">年龄区间只作提醒。案例按原文转述，个体经历无法证明因果。</p>
+    ${list.map((c,i)=>i?`<details class="anotherPair"><summary>${h(c.title)}</summary>${pairBox(c)}</details>`:
+      `<h2>${h(c.title)}</h2>${pairBox(c)}`).join('')}
+  </section>`
+}
+function pairIntro(){
+  const first=citations[0]
+  return `<section class="pairCall"><div>
+    ${sub(pairTitle+'　/　'+citations.length+' 组对照')}
+    <h2>${link(pairRoute(first),h(first.title)+' '+ic('right',19),'under')}</h2>
+    <p>先看研究测了什么，再看一个家庭当时怎么选。</p>
+  </div><div class="flex">${link('W061','孩子换牙','btn small')}${link('W004','大学申请','btn small')}${link('evidence','浏览全部对照 '+ic('right',16),'textlink')}</div></section>`
+}
+function matchingPairs(){
+  const q=pairQuery.q.trim().toLowerCase()
+  const matches=citations.filter(c=>(!pairQuery.group||c.group===pairQuery.group)&&(!q||
+    [c.id,c.kind,c.title,c.finding,c.limit,c.story,c.ask,c.sourceName,c.caseName].some(t=>t.toLowerCase().includes(q))||
+    c.windows.some(k=>E.termsMatch(win(k),q,T))))
+  return `<div class="line section"><h2 aria-live="polite">${matches.length} ${matches.length===1?'组结果':'组对照'}</h2>
+      ${btn('resetPairs','清除筛选','','textlink')}</div>
+      <div class="pairListing">${matches.map(c=>`<a class="pairCard" href="#${pairRoute(c)}">
+        <div class="line">${sub(c.id+'　/　'+h(c.kind))}${ic('right',17)}</div>
+        <h3>${h(c.title)}</h3><p>${h(c.story)}</p>
+        <small>${c.windows.join(' · ')}　${h(c.sourceName)}</small>
+      </a>`).join('')||empty('没有符合全部条件的对照','试试其他词，或清除筛选。')}</div>`
+}
+function evidenceIndex(){
+  const choose=[['','全部类型'],['research','研究'],['guidance','专业指引'],['dates','特定批次公告']]
+  return `<div class="guidePairs">
+    ${intro(citations.length+' 组对照　/　'+pairCount+' 个相关窗口',pairTitle,
+      '年龄是一个提醒。先看研究回答了哪一个问题，再想想案例里的人和你有哪些不同。',link('explore','查全部窗口'))}
+    <div class="flex">${out(`${WEB}downloads/LifeWindows-evidence${en?'-en':''}.pdf`,'打印对照册 PDF')}${link('stories','读同题投稿','textlink')}</div>
+    <details class="pairMethod"><summary>研究、指引与案例，分别能说明什么？</summary>
+      <p>研究要看对象、指标和限制。专业指引给出做法。公告只适用于相应地点和批次，请复查当期原文。</p>
+      <p>公开案例来自当事人自述、访谈或机构记录，部分由服务方发布。它们和虚构示范、读者投稿分别呈现。个人经历不代表普遍结果。</p>
+      <p>涉及个人医疗、法律或财务判断，请咨询专业人士。纠错请引用公开链接，勿提交病历、儿童信息或私人日记。</p>
+    </details>
+    <div class="proofFilters">
+    ${field('搜问题或经历','pairSearch',input('pairSearch','试试整牙、第一份工作或 W004',pairQuery.q,'type="search" maxlength="80"'))}
+    ${field('资料类型','pairKind',select('pairKind',choose.map(([k,n])=>[k,n+' · '+citations.filter(c=>!k||c.group===k).length]),pairQuery.group))}
+    </div><div id="pairResults">${matchingPairs()}</div>
+  </div>`
+}
+function evidenceItem(c){
+  const ix=citations.indexOf(c),next=citations[(ix+1)%citations.length],k=c.windows[0]
+  return `<div class="pairDetail">
+    <div class="line crumbs">${link('evidence',ic('back',15)+' '+pairTitle,'textlink')}${link(pairRoute(next),'下一组 '+ic('right',15),'textlink')}</div>
+    <article class="essay">
+      ${sub(c.id+'　/　'+h(c.kind)+'　·　公开案例')}
+      <h1>${h(c.title)}</h1>
+      <p class="fine context">年龄区间只作提醒。案例按原文转述，个体经历无法证明因果。</p>
+      ${pairBox(c,true)}
+      <div class="backTopics">${c.windows.map(k=>link(k,k+' · '+h(win(k).title)+' '+ic('right',15),'textlink')).join('')}</div>
+      <div class="flex">${link('write/'+k+'/2','写下自己的选择','btn primary')}${link('stories/'+k,'读同题投稿','textlink')}</div>
+      <p class="fine">公开投稿仅限成年人。请勿填写儿童资料、真实姓名或病历。</p>
+    </article>
+  </div>`
+}
+
+
 function detail(w){
   const r=rows().find(x=>x.w===w),p=state.profile
   const mark=state.status[w.id],notes=state.notes.filter(x=>x.window===w.id)
@@ -358,15 +475,17 @@ function detail(w){
   <div class="layout"><article class="essay">
     <div class="flex">${sub(w.id+' 　 '+w.area)}${tagPhase(w)}</div><h1>${w.title}</h1>
     <p class="lede">${w.signal}</p>
+    ${w.byNeed?`<p class="fine byneed">${w.id==='W004'?'先查目标院校和地区当期日历。报名、资助、确认入学可能各有截止日。':w.id==='W100'?'看当期公告和具体岗位。网站不根据年龄认定报考资格。':'有疑问就可以问医生，评估和开始治疗可以是两件事。'}</p>`:`
     <div class="ruler"><div style="left:${w.lo}%;width:${w.hi-w.lo}%"></div><i style="left:${p.age}%"></i></div>
     <div class="line fine"><span>0 岁</span><span>参考区间 ${w.lo}–${w.hi} 岁　·　当前 ${p.age} 岁</span><span>100 岁</span></div>
-    <p class="fine">原版条目「${h(w.original)}」　·　难度 ${w.difficulty}　·　${w.weight}/100 不可逆度为原作者判断。年龄和分数只供索引。</p>
+    <p class="fine">原版条目「${h(w.original)}」　·　难度 ${w.difficulty}　·　${w.weight}/100 不可逆度为原作者判断。年龄和分数只供索引。</p>`}
     ${r.due!==null?`<p class="callout">${h(dueLabel(w))}，${h(r.reasons[0])}。${btn('cleardue','移除日期','','textlink')}</p>`:''}
+    ${topicEvidence(w)}
     <div class="essaysplit">${sub('如果再等等')}<p>${w.cost}</p></div>
     <div class="next"><div class="line">${sub('今天先试　/　约 '+w.minutes+' 分钟')}${ic('clock',20)}</div><p>${w.step}</p>
     <div class="underStep">${btn('focus','加入重塑计划 '+ic('right'),w.id,'btn primary')}
       ${link('review/'+w.id,ic('pen',15)+' 这条行不通？来挑错','textlink')}</div></div>
-    <div class="essaysplit">${sub('如果已经错过')}<p>${w.repair}</p></div>
+    <div class="essaysplit">${sub('还能怎么做')}<p>${w.repair}</p></div>
     ${w.area==='健康/身体'?'<p class="fine">本页用于整理问题。年龄段不能诊断身体情况，有不适及时就医。</p>':''}
     <div class="flex">${bookmark(w.id)}${btn('share',ic('share')+' 分享窗口',w.id,'btn small')}${btn('poster','保存问题卡',w.id,'btn small')}</div>
     ${refs.length?`<details><summary>核查与延伸阅读（${refs.length}）</summary>${refs.map(reference).join('')}</details>`:''}
@@ -397,7 +516,7 @@ function quiz(){
 function how(){
   openBox('为什么先看这几件？',`<p>如果你填过真实截止日期，先列那一件。接着尽量让每种已选处境都占一个位置。</p><p>处境直接匹配优先。再考虑目标、原版参考年龄和作者给的不可逆度。已达成和已释怀会让位给其他题目。</p>
     <p>只填年龄时按阶段选读，尽量覆盖不同领域。性别只调整相近故事的次序，所有窗口都向你开放。</p>
-    <p>原 App 的“快关闭”和“已错过”是年龄索引。真实的报名、治疗、财务与法律要求要另行核实。</p>${out(GH+'/blob/main/docs/method.md','看完整规则和来源')}`)
+    <p>年龄只帮你找题，不能判定资格。报名、答复和复诊日期要单独核实。</p>${out(GH+'/blob/main/docs/method.md','看完整规则和来源')}`)
 }
 function kindClass(k){return 'k'+Math.max(0,kinds.indexOf(k))}
 function teaser(s){
@@ -436,6 +555,7 @@ function plaza(){
   return `${intro('重启圈　/　不同人的同一道题',w?w.title:'故事广场',w?w.question:'一次错过留下了什么？一个决定又改变了什么？也欢迎把还没想明白的事带来。',link('write/'+(w?.id||'W085')+'/2',ic('pen')+' 写我的故事','btn primary')+link('me/drafts','草稿箱'))}
   ${w?`<div class="flex bottom">${link(w.id,ic('back')+' 回到窗口','textlink')}${link('stories','看全部话题','textlink')}</div>`:''}
   <div class="flex bottom">${out(POLL,'投票选下一题')}${link('review/'+(w?.id||'W022'),'挑一句行不通的建议','textlink')}</div>
+  <div class="storyProof">${ic('book',16)}${pairLink()}<small>有出处的案例在这里单独收录。</small></div>
   ${networkBar(F.window)}
   <div class="flex tabs">${['',...kinds].map(k=>pill('kind',k,k||'全部故事',F.kind===k)).join('')}</div>
   <div class="panel feedfilter${F.expanded?' expanded':''}">${field('搜索故事','sq',input('sq','标题、关键词、窗口编号',F.q,'type="search" maxlength="80"'))}
@@ -966,6 +1086,11 @@ function render(scroll=false) {
   if(k==='home')setMain(home())
   else if(k==='results')setMain(results(),'我的查询')
   else if(k==='explore')setMain(explore(),'全部窗口')
+  else if(where==='evidence')setMain(evidenceIndex(),pairTitle)
+  else if(k==='evidence'&&where.split('/').length===2&&citations.some(c=>c.id===id)){
+    const c=citations.find(c=>c.id===id)
+    setMain(evidenceItem(c),c.title)
+  }
   else if(win(k))setMain(detail(win(k)),win(k).title)
   else if(k==='review'&&(!id||win(id))&&where.split('/').length<=2)setMain(reviewPage(win(id||'W022')),'读者挑错')
   else if(k==='quiz')setMain(quiz(),'三问')
@@ -999,6 +1124,7 @@ document.addEventListener('input',e=>{
   const t=e.target,k=t.id
   if(k==='range'){ $('#age').value=t.value; query.age=+t.value }
   if(k==='age'){ $('#range').value=t.value; query.age=t.value }
+  if(k==='pairSearch'){pairQuery.q=t.value;$('#pairResults').innerHTML=matchingPairs()}
   if(k==='search'){filters.q=t.value;filters.limit=18;$('#matches').innerHTML=matches()}
   if(k==='sq'){feed.q=t.value;feed.limit=12;$('#feeditems').innerHTML=feedItems()}
   if(k==='reviewReply')$('[data-a="copyReview"]').disabled=!t.value.trim()
@@ -1013,6 +1139,7 @@ document.addEventListener('input',e=>{
 })
 document.addEventListener('change',e=>{
   const t=e.target,k=t.id
+  if(k==='pairKind'){pairQuery.group=t.value;$('#pairResults').innerHTML=matchingPairs()}
   if(k.startsWith('f-')){filters[k.slice(2)]=t.value;filters.limit=18;$('#matches').innerHTML=matches()}
   if(k.startsWith('s-')){feed[k.slice(2)]=t.value;feed.limit=12;$('.filterToggle').textContent=filterLabel();$('#feeditems').innerHTML=feedItems()}
   if(k==='reviewSlot')reviewChange(0)
@@ -1046,6 +1173,7 @@ document.addEventListener('click',async e=>{
     case 'close':closeBox();break
     case 'changeReview':if(win(id)){closeBox();go('review/'+id)}break
     case 'critique':reviewChange(j);break
+    case 'resetPairs':pairQuery.q='';pairQuery.group='';$('#pairSearch').value='';$('#pairKind').value='';$('#pairResults').innerHTML=matchingPairs();$('#pairSearch').focus();break
     case 'copyReview':await copyReview();break
     case 'tag':if(query.situations.length>=3&&!query.situations.includes(id))return toast('最多选三项，再点一次可取消。')
       query.situations=query.situations.includes(id)?query.situations.filter(k=>k!==id):[...query.situations,id];flags();break

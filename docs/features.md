@@ -10,7 +10,7 @@
 | 三问、窗口分类、目标与足迹 | [三问](https://pkuhanchao-lgtm.github.io/LifeWindows/#quiz)、[全部窗口](https://pkuhanchao-lgtm.github.io/LifeWindows/#explore) | 年龄四分组，加上词语检索、时间预算和目标筛选。可切换目标、已达成、已释怀、留下遗憾，另写私人复盘 |
 | 重养自己 | [练习页](https://pkuhanchao-lgtm.github.io/LifeWindows/#care) · [纸上版本](../book/care.md) | 六类触发、五种心情、今日判词、收藏与卡片、六步练习、八种一分钟练习、28 天计划、今日礼物、临时纸条、共情墙。用语改为允许停下和求助 |
 | 重启圈、窗口下的故事与互动 | [故事广场](https://pkuhanchao-lgtm.github.io/LifeWindows/#stories) · [同题对读](../stories/README.md) | 使用 GitHub Issues 和原帖讨论。按窗口、类型、栏目、年龄、性别、搜索词、最新和已加载热度查找。可发文、评论、引用回复、表情回应、分享链接、屏蔽和举报 |
-| 重塑人生 | [重塑计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#action) | 四种行动方向、每天三步、改写、旁白、重养提醒、复盘、完成和历史。目标或快关闭题为 30 XP，其他为 24 XP，每 100 XP 升一级。按浏览器本地日历计天 |
+| 重塑人生 | [重塑计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#action) | 四种行动方向、每天三步、改写、旁白、重养提醒、复盘、完成和历史。目标或临近参考区间上沿的题目为 30 XP，其他为 24 XP，每 100 XP 升一级。按浏览器本地日历计天 |
 | 我的进度 | [个人记录](https://pkuhanchao-lgtm.github.io/LifeWindows/#me) | 日记、四件小事、窗口状态、近期足迹、本机共鸣和读后笔记、草稿、收藏、发帖索引、练习、行动。可导出、还原和清除 |
 | 提醒与反馈 | [设置](https://pkuhanchao-lgtm.github.io/LifeWindows/#me/settings) | 下载每日或回访日历文件，自行导入系统日历。公开反馈走 GitHub 模板。支持加密备份，无后台推送 |
 

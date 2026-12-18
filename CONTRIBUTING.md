@@ -62,3 +62,9 @@
 建议一个[新窗口](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=07-window.yml)，提交[反例或纠错](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=08-fix.yml)，也可以按 [构建说明](docs/usage.md) 发 Pull Request。正文要有现实信号、等待的代价、可逆的小动作、补救和一个能回答的问题。避免制造年龄焦虑、替读者预设性别或家庭分工。涉及健康、法律、财务和资格的内容需要附适用范围及原始来源。
 
 请以自有或已获授权的材料贡献，说明许可范围。发现数据安全问题请看 [SECURITY.md](SECURITY.md)。
+
+## 愿意帮忙核对一组资料
+
+例如你发现 E03 测的是两年后新发近视的比例，而某段话会让人误以为能直接改善现有视力。请在[反馈页](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=08-fix.yml)写明窗口编号、E 编号、原句和可查原文。涉及公告，请写清年份、地区和批次。补充案例时可只提供当事人主动公开的出处和需要核对的细节。请勿搬运全文、公开病历或上传孩子照片。
+
+自己的经历也可以直接写进[故事广场](https://pkuhanchao-lgtm.github.io/LifeWindows/#stories)。读者投稿仍归作者，未经另行同意，不摘入手册或改写成对照案例。

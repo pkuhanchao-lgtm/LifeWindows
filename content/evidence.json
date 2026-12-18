@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "E01",
+    "windows": [
+      "W061"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://www.cochrane.org/evidence/CD003452_orthodontic-treatment-prominent-upper-front-teeth-children",
+      "zh": "Cochrane · CD003452",
+      "en": "Cochrane · CD003452"
+    },
+    "account": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10675844/",
+      "zh": "临床病例 · 2023",
+      "en": "Clinical report · 2023"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "先去看看，就得马上戴牙套吗？",
+      "finding": "一份系统综述研究了上门牙明显前突的孩子。较早使用功能矫治器的 161 名孩子里，31 人出现新的门牙外伤。等到青春期再治疗的 171 人里，有 51 人出现新的门牙外伤。证据的确定性为中等。",
+      "limit": "这组数字说的是门牙外伤，无法预测外貌变化，也不适用于所有牙齿不齐的孩子。有些情况评估后可以先观察。",
+      "story": "一位 11 岁的女孩自己在意上门牙太靠前。医生先检查咬合和颌骨关系，分阶段处理，先用功能矫治器，之后才用固定矫治器微调。这里的 11 岁是她就诊时的年龄。",
+      "ask": "如果是你小时候，会希望大人先听你说哪一种不舒服？"
+    },
+    "en": {
+      "title": "Does a checkup mean braces right away?",
+      "finding": "A Cochrane review looked at children with prominent upper front teeth. New injuries to the front teeth occurred in 31 of 161 children treated early with functional appliances and 51 of 171 treated later. The evidence was of moderate certainty.",
+      "limit": "The figures concern injury. They cannot predict appearance or apply to every uneven smile. Monitoring may be appropriate after an assessment.",
+      "story": "An 11-year-old girl was concerned that her front teeth stuck out. The team assessed her bite and jaws, used a functional appliance and later fitted fixed braces for finer adjustments. Eleven was her age at the visit.",
+      "ask": "What would you have wanted an adult to ask about your own discomfort?"
+    },
+    "rates": {
+      "percent": [
+        19.3,
+        29.8
+      ],
+      "zh": [
+        "新发门牙外伤的比例",
+        "较早治疗",
+        "青春期再治"
+      ],
+      "en": [
+        "New front-tooth injuries",
+        "Early treatment",
+        "Later treatment"
+      ],
+      "denominators": [
+        [
+          31,
+          161
+        ],
+        [
+          51,
+          171
+        ]
+      ]
+    }
+  },
+  {
+    "id": "E02",
+    "windows": [
+      "W061"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202401/t20240109_3530173.html",
+      "zh": "北京卫健委 · 2024",
+      "en": "Beijing Health Commission · 2024"
+    },
+    "account": {
+      "url": "https://fsdeyy.hnsyu.edu.cn/info/1036/2383.htm",
+      "zh": "邵阳学院附属第二医院 · 2020",
+      "en": "Shaoyang University hospital · 2020"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "要等牙都换完了再问吗？",
+      "finding": "北京卫健委的科普区分了不同的咬合问题。换牙时下前牙轻度拥挤很常见，多数不必马上矫治。有些咬合异常则值得在换牙完成前评估。",
+      "limit": "不同问题的干预时机不同。下文涉及反颌，和上门牙前突的研究对象不同。具体安排由口腔专业人员评估。",
+      "story": "一位家长听说要满 12 岁才能矫牙，到了这个年龄才带女儿去问。医院记录的是严重反颌，医生建议分阶段治疗。报道没有说明如果更早就诊，结果会怎样。",
+      "ask": "如果医生说先观察，你最想问清哪个变化需要提前回来？"
+    },
+    "en": {
+      "title": "Should we wait for all the adult teeth to come in?",
+      "finding": "Beijing’s health authority distinguishes between different bite problems. Mild crowding of the lower front teeth is common while teeth are changing and often needs no immediate treatment. Some bite problems warrant an earlier assessment.",
+      "limit": "The child in this report had an underbite, a different condition from prominent upper front teeth. A dental professional can assess timing for the individual child.",
+      "story": "A parent believed braces had to wait until age 12. When the family came in at that age, the team found a severe underbite and recommended treatment in stages. The account cannot tell us what an earlier visit would have changed.",
+      "ask": "If the plan is to watch and wait, which changes should bring you back sooner?"
+    }
+  },
+  {
+    "id": "E03",
+    "windows": [
+      "W062"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://www.cochrane.org/evidence/CD013549_what-are-benefits-and-risks-interventions-increase-time-spent-outdoors-preventing-incidence-and",
+      "zh": "Cochrane · CD013549",
+      "en": "Cochrane · CD013549"
+    },
+    "account": {
+      "url": "https://visiontolearn.org/opinion-pieces/giving-kids-a-view-to-a-better-future/",
+      "zh": "Vision To Learn",
+      "en": "Vision To Learn"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "看不清黑板，为什么没能马上配眼镜？",
+      "finding": "一份系统综述汇总了三项增加户外时间的随机试验，共 2,104 名儿童。两年后，干预组新发近视的比例为 22.5%，对照组为 26.7%。证据的确定性为中等。",
+      "limit": "不同随访时间的结果并不完全一致。预防近视和诊断视力变化是两个问题。已经看不清时，请及时接受专业评估。",
+      "story": "一位五年级学生看不清黑板，家里当时负担不起眼镜。流动眼科服务到了学校，她和同学才领到了免费的眼镜。这里差的一步是能用得起的服务。",
+      "ask": "如果当年有过类似的经历，谁先发现了？最难解决的又是哪一步？"
+    },
+    "en": {
+      "title": "When the board goes blurry",
+      "finding": "A review pooled three randomized trials with 2,104 children. At two years, 22.5% in groups offered more outdoor time had developed myopia, compared with 26.7% in the comparison groups. The evidence was of moderate certainty.",
+      "limit": "Findings varied by follow-up time. Prevention cannot tell us why one child cannot see clearly. A change in vision calls for timely professional assessment.",
+      "story": "A fifth grader struggled to see the board. Her family could not afford glasses. When a mobile vision service came to school, she received glasses at no cost along with her classmates. Access was the missing step.",
+      "ask": "Who first noticed a problem when you were at school? What made it hard to get help?"
+    },
+    "rates": {
+      "percent": [
+        22.5,
+        26.7
+      ],
+      "zh": [
+        "两年内新发近视的比例",
+        "增加户外时间",
+        "对照组"
+      ],
+      "en": [
+        "New myopia at two years",
+        "More time outdoors",
+        "Comparison"
+      ]
+    }
+  },
+  {
+    "id": "E04",
+    "windows": [
+      "W004",
+      "W006"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2025/2025_zt10/wd/gkwd_tbcl/202506/t20250604_1192916.html",
+      "zh": "教育部 · 阳光高考 2025",
+      "en": "China’s Ministry of Education · 2025"
+    },
+    "account": {
+      "url": "https://www.xljk.sdu.edu.cn/info/1008/10681.htm",
+      "zh": "山东大学 · 学生自述",
+      "en": "Shandong University · Student account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "爱读小说，就该报中文系吗？",
+      "finding": "教育部的志愿填报指引把个人兴趣、学校条件、专业学习和就业方向放在一起考虑。看一门必修课具体怎么上，是把兴趣和专业放到一起比较的一种办法。",
+      "limit": "指引没有替你给几个因素排顺序。录取要求和时间仍需查当年所在省份和学校的文件。",
+      "story": "一名学生填志愿时把中文放在了每所学校的第一位。没录到后本来想转专业。花了近一年了解课程细节、竞争和自己喜欢的课堂，最后连转专业的名都没报。",
+      "ask": "你第一次发现喜欢一件事和愿意天天做它有差别，是什么时候？"
+    },
+    "en": {
+      "title": "I love novels. Should I study literature?",
+      "finding": "China’s education ministry suggests weighing interests, the institution, the subject and possible work. One way to compare those factors is to look at what a required course actually involves.",
+      "limit": "The guidance does not assign your priorities. Check this year’s requirements and dates with your province and the university.",
+      "story": "A student put Chinese first at every school on the application list. After missing out, the student planned to switch majors. Nearly a year of looking into the classes, the competition and the courses worth keeping led to a decision to skip the transfer application.",
+      "ask": "When did you first notice a gap between enjoying something and wanting to do it every day?"
+    }
+  },
+  {
+    "id": "E05",
+    "windows": [
+      "W004"
+    ],
+    "kind": "trial",
+    "source": {
+      "url": "https://www.nber.org/papers/w15361",
+      "zh": "NBER · FAFSA 实验",
+      "en": "NBER · FAFSA experiment"
+    },
+    "account": {
+      "url": "https://collegepossible.org/news/how-first-gen-student-ingrid-found-her-way-to-st-edwards-university/",
+      "zh": "College Possible · 学生访谈",
+      "en": "College Possible · Student profile"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "在美国申请大学，最难填的是哪一格？",
+      "finding": "美国一项随机实验给部分中低收入家庭提供联邦助学金申请表填写帮助和资助信息，申请和入学都增加了。只告知可能获得的金额，对交表率没有发现显著效果。",
+      "limit": "实验研究助学申请，不能据此推断被某所学校录取的概率。助学、学校申请及补交材料的日期可能不同。",
+      "story": "一位家里第一代大学生在高中食堂看见咨询桌，好几次没敢上前。总看见同一位工作人员，她终于过去问了一句。后来辅导员陪她理清了申请文书和助学手续。",
+      "ask": "你是被哪张表卡住的？当时最希望有人坐在旁边帮你看哪一格？"
+    },
+    "en": {
+      "title": "Which box on the college form stopped you?",
+      "finding": "In a US randomized experiment, low- and moderate-income families offered hands-on FAFSA help and aid information were more likely to file and enroll. An estimate of potential aid alone had no significant effect on filing.",
+      "limit": "The experiment concerned financial aid. It cannot predict admission to any college. Check separate dates for applications, aid and supporting documents.",
+      "story": "A first-generation student kept passing an information table in her high school cafeteria. Seeing the same person there made it easier to walk up one day. A coach later helped her make sense of essays and financial aid.",
+      "ask": "Which box would you have liked someone to sit down and work through with you?"
+    }
+  },
+  {
+    "id": "E06",
+    "windows": [
+      "W100"
+    ],
+    "kind": "notice",
+    "source": {
+      "url": "https://shanghai.chinatax.gov.cn/xxgk/rsxx/202610/t481763.html",
+      "zh": "国家公务员局 · 2027 年度公告",
+      "en": "China · 2027 civil service notice"
+    },
+    "account": {
+      "url": "https://finance.sina.com.cn/roll/2025-10-17/doc-infuexsi1503643.shtml",
+      "zh": "时代周报采访 · 2025",
+      "en": "Time Weekly interview · 2025"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "同一场考试，有两个截止日",
+      "finding": "以中国内地中央机关 2027 年度招录为例。公告的一般年龄条件为 18 至 38 周岁，另列出生月份和例外。注册认证于 2026 年 10 月 23 日 18 时截止，提交报考申请于次日 18 时截止。",
+      "limit": "这两个日期都已过去。下一轮、地方考试和具体职位可能不同。先核对当期公告和职位表，别用一个年龄替自己下结论。",
+      "story": "另一年度的报道里，一位 36 岁的前程序员已在离家几百公里的乡镇学校工作。入职才一个月，看到招录年龄调整，又开始考虑报考。他要权衡的是现有的工作和再试一次的代价。",
+      "ask": "你查到过哪条资格要求，让你改变了报或不报的决定？"
+    },
+    "en": {
+      "title": "One exam, two closing dates",
+      "finding": "In mainland China’s 2027 central civil service cycle, the usual age range was 18–38, with birth-month rules and exceptions. Registration and verification closed at 6 pm on 23 October 2026. Applications closed 24 hours later.",
+      "limit": "Both dates have passed. Local recruitment, individual jobs and future cycles can differ. Read the current notice and job list before ruling yourself out.",
+      "story": "In a report about a different cycle, a 36-year-old former programmer had just started working at a rural school hundreds of kilometres from home. A change in age rules made him consider applying again, a month into the job.",
+      "ask": "Which eligibility rule changed your mind about applying?"
+    }
+  },
+  {
+    "id": "E07",
+    "windows": [
+      "W022",
+      "W027"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/realistic-job-previews",
+      "zh": "美国人事管理局 · 岗位预览",
+      "en": "US OPM · Realistic job previews"
+    },
+    "account": {
+      "url": "https://www.careershifters.org/success-stories/from-social-research-to-garden-design",
+      "zh": "Careershifters · 转行者自述",
+      "en": "Careershifters · Career interview"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "把喜欢园艺的那天，过成上班的一天",
+      "finding": "美国人事管理局建议让候选人了解岗位真实的工作条件和任务，包括不那么吸引人的部分。可以问对方，上周二最长的一段时间花在哪里？",
+      "limit": "这是了解岗位的方法。没有研究保证试写一行、体验一天就足以决定转行。",
+      "story": "一位社会研究员把原来的工时压到四天，空出一天去当地一处历史建筑的花园做志愿者。她想试的，是自己享受的园艺变成工作后，还会不会喜欢。",
+      "ask": "你上岗后才知道，最耗时间的工作其实是什么？"
+    },
+    "en": {
+      "title": "Would you still enjoy gardening on the clock?",
+      "finding": "The US Office of Personnel Management recommends showing applicants the actual tasks and trade-offs of a job. Try asking what took up most of last Tuesday.",
+      "limit": "A realistic preview can inform a decision. A single task or day cannot settle whether a career will suit you.",
+      "story": "A social researcher compressed her work into four days. On her day off, she volunteered in the garden of a local heritage property to see how a favourite pastime felt as a working day.",
+      "ask": "What took up most of your time once you started the job?"
+    }
+  },
+  {
+    "id": "E08",
+    "windows": [
+      "W028",
+      "W024"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.gov.uk/government/publications/employer-guidance-helping-people-return-to-work/employer-guidance-helping-people-return-to-work",
+      "zh": "英国政府 · 返岗支持指引",
+      "en": "UK government · Returner guidance"
+    },
+    "account": {
+      "url": "https://equalities.blog.gov.uk/2020/11/05/returning-to-work/",
+      "zh": "英国平等事务部门 · 本人自述",
+      "en": "UK Equality Hub · First-person account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "八年后，想回去的还是那份工作吗？",
+      "finding": "英国给雇主的返岗指引提到教练、导师和同伴支持。重新找工作时，有人陪着梳理技能和限制，可以是第一步。",
+      "limit": "这是项目设计建议。能否找到合适岗位，还受到照护时间、机会与行业条件影响。",
+      "story": "一位母亲离开职场八年，准备回去时和导师从“过去喜欢工作里的什么”聊起。她发现自己现在更看重能帮助身边的人，后来开始上心理咨询相关的课程。",
+      "ask": "隔了一段时间再出发，你保留了哪项老本事，又放下了哪个旧目标？"
+    },
+    "en": {
+      "title": "Eight years later, do I still want my old job?",
+      "finding": "UK guidance for employers suggests coaching, mentoring and peer networks for people returning to work. Talking through skills and constraints is one possible first step.",
+      "limit": "These are suggestions for programme design. Childcare, local opportunities and the sector also shape who can return.",
+      "story": "After eight years away, a mother and her mentor went back to the parts of her old job she enjoyed. Helping others now mattered more to her. She began a counselling course that built on parts of her previous work.",
+      "ask": "Which skill did you keep? Which old goal did you let go?"
+    }
+  },
+  {
+    "id": "E09",
+    "windows": [
+      "W101"
+    ],
+    "kind": "field",
+    "source": {
+      "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/age-discrimination-and-hiring-older-workers/",
+      "zh": "旧金山联储 · 招聘实验",
+      "en": "Federal Reserve Bank of San Francisco"
+    },
+    "account": {
+      "url": "https://ageing-better.org.uk/index.php/stories/denises-voice-ageism-recruitment",
+      "zh": "英国 Centre for Ageing Better · 本人自述",
+      "en": "Centre for Ageing Better · First-person account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "同一份资历，谁会觉得太多，谁又嫌少？",
+      "finding": "研究者向美国部分岗位投递了虚构简历。与年轻申请人相比，接近退休年龄的女性收到的面试回音更少。不同性别和岗位的结果有差别。",
+      "limit": "这项实验不能证明存在统一的“35 岁门槛”，也无法解释某一次没收到回复的原因。",
+      "story": "一位英国护理员说，求职时有人一听年龄，就问她能不能弯腰摸到脚趾。后来她得到一份工作，恰好因为那家人希望给母亲找一位年长的护理员。",
+      "ask": "你在哪份工作里发现，多走过的这几年恰好派上了用场？"
+    },
+    "en": {
+      "title": "Who actually values those years of experience?",
+      "finding": "Researchers sent fictitious applications to selected US jobs. Women near retirement age received fewer callbacks than younger women. Patterns varied across occupations and by gender.",
+      "limit": "The study cannot establish a cutoff at 35 or explain a particular unanswered application.",
+      "story": "When a British carer mentioned her age, one company asked whether she could touch her toes. A family later hired her precisely because they wanted an older carer for their mother.",
+      "ask": "In which job did those extra years come in handy?"
+    }
+  },
+  {
+    "id": "E10",
+    "windows": [
+      "W003",
+      "W102"
+    ],
+    "kind": "field",
+    "source": {
+      "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+      "zh": "QJE · 2025 · qjae044",
+      "en": "QJE · 2025 · qjae044"
+    },
+    "account": {
+      "url": "https://www.local.gov.uk/case-studies/barking-and-dagenham-council-bd-notes-house-developed-ai-app",
+      "zh": "英国地方政府协会 · BD Notes",
+      "en": "Local Government Association · BD Notes"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "把会议记录整理完，今天还能剩多少时间？",
+      "finding": "研究者跟踪一家公司分批引入生成式 AI 助手的过程。在 5,172 名客服人员中，每小时解决的问题数平均增加 15%，经验较少的员工获益更大。",
+      "limit": "这是特定客服场景下的平均值。换一份工作，整理、复核和纠错用了多久，都得另算。不要把客户隐私交给未经批准的工具。",
+      "story": "在伦敦一个区，工作人员把散乱的会议记录整理成支持计划，有时要花上几个小时。团队做了 BD Notes，用模板生成结构化初稿。这是当地团队自己的记录。",
+      "ask": "你试过交给 AI 的哪一步，算上返工以后还划算？"
+    },
+    "en": {
+      "title": "How much of the afternoon goes into meeting notes?",
+      "finding": "A study tracked the rollout of a generative AI assistant to 5,172 customer support agents at one company. Issues resolved per hour rose by 15% on average, with larger gains for less experienced workers.",
+      "limit": "This average belongs to one setting. Count review time and rework in your own workflow. Keep private records out of unapproved tools.",
+      "story": "In a London borough, staff could spend hours turning meeting notes into support plans. The council built BD Notes to turn unstructured material into a draft using templates. This is the team’s own account.",
+      "ask": "Which task was still worth handing off after you counted the corrections?"
+    }
+  },
+  {
+    "id": "E11",
+    "windows": [
+      "W032"
+    ],
+    "kind": "trial",
+    "source": {
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249",
+      "zh": "Management Science · 10.1287/mnsc.2018.3249",
+      "en": "Management Science · 10.1287/mnsc.2018.3249"
+    },
+    "account": {
+      "url": "https://www.ycombinator.com/blog/the-airbnbs",
+      "zh": "Paul Graham · Y Combinator",
+      "en": "Paul Graham · Y Combinator"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "见到用户以后，原来的猜想还剩多少？",
+      "finding": "一项随机试验跟踪了 116 家意大利初创公司。两组都接受了获取市场反馈的培训，额外练习提出和检验假设的团队更常改变原来的点子。",
+      "limit": "改变方向不等于赚钱。这项研究也没说，照着一家成功公司的做法就能成功。",
+      "story": "据创业导师回忆，Airbnb 创始人租了相机，亲自去纽约给房东拍房间。跟房东坐下来聊，才知道不少人指望这笔收入交房租。房间拍完了，做这件事对谁重要也更清楚了。",
+      "ask": "哪次跟用户见面以后，你把原计划中的一件事删了？"
+    },
+    "en": {
+      "title": "What was left of the idea after meeting users?",
+      "finding": "A randomized trial followed 116 Italian startups. Both groups learned how to obtain market feedback. Teams also taught to state and test hypotheses were more likely to change their original idea.",
+      "limit": "Changing direction does not guarantee profit. Copying a successful company is no guarantee either.",
+      "story": "An early adviser remembers Airbnb’s founders renting a camera and visiting hosts in New York to photograph rooms. Sitting down with them revealed that many depended on the income to make rent.",
+      "ask": "Which part of a plan did you drop after talking to a user?"
+    }
+  },
+  {
+    "id": "E12",
+    "windows": [
+      "W041",
+      "W044"
+    ],
+    "kind": "survey",
+    "source": {
+      "url": "https://www.consumerfinance.gov/data-research/research-reports/emergency-savings-financial-security-insights-from-making-ends-meet-survey-and-consumer-credit-panel/",
+      "zh": "美国消费者金融保护局 · 2022",
+      "en": "Consumer Financial Protection Bureau · 2022"
+    },
+    "account": {
+      "url": "https://americasaves.org/resource-center/saver-tips-and-stories/getting-out-of-debt/",
+      "zh": "America Saves · 储户经历",
+      "en": "America Saves · Saver story"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "第一笔备用钱，能帮你撑过哪笔账？",
+      "finding": "美国消费者金融保护局把问卷和信贷记录放到一起分析。应急储蓄水平不同的家庭，在支付日常开销和按时还款方面也有明显差别。",
+      "limit": "这是一种关联。收入不足和固定开销本身就会限制储蓄能力。没有适用于每个家庭的统一金额。",
+      "story": "一位经历家庭变故、失去住处的储户参加了预算课程。起初她连每周 10 美元都觉得拿不出，后来安排每周自动存一笔。一年后，这笔钱有了 520 美元。",
+      "ask": "回想上一次手头突然紧了，哪笔钱能让你少做一个艰难的选择？"
+    },
+    "en": {
+      "title": "What would a first small reserve have covered?",
+      "finding": "A US survey linked to credit records found substantial differences in meeting expenses and keeping up with payments across levels of emergency savings.",
+      "limit": "An association cannot establish cause on its own. Low income and fixed expenses can make saving hard. There is no single target for every household.",
+      "story": "A saver who had lost her home after a family crisis took a budgeting class. Even $10 a week felt out of reach. She arranged regular deposits and had $520 after a year.",
+      "ask": "Last time money was tight, which expense would you most have liked to cover without a difficult trade-off?"
+    }
+  },
+  {
+    "id": "E13",
+    "windows": [
+      "W043",
+      "W103"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-are-some-of-the-financial-considerations-of-buying-a-home-en-119/",
+      "zh": "美国消费者金融保护局 · 买房前的考虑",
+      "en": "US CFPB · Buying a home"
+    },
+    "account": {
+      "url": "https://www.habitat.org/stories/habitat-houses-open-doors-new-opportunities",
+      "zh": "Habitat for Humanity · 家庭访谈",
+      "en": "Habitat for Humanity · Family profile"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "房子离学校四十分钟，谁在付这段路的代价？",
+      "finding": "美国消费者金融保护局提醒买房人，除了比较月供和租金，还要考虑预计住多久、买卖费用、税费和维护支出。",
+      "limit": "税费和贷款条件因地区而异。下面的家庭获得了特定项目的可负担贷款，不能据此判断一般市场上买或租哪个更省。",
+      "story": "一位单亲母亲兼着两份工，租的房子离工作和孩子上学的镇子有四十分钟车程。后来有了负担得起的住房贷款，在孩子的小学做一份全职就够了。孩子放学时，她也能回家。",
+      "ask": "你愿意为一天里哪一段能和家人一起过的时间，换个住处？"
+    },
+    "en": {
+      "title": "Who pays for a forty-minute drive to school?",
+      "finding": "The US consumer regulator suggests looking beyond rent and mortgage payments to how long you expect to stay, transaction costs, taxes and maintenance.",
+      "limit": "Costs and lending rules vary locally. This family had access to a specific affordable mortgage programme. Their experience cannot settle a rent-or-buy decision elsewhere.",
+      "story": "A single mother held two part-time jobs. Her rental was a forty-minute drive from the town where she worked and her children went to school. With an affordable Habitat mortgage, one full-time job at the school was enough. She could be home when the children got back.",
+      "ask": "Which part of the day would you move to get back?"
+    }
+  },
+  {
+    "id": "E14",
+    "windows": [
+      "W056",
+      "W010"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam",
+      "zh": "美国联邦贸易委员会 · 2024",
+      "en": "US Federal Trade Commission · 2024"
+    },
+    "account": {
+      "url": "https://www.li-xian.gov.cn/zwgk/public/6616363/3157527441.html",
+      "zh": "湖南澧县公安局 · 2025",
+      "en": "Li County police · 2025"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "电话里说“保护存款”，为什么还要把钱交出去？",
+      "finding": "美国联邦贸易委员会提示，突然来电要求转走或交出钱款来“保护资金”，是典型骗局。挂断电话，用自己独立查到的官方号码核实。",
+      "limit": "报案和止付办法因所在地而异。已经付款要尽快联系银行和当地警方，能否追回没有保证。",
+      "story": "湖南一位老人赶到银行，要把两笔定期存款转成活期。来电者自称外地警察，说会派人上门取走现金存进“安全账户”。银行联系了警方和家属，在交出 12 万元之前拦了下来。",
+      "ask": "如果家里人接到这种电话，最方便独立核实的号码放在哪儿？"
+    },
+    "en": {
+      "title": "Why would you have to hand over money to keep it safe?",
+      "finding": "The US FTC warns that unexpected requests to move or hand over money for its own protection are a scam. Hang up and use a number you found independently to check.",
+      "limit": "Reporting and payment procedures vary by location. If money has moved, contact your bank and local police promptly. Recovery is never guaranteed.",
+      "story": "An older customer in Hunan hurried to cash out two term deposits. A caller claiming to be a police officer had offered to collect the cash for a supposed safe account. Bank staff, police and relatives intervened before the customer handed over 120,000 yuan.",
+      "ask": "Where could someone in your family find a trusted number without relying on the caller?"
+    }
+  },
+  {
+    "id": "E15",
+    "windows": [
+      "W064",
+      "W076"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.nhs.uk/conditions/sleep-apnoea/",
+      "zh": "英国 NHS · 睡眠呼吸暂停",
+      "en": "NHS · Sleep apnoea"
+    },
+    "account": {
+      "url": "https://mft.nhs.uk/2025/04/10/my-life-has-been-transformed-its-a-relief-to-be-normal-again-manchester-hospital-one-of-the-first-to-use-a-revolutionary-new-treatment-that-may-help-thousands-sleep-bette/",
+      "zh": "曼彻斯特大学 NHS 基金会 · 2025",
+      "en": "Manchester University NHS Foundation Trust · 2025"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "午休那半个小时，够撑完一天吗？",
+      "finding": "英国 NHS 把睡眠中呼吸时断时续、白天非常疲倦等列为值得就医评估的信号。一起生活的人有时会先注意到夜里的变化。",
+      "limit": "困倦有很多原因。把发生时间和日常影响说给医生听，单凭一段描述无法诊断睡眠呼吸暂停。",
+      "story": "一名刚换工作的人中午得睡半个小时才能撑下去，还担心新同事会怎么看他。跟朋友见面时，他也会不由自主地睡着。医院在他的就诊故事中记录了睡眠呼吸暂停。",
+      "ask": "如果要把“我最近好累”说具体，你会讲哪件小事？"
+    },
+    "en": {
+      "title": "Was half an hour at lunch enough to get through the day?",
+      "finding": "The NHS advises seeking assessment for signs such as breathing that stops and starts during sleep or severe daytime tiredness. Someone else may notice the night-time changes first.",
+      "limit": "Sleepiness has many causes. Describe the timing and daily impact to a clinician. A story cannot diagnose sleep apnoea.",
+      "story": "In a new job, a man needed a half-hour nap at lunch to get through the afternoon and worried what his colleagues might think. He also fell asleep involuntarily with friends. His hospital describes his experience of sleep apnoea.",
+      "ask": "What ordinary incident would help you explain just how tired you feel?"
+    }
+  },
+  {
+    "id": "E16",
+    "windows": [
+      "W068"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.who.int/news-room/fact-sheets/detail/menopause",
+      "zh": "世界卫生组织 · 绝经",
+      "en": "World Health Organization · Menopause"
+    },
+    "account": {
+      "url": "https://www.noecpc.nhs.uk/news/world-menopause-day-2023-anne-s-story",
+      "zh": "英国 NHS · 员工自述 2023",
+      "en": "NHS · Staff account 2023"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "想说一个熟悉的名字，却怎么也想不起来",
+      "finding": "世界卫生组织指出，自然绝经多发生在 45 至 55 岁之间。过渡期体验因人而异，有些人几乎不受影响，有些人日常生活会受到明显影响。",
+      "limit": "这个范围描述人群，不能预测某个人的时间。手术和某些治疗也可能带来变化。新出现或困扰你的症状值得单独咨询。",
+      "story": "一位英国职员说，她开始找不到想说的词，记不住名字，怕同事怀疑自己的工作能力。她写下这段经历，那天有五位女性联系了她，其中一位哭了。后来她组织了每月一次的互助小组。",
+      "ask": "有哪种工作上的小调整，会让你更容易开口说出自己的需要？"
+    },
+    "en": {
+      "title": "A familiar name slips out of reach",
+      "finding": "WHO reports that natural menopause most often occurs between 45 and 55. Some people experience very little disruption during the transition. Others find it affects daily life substantially.",
+      "limit": "A population range cannot predict one person’s timing. Surgery or treatment can also bring about changes. Discuss new or troubling symptoms with a clinician.",
+      "story": "A UK employee struggled to find words and remember names. She feared colleagues would doubt her abilities. Five women contacted her the day she wrote about it, one in tears. She went on to set up a monthly support group.",
+      "ask": "What small change at work would make it easier to ask for what you need?"
+    }
+  },
+  {
+    "id": "E17",
+    "windows": [
+      "W070",
+      "W074"
+    ],
+    "kind": "trial",
+    "source": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4266388/",
+      "zh": "JAMA · LIFE 试验 · PMC4266388",
+      "en": "JAMA · LIFE · PMC4266388"
+    },
+    "account": {
+      "url": "https://www.cddft.nhs.uk/about-us/news/supporting-independence-and-preventing-falls-johns-journey-community-falls-service",
+      "zh": "英国 NHS · 社区防跌服务",
+      "en": "County Durham and Darlington NHS"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "从家里走到活动室，中间有几步？",
+      "finding": "LIFE 试验纳入 1,635 名平时少动、活动受限但能走完 400 米的 70 至 89 岁老人。平均随访 2.6 年，出现无法按要求走完 400 米的情况，活动组占 30.1%，健康教育组占 35.5%。",
+      "limit": "试验有入组条件和专业支持。这里的年龄和距离用来描述研究，不能当成个人运动处方或自行测试的目标。",
+      "story": "一位 81 岁老人反复跌倒，经评估后开始力量和平衡训练。手术后，团队重新调整了方案。他先在家里练，之后才到社区医院参加小组活动。",
+      "ask": "你最想保留下来的日常能力，是能去哪儿，做哪件事？"
+    },
+    "en": {
+      "title": "What would it take to get from home to a group class?",
+      "finding": "LIFE enrolled 1,635 sedentary adults aged 70–89 with physical limitations who could walk 400 metres. Over an average of 2.6 years, 30.1% in the activity group and 35.5% in the health education group lost the ability to complete that walk as specified.",
+      "limit": "Participants had professional support and met specific entry criteria. The ages and distance describe the study. They do not set a personal exercise target.",
+      "story": "After several falls, an 81-year-old man was assessed for balance and strength work. His team adjusted the plan after surgery. He started with sessions at home before joining classes at a community hospital.",
+      "ask": "Where do you want to be able to go, and what do you want to keep doing there?"
+    },
+    "rates": {
+      "percent": [
+        30.1,
+        35.5
+      ],
+      "zh": [
+        "随访时无法走完规定距离的比例",
+        "活动组",
+        "健康教育组"
+      ],
+      "en": [
+        "Lost ability to complete the walk",
+        "Physical activity",
+        "Health education"
+      ]
+    }
+  },
+  {
+    "id": "E18",
+    "windows": [
+      "W079"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://www.cochrane.org/evidence/CD012023_what-are-benefits-hearing-aids-mild-moderate-hearing-loss-adults-and-do-they-cause-unwanted-effects",
+      "zh": "Cochrane · CD012023",
+      "en": "Cochrane · CD012023"
+    },
+    "account": {
+      "url": "https://rnid.org.uk/2026/03/recognising-the-signs-of-hearing-loss-adams-story/",
+      "zh": "英国皇家聋人协会 · 本人自述 2026",
+      "en": "RNID · First-person account 2026"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "有多久没听见烤箱的计时声了？",
+      "finding": "一份系统综述发现，对轻至中度听力损失的成年人，助听器可能改善聆听能力，也有助于参与日常活动。相关证据的确定性为中等。",
+      "limit": "研究对象经过听力评估。一个人漏听了某个声音，无法据此判断原因或该用哪种设备。",
+      "story": "一个年轻人没听清别人说话时，会用几句准备好的话应付过去。28 岁戴上助听器，他重新听到烤箱计时器的滴答声，还有游戏手柄开机时的那一声响。",
+      "ask": "你曾经以为哪个声音是它自己消失了？"
+    },
+    "en": {
+      "title": "When did the oven timer go quiet?",
+      "finding": "A systematic review found that hearing aids probably improve listening and participation in everyday situations for adults with mild to moderate hearing loss. The evidence was of moderate certainty.",
+      "limit": "Participants had assessed hearing loss. Missing a sound cannot identify the cause or determine which device might help.",
+      "story": "A young man kept a few stock replies for conversations he could not quite follow. Getting hearing aids at 28 brought back the ticking of the oven timer and the beep of a games controller switching on.",
+      "ask": "Was there a sound you thought had simply disappeared?"
+    }
+  },
+  {
+    "id": "E19",
+    "windows": [
+      "W084"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.unicef.org/parenting/child-care/11-tips-communicating-your-teen",
+      "zh": "联合国儿童基金会 · 青少年沟通",
+      "en": "UNICEF · Talking with teens"
+    },
+    "account": {
+      "url": "https://www.unicef.org/png/stories/positive-parenting-program-preventing-violence-and-creating-positive-change-households",
+      "zh": "联合国儿童基金会 · 巴布亚新几内亚",
+      "en": "UNICEF Papua New Guinea"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "孩子今天只想跟你说开头",
+      "finding": "联合国儿童基金会建议，和青少年说话时先听他们怎么讲，用开放的问题了解感受。对方暂时不想说，也给他留点时间。",
+      "limit": "这是沟通建议。下面是另一地亲职课程参与者自己的回顾，不能把一个家庭的改变归因于某一句话。",
+      "story": "巴布亚新几内亚的一位家长回忆，以前生气就打孩子。参加课程后，这位家长停止动手，练习听孩子把话说完。家长说，家里最小的孩子也更愿意听自己说了。",
+      "ask": "小时候大人说过哪句话，让你觉得还可以再讲一点？"
+    },
+    "en": {
+      "title": "When a child only wants to tell you the beginning",
+      "finding": "UNICEF suggests listening to a teenager’s account and asking open questions about feelings. Give them space if they do not want to talk yet.",
+      "limit": "This is communication guidance. The experience alongside it comes from a different parenting programme. No single sentence explains a family’s change.",
+      "story": "In Papua New Guinea, a parent described hitting the children in anger. After a course, the parent stopped hitting and practised listening. The change that stood out was how much more the youngest child listened in return.",
+      "ask": "What did an adult say that made it feel safe to tell them a little more?"
+    }
+  },
+  {
+    "id": "E20",
+    "windows": [
+      "W085",
+      "W094"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://blogs.loc.gov/families/2020/09/preserving-family-stories/",
+      "zh": "美国国会图书馆 · 家庭访谈提示",
+      "en": "Library of Congress · Family prompts"
+    },
+    "account": {
+      "url": "https://blogs.loc.gov/folklife/2020/12/vhp-collections-we-love-john-boylan-kenneth-tinsley-and-anthony-lopez/",
+      "zh": "美国国会图书馆 · 作者回忆",
+      "en": "Library of Congress · Staff essay"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "那首哄睡的歌，还有谁会唱？",
+      "finding": "美国国会图书馆提供了家庭访谈问题，譬如问长辈记不记得以前唱给孩子的歌。一个声音、一张照片，都可以作为聊天的起点。",
+      "limit": "这是访谈方法，没有规定多大年纪之前必须完成。先问对方愿不愿意聊，录音、保存和公开也分别征得同意。",
+      "story": "一位作者回忆，自己很少听祖父讲战争。1998 年，一家人围着电视看一部纪录片，才聊起那段往事。作者遗憾的是没有再多问几句，也没有录下祖父的声音。",
+      "ask": "哪件旧东西一拿出来，家里人就会讲起同一段往事？"
+    },
+    "en": {
+      "title": "Who still remembers that lullaby?",
+      "finding": "The Library of Congress offers prompts for family interviews, including asking about songs a parent used to sing to a child. A sound or a photograph can open a conversation.",
+      "limit": "These are prompts with no age requirement. Ask whether the person wants to talk. Get separate permission to record, keep or publish anything.",
+      "story": "A writer remembers hearing very little from a grandfather about the war until the family gathered around a television documentary in 1998. Looking back, the writer wished they had asked more questions and recorded his voice.",
+      "ask": "What object brings out the same family story every time?"
+    }
+  },
+  {
+    "id": "E21",
+    "windows": [
+      "W087",
+      "W018"
+    ],
+    "kind": "trial",
+    "source": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2844949/",
+      "zh": "BMJ · 2010 · c1345",
+      "en": "BMJ · 2010 · c1345"
+    },
+    "account": {
+      "url": "https://theconversationproject.org/tcp-blog/because-im-a-dad/",
+      "zh": "The Conversation Project · 父亲自述",
+      "en": "The Conversation Project · A father’s account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "谁知道我希望别人怎么照顾我？",
+      "finding": "澳大利亚一家医院将 309 名老年患者随机分组。六个月内去世的 56 人中，照护意愿得到了解和尊重的，协助规划组 29 人中有 25 人，常规照护组 27 人中有 8 人。",
+      "limit": "分母是这 56 人。研究发生在特定医院，有专人协助。各地代理权和文件效力各有规定，需向当地专业人士核实。",
+      "story": "美国一位父亲写道，女儿问父亲节想要什么，他希望女儿写下自己的照护意愿。他也为自己选了妻子作医疗代理人，希望有一天家人不用全靠猜。",
+      "ask": "如果只能先聊五分钟，你希望家人先明白哪件对你重要的事？"
+    },
+    "en": {
+      "title": "Who knows what care I would want?",
+      "finding": "An Australian hospital randomized 309 older patients. Among the 56 who died within six months, care wishes were known and respected for 25 of 29 in the facilitated planning group and 8 of 27 receiving usual care.",
+      "limit": "The denominator is those 56 people. The study involved trained support at one hospital. Check the local rules on representation and legal documents with a qualified professional.",
+      "story": "When a daughter asked her father what he wanted for Father’s Day, he asked her to write down her own care wishes. He had chosen his wife as his healthcare proxy in the US, hoping to spare his family some guesswork.",
+      "ask": "If you had five minutes, what would you most want your family to understand?"
+    },
+    "rates": {
+      "percent": [
+        86.2,
+        29.6
+      ],
+      "zh": [
+        "照护意愿得到了解和尊重的比例",
+        "协助规划",
+        "常规照护"
+      ],
+      "en": [
+        "Wishes known and respected",
+        "Facilitated planning",
+        "Usual care"
+      ],
+      "denominators": [
+        [
+          25,
+          29
+        ],
+        [
+          8,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "E22",
+    "windows": [
+      "W040",
+      "W099"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected",
+      "zh": "美国国家老龄研究所 · 保持联系",
+      "en": "US National Institute on Aging"
+    },
+    "account": {
+      "url": "https://ageing-better.org.uk/index.php/stories/colins-story",
+      "zh": "英国 Centre for Ageing Better · 访谈",
+      "en": "Centre for Ageing Better · Interview"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "退休以后的星期三，想跟谁一起过？",
+      "finding": "美国国家老龄研究所把定期与人联系、参加感兴趣的活动和做志愿服务列为减少孤立感的可选办法。",
+      "limit": "每个人对独处和陪伴的需要都不同。重新上班是这位受访者的选择，不能推论退休后人人都要工作。",
+      "story": "英国一位退休者想应聘培训岗位，把四页半的简历剪到两页半。他说，这份工作大半时间都在听别人说话。他喜欢的正是能听到不同的事，还有一个一起做事的团队。",
+      "ask": "如果下周三不用上班，你想留给自己什么，又想约谁见一面？"
+    },
+    "en": {
+      "title": "Who would you spend a Wednesday with after retirement?",
+      "finding": "The US National Institute on Aging suggests regular contact, enjoyable activities and volunteering as possible ways to stay connected.",
+      "limit": "People differ in how much company they want. Returning to work was this person’s choice. Retirement need not involve another job.",
+      "story": "A retiree applying to become a training officer cut a four-and-a-half-page CV down to two and a half. He says much of his job is listening. The variety and the people he works with are what he enjoys.",
+      "ask": "If you had next Wednesday free, which part would you keep for yourself and whom might you see?"
+    }
+  },
+  {
+    "id": "E23",
+    "windows": [
+      "W036"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://careerforce.mn.gov/dislocatedworker",
+      "zh": "美国明尼苏达州 · CareerForce",
+      "en": "Minnesota · CareerForce"
+    },
+    "account": {
+      "url": "https://careerforce.mn.gov/so/node/112503",
+      "zh": "CareerForce · 项目参与者经历",
+      "en": "CareerForce · Participant profile"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "裁员通知刚到，除了投简历还能先问谁？",
+      "finding": "美国明尼苏达州的再就业服务面向符合条件的已被裁员的人和已接到裁员通知的人。可获得的帮助包括职业咨询、求职支持和经批准的培训。",
+      "limit": "这是当地项目的条件。其他地方先问当地公共就业服务机构。案例来自项目方，不能用来估计参加培训就能找到工作的概率。",
+      "story": "一位技术项目经理做过好几个项目，却没有相应证书。公司重组后，他通过再就业项目找到了顾问，选了培训，取得两项认证。结课后不到一个月，他收到了一份新的项目管理职位邀请。",
+      "ask": "工作刚有变动的时候，哪项你原来不知道的帮助最有用？"
+    },
+    "en": {
+      "title": "Who else could you call when a layoff notice arrives?",
+      "finding": "Minnesota’s programme for eligible displaced workers covers people who have received notice as well as those already laid off. It offers counselling, job search support and approved training.",
+      "limit": "Eligibility is local. Check with employment services where you live. A programme profile cannot tell you the odds of finding work after a course.",
+      "story": "An IT project manager had years of hands-on experience but no matching credentials. After a restructuring he met a counsellor through the programme, chose training and earned two certifications. He had an offer for another project management job less than a month after finishing.",
+      "ask": "What help did you only find out about once your job was at risk?"
+    }
+  },
+  {
+    "id": "E24",
+    "windows": [
+      "W066"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/optimizing-natural-fertility-a-committee-opinion-2021/",
+      "zh": "美国生殖医学学会 · 专业委员会意见",
+      "en": "American Society for Reproductive Medicine · Committee opinion"
+    },
+    "account": {
+      "url": "https://www.hfea.gov.uk/i-am/heterosexual-couples/kirstys-story/",
+      "zh": "英国人类受精与胚胎管理局 · 当事人自述",
+      "en": "UK HFEA · First-person account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "等待的这段时间，工作还往前走吗？",
+      "finding": "美国生殖医学学会总结了年龄与自然受孕机会的关系。男女双方的生育力都可能随年龄下降，女性的人群趋势更明显。",
+      "limit": "自然受孕的人群趋势不能推算个人的治疗结果，更不能替人决定要不要孩子。若有疑问，可以向专业人员了解自己的情况和可选路径。",
+      "story": "一位英国女性回忆，当时被告知要排两年才轮到治疗。她决定争取一次升职，让生活里还有另一件事可以期待。后来资格条件调整，等待时间减半，第一次治疗却没有成功。",
+      "ask": "当一件很想做的事没有确定的日期，你还愿意为自己保留哪项计划？"
+    },
+    "en": {
+      "title": "Do I still go for the promotion while I wait?",
+      "finding": "A professional committee reviewing natural fertility describes age-related declines in both men and women, with a more pronounced pattern in women.",
+      "limit": "Population patterns in natural conception cannot predict an individual treatment outcome or decide whether to have children. A qualified professional can help discuss individual circumstances and options.",
+      "story": "A woman in the UK was told to expect a two-year wait for treatment. She decided to go for a promotion so she had something else to focus on. An eligibility change halved the wait. The first treatment cycle was unsuccessful.",
+      "ask": "Which other plan would you want to keep while something important remains uncertain?"
+    }
+  },
+  {
+    "id": "E25",
+    "windows": [
+      "W082",
+      "W059"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://moneysmart.gov.au/family-and-relationships/relationships-and-money",
+      "zh": "澳大利亚证券和投资委员会 · Moneysmart",
+      "en": "Australian Securities and Investments Commission · Moneysmart"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/money/2013/mar/02/whats-mine-is-mine-couples-cash",
+      "zh": "《卫报》· 伴侣访谈 2013",
+      "en": "The Guardian · Couples interview 2013"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "两个人住进一套房，电费一人一半吗？",
+      "finding": "澳大利亚的 Moneysmart 建议搬到一起前先谈房租、账单和日常开支由谁负担，了解共同账户可能带来的责任。",
+      "limit": "指引只列出要讨论的内容。收入、无偿照护和各自能独立使用的钱，都可能影响两个人对公平的理解。",
+      "story": "一对伴侣在伦敦合租后，把原来只管一个人的电子表格改成两个人用。账户依然各管各的。收入占两人总收入约七成的那位，也承担了约七成的水电和网络等账单。",
+      "ask": "哪一笔小钱，最能看出两个人对“公平”的理解不一样？"
+    },
+    "en": {
+      "title": "Should we split the electricity bill down the middle?",
+      "finding": "Australia’s Moneysmart recommends talking through rent, bills and everyday costs before moving in, and understanding the responsibilities of a joint account.",
+      "limit": "The guidance leaves the actual division open. Income, unpaid care and access to independent funds can all affect what feels fair.",
+      "story": "When a couple rented together in London, they adapted a spreadsheet originally built for one. They kept separate accounts. The partner earning about 70% of their combined income covered roughly 70% of shared bills such as water, power and internet.",
+      "ask": "Which small expense first showed you had different ideas of fairness?"
+    }
+  },
+  {
+    "id": "E26",
+    "windows": [
+      "W086",
+      "W081"
+    ],
+    "kind": "interview",
+    "source": {
+      "url": "https://news.cornell.edu/stories/2020/09/pillemer-family-estrangement-problem-hiding-plain-sight",
+      "zh": "康奈尔大学 · 家庭疏远访谈研究",
+      "en": "Cornell University · Family estrangement interviews"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/commentisfree/2024/jan/08/why-i-quit-estranged-father-mother-death",
+      "zh": "《卫报》· 作者自述 2024",
+      "en": "The Guardian · Personal essay 2024"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "这次来电，我可以不接吗？",
+      "finding": "康奈尔大学介绍的研究，深访了 200 名经历过家庭疏远的人，另访谈了 100 名恢复联系的人。后者讲述了他们如何调整期待、重新来往。",
+      "limit": "能采访到成功恢复联系的人，不能推出所有人都应该和解。涉及暴力、虐待或安全顾虑，优先保护自己，需要时寻求当地支持。",
+      "story": "一位作者二十出头失去母亲后，一直希望疏远的父亲能重新走进她的生活。多年后，一次圣诞电话又让她哭到发抖。后来父亲再来电，她允许自己不接。",
+      "ask": "在一段让你为难的关系里，你想把下一次接触的主动权留给谁？"
+    },
+    "en": {
+      "title": "Do I have to pick up this time?",
+      "finding": "A Cornell research project included in-depth interviews with 200 people who had experienced estrangement and another 100 who had reconciled. The latter described how they adjusted expectations and resumed contact.",
+      "limit": "Interviewing people who reconciled cannot establish that everyone should try. Where there is abuse or danger, put safety first and seek appropriate local support.",
+      "story": "After losing her mother in her early twenties, a writer hoped her estranged father might come back into her life. Years later, a Christmas call left her shaking and in tears. She eventually gave herself permission to leave calls unanswered.",
+      "ask": "Who do you want to decide when the next conversation happens?"
+    }
+  },
+  {
+    "id": "E27",
+    "windows": [
+      "W004"
+    ],
+    "kind": "notice",
+    "source": {
+      "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+      "zh": "加州大学 · 新生申请日历",
+      "en": "University of California · First-year dates"
+    },
+    "account": {
+      "url": "https://www.universityofcalifornia.edu/news/uc-transfer-student-victor-andrade-transfer-strategy-kept-his-eyes-prize",
+      "zh": "加州大学 · 转学生访谈",
+      "en": "University of California · Transfer student profile"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "没赶上这一届，下一条路怎么走？",
+      "finding": "以加州大学 2027 年秋季新生申请为例。校方列出的申请开放日是 2026 年 8 月 1 日，提交期是 10 月 1 日至 11 月 30 日。开始准备和可以提交是两个时间点。",
+      "limit": "这是特定学年、学校系统和申请类别的日历。日期已经过去。转学另有条件，校方网页还会更新，办理前按目标届次重查。",
+      "story": "另一届的一名学生高中快毕业时，母亲遭遇车祸。他要养家、照顾家人，只好上夜班，在社区学院读晚课。后来他按转学计划选课，高中毕业五年后进了加州大学河滨分校。",
+      "ask": "如果今年去不了，哪门课或哪项资格能替下一次留住机会？"
+    },
+    "en": {
+      "title": "What if I cannot start college this year?",
+      "finding": "For fall 2027 first-year admission, the University of California listed 1 August 2026 as the day applications opened. The filing period ran from 1 October through 30 November. Preparation and submission had different start dates.",
+      "limit": "These dates have passed. They belong to one system, intake and application type. Transfer has separate rules. The calendar rolls over, so check your own cycle.",
+      "story": "In another year, a student’s mother was hurt in a crash just before he finished high school. Supporting his family meant working nights and taking evening classes at a community college. He planned a transfer and reached UC Riverside five years after high school.",
+      "ask": "If you cannot start this year, what could keep the next route open?"
+    }
+  },
+  {
+    "id": "E28",
+    "windows": [
+      "W038",
+      "W014"
+    ],
+    "kind": "cohort",
+    "source": {
+      "url": "https://www.nber.org/papers/w12159",
+      "zh": "NBER · 加拿大毕业生追踪研究",
+      "en": "NBER · Canadian graduates study"
+    },
+    "account": {
+      "url": "https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html",
+      "zh": "华龙网 · 毕业生采访",
+      "en": "Hualong.com · Graduate interview"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "秋招定下的岗位，五月底突然没了",
+      "finding": "研究者把加拿大毕业生的高校和雇佣记录联系起来。经济衰退时毕业的群体，起初收入损失明显，平均差距用了约八到十年才逐渐消退。",
+      "limit": "数据来自加拿大 1982 至 1999 年间的记录。不能给今天某个毕业生预报收入，也无法据此断言多等一年再就业更好。",
+      "story": "国内一名毕业生秋招时从五份录用意向中选了一份。临近毕业，公司通知岗位取消。她重新打开招聘网站时，校招已接近尾声，很多社招岗位又要求有经验。她一下子夹在了两种招聘之间。",
+      "ask": "那年你给自己留了哪条退路？真到要用的时候，它还在吗？"
+    },
+    "en": {
+      "title": "The job I accepted in autumn was gone by May",
+      "finding": "Researchers linked Canadian university and employment records. Graduates entering a recession experienced an initial earnings loss that took roughly eight to ten years to fade on average.",
+      "limit": "The data cover Canada from 1982 to 1999. They cannot forecast an individual’s pay today or establish that delaying a job search is preferable.",
+      "story": "A student in China chose one of five offers during autumn recruitment. Near graduation the company cancelled the position. Campus recruiting was almost over, and many other openings required experience. She found herself between two hiring cycles.",
+      "ask": "What alternative had you kept open? Was it still there when you needed it?"
+    }
+  },
+  {
+    "id": "E29",
+    "windows": [
+      "W024",
+      "W028"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/structured-interviews",
+      "zh": "美国人事管理局 · 结构化面试",
+      "en": "US OPM · Structured interviews"
+    },
+    "account": {
+      "url": "https://news.tongji.edu.cn/info/1006/80985.htm",
+      "zh": "同济大学转载《新闻晨报》· 学生采访",
+      "en": "Tongji University · Morning Post interview"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "简历上那句“沟通能力强”，能换成哪件事？",
+      "finding": "美国人事管理局介绍的结构化面试方法，会围绕岗位要求，问应聘者过去在某个情境下如何行动，或将怎样处理一项实际任务。",
+      "limit": "这是部分岗位使用的面试方式。下面的报道没有说企业采用了这套方法，学生拿到录用意向也有许多其他因素。",
+      "story": "同济大学一位应届生参加了模拟面试。几家企业的人力资源人员提醒她，自我介绍可以短一点，讲优势时分开讲，多举自己做过的事。她后来在两个汽车工程师岗位之间做选择。",
+      "ask": "你改过的哪句话，让别人终于明白你在上一份工作里做了什么？"
+    },
+    "en": {
+      "title": "What would you put in place of “strong communication skills”?",
+      "finding": "US hiring guidance describes structured interviews that ask how candidates handled a past situation or how they would approach a task related to the job.",
+      "limit": "Only some employers use this format. The account does not say these companies used it or that one change led to an offer.",
+      "story": "At a mock interview, recruiters advised a graduating Tongji University student to shorten her introduction, separate her strengths and give concrete examples. She later chose between two engineering roles in the car industry.",
+      "ask": "Which example finally helped someone understand what you did in your last job?"
+    }
+  },
+  {
+    "id": "E30",
+    "windows": [
+      "W083",
+      "W088"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074098/",
+      "zh": "社区老人孤独感系统综述 · PMC11074098",
+      "en": "Loneliness review · PMC11074098"
+    },
+    "account": {
+      "url": "https://www.ageuk.org.uk/discover/2023/june/crucial-connections/",
+      "zh": "英国 Age UK · 电话交友访谈",
+      "en": "Age UK · Telephone friendship interview"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "固定每星期聊一回，真能让人不孤单吗？",
+      "finding": "一份纳入 60 项研究的系统综述发现，部分团体干预和上网技能培训与社区老年人的孤独感小幅减轻有关。单看电话干预，研究还不足以下结论。",
+      "limit": "证据不足，仍然可以有人珍惜一通电话。对一个人有意义的交往方式，也未必适合另一个人。",
+      "story": "一位退休教师在丈夫去世后，和猫住在英国乡间。有人提议给她找位固定通话的朋友，她起初有些怀疑。电话接通后，两个人从一开始就很投缘，几年后成了好朋友。",
+      "ask": "如果只约一个人下周再聊，你想接着上次的哪句话说？"
+    },
+    "en": {
+      "title": "Does a weekly call make people less lonely?",
+      "finding": "A review of 60 studies found modest reductions in loneliness associated with some group treatments and internet skills training for older adults living in the community. There was too little evidence to draw conclusions about telephone programmes.",
+      "limit": "An uncertain average effect leaves room for a meaningful call. The type of contact one person enjoys may feel wrong for another.",
+      "story": "A retired teacher lived with her cat in rural England after her husband died. She was sceptical when someone suggested a regular phone friend. They got along from the beginning and became good friends over the years.",
+      "ask": "If you could pick one conversation to carry on next week, where would you pick it up?"
+    }
+  },
+  {
+    "id": "E31",
+    "windows": [
+      "W065",
+      "W072"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://www.cochrane.org/evidence/CD010912_workplace-interventions-methods-reducing-time-spent-sitting-work",
+      "zh": "Cochrane · CD010912",
+      "en": "Cochrane · CD010912"
+    },
+    "account": {
+      "url": "https://news.emory.edu/stories/2013/07/more-employees-trading-chairs-fit-friendly-desks",
+      "zh": "美国埃默里大学 · 员工访谈",
+      "en": "Emory University · Staff interview"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "换了升降桌，一天到底少坐了多久？",
+      "finding": "一份系统综述汇总了 10 项研究。与普通坐式办公桌相比，用升降桌的人在短期随访中平均每个工作日少坐约 100 分钟。随访最长三个月，证据质量较低。",
+      "limit": "研究测的是坐着的时间。少坐多久和疼痛能不能缓解是两件事，也没有给所有人规定站立时长。",
+      "story": "一位大学职员在办公室搬家时选了能调高度的工位。她发现一个意外的用处，几个人开小会时，正好站在一起看她的电脑屏幕。",
+      "ask": "你真正能换个姿势的机会，藏在一天里的哪个固定动作里？"
+    },
+    "en": {
+      "title": "How much less did people sit with a sit-stand desk?",
+      "finding": "A review pooled ten studies. Compared with seated desks, sit-stand desks reduced sitting by an average of about 100 minutes per workday at follow-up of up to three months. The evidence was low quality.",
+      "limit": "Time spent sitting and relief from pain are separate outcomes. The study does not prescribe a standing target.",
+      "story": "An employee at a university chose an adjustable workstation when her office moved. It found an unexpected use as a meeting spot. Small groups could gather around the raised screen to discuss their work.",
+      "ask": "Which routine task would naturally let you change position for a while?"
+    }
+  },
+  {
+    "id": "E32",
+    "windows": [
+      "W067"
+    ],
+    "kind": "review",
+    "source": {
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/document/final-evidence-summary/hypertension-in-adults-screening",
+      "zh": "美国预防服务工作组 · 血压筛查证据综述",
+      "en": "USPSTF · Blood pressure evidence review"
+    },
+    "account": {
+      "url": "https://www.essex.icb.nhs.uk/news/allan-blood-pressure-check-pharmacy-story/",
+      "zh": "英国 NHS · 埃塞克斯患者自述",
+      "en": "NHS Essex · Patient account"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "拿着第一次的血压数值，下一句该问什么？",
+      "finding": "一份证据综述汇总了 15 项初次诊室血压筛查研究，共 11,309 人。与动态血压监测相比，诊室筛查可能漏掉高血压，也可能误判。",
+      "limit": "一组数值需要结合测量情境和专业判断。遇到异常请按医护建议及时处理，不要为了自己多测几次而耽误急诊。",
+      "story": "英国一名男子因感冒样不适去药店买药。药师检查后发现他的血压异常，建议立即去急诊。儿子把他送到医院，医生进一步检查后才确定诊断，出院后他还要记录血压。",
+      "ask": "如果要向医生复述那次测量，你记得时间、当时的身体感受和后续安排吗？"
+    },
+    "en": {
+      "title": "What should I ask after a first blood pressure reading?",
+      "finding": "A review pooled 15 studies of initial office blood pressure screening in 11,309 people. Compared with ambulatory monitoring, office screening could both miss hypertension and misclassify people as having it.",
+      "limit": "A reading needs clinical context. Follow urgent advice promptly. Do not delay emergency care to collect more readings.",
+      "story": "A man in England went to a pharmacy for cold symptoms. The pharmacist found a concerning blood pressure reading and recommended emergency care. His son took him to hospital. Further assessment led to a diagnosis and a plan to record his readings after discharge.",
+      "ask": "What would you want to tell the clinician about the timing, how you felt and what happened next?"
+    }
+  },
+  {
+    "id": "E33",
+    "windows": [
+      "W104",
+      "W009"
+    ],
+    "kind": "trial",
+    "source": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9112639/",
+      "zh": "Olson 等 · PMC9112639",
+      "en": "Olson et al. · PMC9112639"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/lifeandstyle/2024/jan/22/phone-quitting-diary-screen-time-distance",
+      "zh": "《卫报》· 作者实验日记 2024",
+      "en": "The Guardian · Personal diary 2024"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "把邮件留到一天看两次，朋友的消息怎么办？",
+      "finding": "一项研究的随机对照部分有 70 名参与者。干预组从关闭非必要通知、屏幕灰度等方法里挑选组合。和仅监测用时的组相比，他们的屏幕时间更短，睡眠质量也有所改善。",
+      "limit": "这项试验研究的是一组措施，不能把变化都归给某个开关。不同人想留下的手机用途也不一样。",
+      "story": "一名作者试着每天只查两次邮件。他发现工作没有耽误。可要把朋友发来的消息也攒着一起回，他舍不得。互相打趣的快乐，很大一部分就在一来一回的那几秒。",
+      "ask": "你关掉过哪个提醒，后来又特意把它打开了？"
+    },
+    "en": {
+      "title": "What if I check email twice a day but still want to chat?",
+      "finding": "In a randomized comparison with 70 participants, people chose from strategies including silencing non-essential alerts and using greyscale. Compared with people who only tracked screen time, the intervention group used screens less and reported better sleep.",
+      "limit": "The trial evaluated a package of changes. It cannot isolate one switch. Different people also value different parts of their phone use.",
+      "story": "A writer tried checking email twice a day. Work carried on just fine. But he was reluctant to batch messages from friends. So much of the pleasure of a joke lay in the quick reply.",
+      "ask": "Which notification did you turn off, only to switch it back on deliberately?"
+    }
+  },
+  {
+    "id": "E34",
+    "windows": [
+      "W045",
+      "W051"
+    ],
+    "kind": "field",
+    "source": {
+      "url": "https://www.nber.org/papers/w7682",
+      "zh": "NBER · 工作论文 7682",
+      "en": "NBER · Working paper 7682"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/money/2026/nov/10/uk-pensions-scottish-widows-young-worker",
+      "zh": "《卫报》· 年轻雇员访谈 2026",
+      "en": "The Guardian · Worker interview 2026"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "第一份工作，入职时默认勾选了什么？",
+      "finding": "研究者比较了美国一家公司改变退休储蓄计划默认选项前后的情况。从主动申请改为自动加入、可以退出后，参与率明显提高，许多人保留了默认设置。",
+      "limit": "研究的是参与行为。默认缴费率是否适合某个人，还要结合当地制度、收入、费用和现金需要。美国和英国的制度不同。",
+      "story": "一名英国雇员 18 岁参加工作，当时还没到自动加入的年龄。他嫌到手的钱会变少，没有主动加入。后来一位熟悉养老金的亲戚给他算了雇主缴费这一项，他才重新考虑。",
+      "ask": "你入职时直接跳过的哪一页，其实值得找人一起算一遍？"
+    },
+    "en": {
+      "title": "Which box was already ticked when you started work?",
+      "finding": "Researchers compared employee saving decisions before and after a US company switched from active sign-up to automatic enrolment with an option to opt out. Participation rose substantially. Many employees retained the defaults.",
+      "limit": "The outcome was participation. A suitable contribution depends on local rules, income, charges and cash needs. UK and US plans differ.",
+      "story": "A UK employee started work at 18, below the automatic enrolment age at the time. He declined to join because his take-home pay would fall. A relative explained what his employer would contribute, and he reconsidered.",
+      "ask": "Which page of your first-day paperwork would you like someone to go through with you?"
+    }
+  },
+  {
+    "id": "E35",
+    "windows": [
+      "W054",
+      "W050"
+    ],
+    "kind": "guide",
+    "source": {
+      "url": "https://www.gov.uk/check-national-insurance-record",
+      "zh": "英国政府 · 国民保险记录",
+      "en": "UK government · National Insurance record"
+    },
+    "account": {
+      "url": "https://www.theguardian.com/money/2025/feb/24/why-filling-gaps-in-national-insurance-record-could-pay-dividends-state-pension",
+      "zh": "《卫报》· 读者个案 2025",
+      "en": "The Guardian · Reader case 2025"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "交过材料，和办完了，是一回事吗？",
+      "finding": "英国政府提供国民保险记录查询，可查哪些年度有缺口、是否能补缴，以及补缴会怎样影响法定养老金预测。",
+      "limit": "这是英国的制度。记录有缺口，补缴也未必能增加待遇。先查记录和个人预测，再向当地机构核实。",
+      "story": "一位住在法国的英国人一月联系办事机构，却收到要等到十一月才可能有答复的提示。他担心错过当年的期限。机构后来解释，对那次期限，已收到申请但尚未办完的情况另有安排。",
+      "ask": "你手里的哪张回执，能证明对方已经收到，而你还在等结果？"
+    },
+    "en": {
+      "title": "Is an application received the same as an application processed?",
+      "finding": "The UK National Insurance service shows gaps in qualifying years, whether voluntary contributions are possible and how they might change a State Pension forecast.",
+      "limit": "These are UK rules. Filling a gap does not always increase a pension. Check your own record and forecast with the relevant authority.",
+      "story": "A Briton living in France contacted the authorities in January and was told a reply might come in November. He feared missing that year’s deadline. Officials later clarified arrangements for applications received in time but still awaiting processing for that particular cutoff.",
+      "ask": "Which receipt shows when your application arrived, even if you are still waiting for an answer?"
+    }
+  },
+  {
+    "id": "E36",
+    "windows": [
+      "W033",
+      "W024"
+    ],
+    "kind": "trial",
+    "source": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5468611/",
+      "zh": "同伴导师随机试验 · PMC5468611",
+      "en": "Peer mentoring trial · PMC5468611"
+    },
+    "account": {
+      "url": "https://engineering.berkeley.edu/podcast/ess-701-berkeley-mentorship-cohort/",
+      "zh": "加州大学伯克利分校 · 工程学院访谈",
+      "en": "UC Berkeley Engineering · Student interview"
+    },
+    "checked": "2026-12-18",
+    "zh": {
+      "title": "大一开学，问谁第一句才不会觉得自己太外行？",
+      "finding": "一项现场试验将 150 名刚入学的工科女生随机分配给女性同伴导师、男性同伴导师或不配导师。研究发现，有女性同伴导师的一组在专业归属感和留在工科等方面更有优势。",
+      "limit": "研究对象、专业和项目安排都很具体。不能用来按性别替每个人指定导师，下面也是另一个学校的项目。",
+      "story": "一位伯克利学生说，刚入学的时候完全不知道从哪儿开始。她申请加入导师计划，有人陪她看简历、认识同行，讲自己过去哪一步走得不顺。后来，她也开始为这个项目工作。",
+      "ask": "如果只能请一个比你早走两年的人看一件东西，你想拿什么给对方看？"
+    },
+    "en": {
+      "title": "Who could I ask a beginner’s question in my first term?",
+      "finding": "A field trial randomized 150 women entering engineering to a female peer mentor, a male peer mentor or no mentor. Those paired with female peers showed advantages in belonging and staying in engineering.",
+      "limit": "This was a particular student population, field and programme. It cannot choose a mentor by gender for everyone. The story comes from a different programme.",
+      "story": "A Berkeley student arrived without knowing where to start. A mentor helped with a résumé, introductions and lessons from earlier missteps. After being a mentee, the student went on to work for the programme.",
+      "ask": "If someone two years ahead had time to look at one piece of your work, what would you bring?"
+    }
+  }
+]

@@ -31,7 +31,7 @@
     "title": "Start with the jobs a degree could lead to",
     "signal": "Applications are due soon. All you have is a list of schools ranked by reputation.",
     "cost": "It can take years to learn that the daily work behind a prestigious qualification makes you unhappy.",
-    "step": "Find two jobs you might want. Mark the qualifications each actually requires and any work samples accepted in their place.",
+    "step": "Look up a required course and a task in a job you might want. Check what this application needs and when it is due.",
     "repair": "Already graduated? Check the real entry requirements. Compare the cost of extra classes, an internship and a related role.",
     "question": "What requirement surprised you after graduation? Who could have told you sooner?"
   },
@@ -541,12 +541,12 @@
   },
   "W061": {
     "original": "Considering orthodontic care",
-    "title": "Is a dental assessment still worth asking for?",
-    "signal": "Chewing is uncomfortable, or you would like to change the alignment of your teeth. You worry that you have missed your chance.",
-    "cost": "Deciding from a photo or your age alone can overlook dental health and the time and cost of follow-up visits.",
-    "step": "Write down what most affects daily life. Ask a dental professional about assessment, alternatives and follow-up.",
-    "repair": "Adults can bring previous records to a consultation. Separate what would improve function from what you would prefer visually.",
-    "question": "If you could do the consultation again, which three questions would you bring?"
+    "title": "When should we ask about braces?",
+    "signal": "Your child’s adult teeth are coming in unevenly. Should you ask now or wait? You may have a similar question about your own teeth.",
+    "cost": "Some problems can wait. Others benefit from an early assessment. Age or a photo alone cannot tell you which.",
+    "step": "Write down the change you noticed. Ask a dental professional what needs attention now and when to check again if you wait.",
+    "repair": "Adults can ask too. Bring past records and explain what bothers you when you chew or smile.",
+    "question": "Looking back on your own dental visits, what do you wish an adult had asked you?"
   },
   "W062": {
     "original": "Changes in a child’s vision",
@@ -895,7 +895,7 @@
     "title": "Should you sit the exam this year?",
     "signal": "Announcements are everywhere, but you have yet to find a role you actually want.",
     "cost": "Last year’s age, subject or location requirements may send you down the wrong path this year.",
-    "step": "Open the current official notice and list of positions. Mark the eligibility requirements, deadline and workplace.",
+    "step": "In the current notice and job list, check eligibility, separate registration and application deadlines, and the job location.",
     "repair": "If you missed this round, ask about the next one and other hiring routes. Set a date to review your preparation.",
     "question": "What new piece of information made you keep preparing or decide to stop?"
   },

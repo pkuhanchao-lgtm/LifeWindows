@@ -6,23 +6,43 @@
 
 公开投稿仅限成年人，登录 GitHub 后会显示账号。请避开个人信息。也可在互动版里[只写私人日记](https://pkuhanchao-lgtm.github.io/LifeWindows/#me/notes)。
 
-[W061 成年后还要不要评估牙齿](#w061)　/　[W062 孩子说看不清了](#w062)　/　[W063 头发变化让人焦虑时](#w063)　/　[W064 睡觉时间总被谁拿走](#w064)　/　[W065 久坐后的不适怎么说清](#w065)　/　[W066 想不想生，什么时候谈](#w066)　/　[W067 把心血管风险问清楚](#w067)　/　[W068 怎样度过更年期的变化](#w068)　/　[W069 别让体重秤替你做决定](#w069)　/　[W070 为以后还能自己做事留点力气](#w070)　/　[W071 肠胃不舒服，先整理线索](#w071)　/　[W072 站姿、坐姿和身体感受](#w072)　/　[W073 皮肤变化和外貌压力](#w073)　/　[W074 找到还能继续的运动方式](#w074)　/　[W075 关注骨骼健康，先核对需要](#w075)　/　[W076 精力起伏时怎样求助](#w076)　/　[W077 长期复诊，怎样不断档](#w077)　/　[W078 一段旧经历还在影响今天](#w078)　/　[W079 听不清或看不清的日常](#w079)　/　[W080 关节不舒服，还能做喜欢的事吗](#w080)
+[W061 换牙时发现牙不齐，什么时候问医生](#w061)　/　[W062 孩子说看不清了](#w062)　/　[W063 头发变化让人焦虑时](#w063)　/　[W064 睡觉时间总被谁拿走](#w064)　/　[W065 久坐后的不适怎么说清](#w065)　/　[W066 想不想生，什么时候谈](#w066)　/　[W067 把心血管风险问清楚](#w067)　/　[W068 怎样度过更年期的变化](#w068)　/　[W069 别让体重秤替你做决定](#w069)　/　[W070 为以后还能自己做事留点力气](#w070)　/　[W071 肠胃不舒服，先整理线索](#w071)　/　[W072 站姿、坐姿和身体感受](#w072)　/　[W073 皮肤变化和外貌压力](#w073)　/　[W074 找到还能继续的运动方式](#w074)　/　[W075 关注骨骼健康，先核对需要](#w075)　/　[W076 精力起伏时怎样求助](#w076)　/　[W077 长期复诊，怎样不断档](#w077)　/　[W078 一段旧经历还在影响今天](#w078)　/　[W079 听不清或看不清的日常](#w079)　/　[W080 关节不舒服，还能做喜欢的事吗](#w080)
 
 ---
 
 <a id="w061"></a>
 
-## W061　成年后还要不要评估牙齿
+## W061　换牙时发现牙不齐，什么时候问医生
 
-> 咀嚼不舒服或想改善排列，却担心过了某个年龄就没得选。
+> 孩子在换牙，你拿不准该先问医生，还是等牙换完。也可能是你自己一直在犹豫。
 
-**再等等会怎样？** 仅凭照片或年龄决定治疗，容易忽略自己的口腔状况和随访成本。
+**再等等会怎样？** 有些情况适合观察，有些值得早点评估。单看年龄或照片，分不清是哪一种。
 
-**今天先用 10 分钟。** 写下最影响日常的一个问题，向正规口腔机构询问评估、替代方案和复诊安排。
+**今天先用 10 分钟。** 把最困扰的变化写下来。问口腔医生，哪些情况需要现在处理？如果先观察，何时复查？
 
-**换条路。** 已经成年也可以带着旧记录咨询，先区分功能需要和外观偏好。
+**换条路。** 成年人也可以咨询。带上旧记录，说清咀嚼感受和在意的外观变化，再讨论选择。
 
-**问问经历过的人。** 如果重新做一次咨询，你会提前问哪三个问题？
+**[查依据，读亲历 · E01](../evidence.md#e01)　先去看看，就得马上戴牙套吗？**
+
+**系统综述**　一份系统综述研究了上门牙明显前突的孩子。较早使用功能矫治器的 161 名孩子里，31 人出现新的门牙外伤。等到青春期再治疗的 171 人里，有 51 人出现新的门牙外伤。证据的确定性为中等。 [Cochrane · CD003452](https://www.cochrane.org/evidence/CD003452_orthodontic-treatment-prominent-upper-front-teeth-children)
+
+**适用边界**　这组数字说的是门牙外伤，无法预测外貌变化，也不适用于所有牙齿不齐的孩子。有些情况评估后可以先观察。
+
+**公开案例**　一位 11 岁的女孩自己在意上门牙太靠前。医生先检查咬合和颌骨关系，分阶段处理，先用功能矫治器，之后才用固定矫治器微调。这里的 11 岁是她就诊时的年龄。 [临床病例 · 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10675844/)
+
+> 如果是你小时候，会希望大人先听你说哪一种不舒服？
+
+**[查依据，读亲历 · E02](../evidence.md#e02)　要等牙都换完了再问吗？**
+
+**专业指引**　北京卫健委的科普区分了不同的咬合问题。换牙时下前牙轻度拥挤很常见，多数不必马上矫治。有些咬合异常则值得在换牙完成前评估。 [北京卫健委 · 2024](https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202401/t20240109_3530173.html)
+
+**适用边界**　不同问题的干预时机不同。下文涉及反颌，和上门牙前突的研究对象不同。具体安排由口腔专业人员评估。
+
+**公开案例**　一位家长听说要满 12 岁才能矫牙，到了这个年龄才带女儿去问。医院记录的是严重反颌，医生建议分阶段治疗。报道没有说明如果更早就诊，结果会怎样。 [邵阳学院附属第二医院 · 2020](https://fsdeyy.hnsyu.edu.cn/info/1036/2383.htm)
+
+> 如果医生说先观察，你最想问清哪个变化需要提前回来？
+
+**问问经历过的人。** 回想你自己第一次看牙，哪件事希望大人早点问问你的感受？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W061)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW061%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW061%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW061%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
 
@@ -30,7 +50,7 @@
 
 [世界卫生组织《口腔卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/oral-health)
 
-原题《牙齿正畸黄金期》 · 参考 12–18 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W061) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W061) · [返回目录](README.md)
+原题《牙齿正畸黄金期》 · 按实际需要评估 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W061) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W061) · [返回目录](README.md)
 
 ---
 
@@ -46,15 +66,25 @@
 
 **换条路。** 找不到旧报告也可以先咨询，从这次开始保存带日期的记录。
 
+**[查依据，读亲历 · E03](../evidence.md#e03)　看不清黑板，为什么没能马上配眼镜？**
+
+**系统综述**　一份系统综述汇总了三项增加户外时间的随机试验，共 2,104 名儿童。两年后，干预组新发近视的比例为 22.5%，对照组为 26.7%。证据的确定性为中等。 [Cochrane · CD013549](https://www.cochrane.org/evidence/CD013549_what-are-benefits-and-risks-interventions-increase-time-spent-outdoors-preventing-incidence-and)
+
+**适用边界**　不同随访时间的结果并不完全一致。预防近视和诊断视力变化是两个问题。已经看不清时，请及时接受专业评估。
+
+**公开案例**　一位五年级学生看不清黑板，家里当时负担不起眼镜。流动眼科服务到了学校，她和同学才领到了免费的眼镜。这里差的一步是能用得起的服务。 [Vision To Learn](https://visiontolearn.org/opinion-pieces/giving-kids-a-view-to-a-better-future/)
+
+> 如果当年有过类似的经历，谁先发现了？最难解决的又是哪一步？
+
 **问问经历过的人。** 哪一个细节最早让你注意到孩子看东西有困难？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W062)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW062%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW062%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW062%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
 
-也可以看看　[成年后还要不要评估牙齿](../book/04-health.md#w061)　[睡觉时间总被谁拿走](../book/04-health.md#w064)
+也可以看看　[换牙时发现牙不齐，什么时候问医生](../book/04-health.md#w061)　[睡觉时间总被谁拿走](../book/04-health.md#w064)
 
 [世界卫生组织《视力损害和盲症》](https://www.who.int/zh/news-room/fact-sheets/detail/blindness-and-visual-impairment)
 
-原题《近视防控关键期》 · 参考 6–18 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W062) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W062) · [返回目录](README.md)
+原题《近视防控关键期》 · 按实际需要评估 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W062) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W062) · [返回目录](README.md)
 
 ---
 
@@ -69,6 +99,8 @@
 **今天先用 10 分钟。** 按时间列出注意到的变化和已用产品，准备给皮肤科专业人员看。
 
 **换条路。** 已试过多种办法就带上清单重新评估，避免凭帖子自行调整用药。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 去咨询之前，你最想有人替你澄清的误解是什么？
 
@@ -92,13 +124,23 @@
 
 **换条路。** 轮班或带孩子时先谈一次交接。持续受困或白天功能受影响就找专业支持。
 
+**[查依据，读亲历 · E15](../evidence.md#e15)　午休那半个小时，够撑完一天吗？**
+
+**专业指引**　英国 NHS 把睡眠中呼吸时断时续、白天非常疲倦等列为值得就医评估的信号。一起生活的人有时会先注意到夜里的变化。 [英国 NHS · 睡眠呼吸暂停](https://www.nhs.uk/conditions/sleep-apnoea/)
+
+**适用边界**　困倦有很多原因。把发生时间和日常影响说给医生听，单凭一段描述无法诊断睡眠呼吸暂停。
+
+**公开案例**　一名刚换工作的人中午得睡半个小时才能撑下去，还担心新同事会怎么看他。跟朋友见面时，他也会不由自主地睡着。医院在他的就诊故事中记录了睡眠呼吸暂停。 [曼彻斯特大学 NHS 基金会 · 2025](https://mft.nhs.uk/2025/04/10/my-life-has-been-transformed-its-a-relief-to-be-normal-again-manchester-hospital-one-of-the-first-to-use-a-revolutionary-new-treatment-that-may-help-thousands-sleep-bette/)
+
+> 如果要把“我最近好累”说具体，你会讲哪件小事？
+
 **问问经历过的人。** 后来你怎样把属于自己的时间挪回白天？
 
 [对照读三种选择](../stories/W064.md)
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W064)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW064%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW064%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW064%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
 
-也可以看看　[成年后还要不要评估牙齿](../book/04-health.md#w061)　[孩子说看不清了](../book/04-health.md#w062)
+也可以看看　[换牙时发现牙不齐，什么时候问医生](../book/04-health.md#w061)　[孩子说看不清了](../book/04-health.md#w062)
 
 [世界卫生组织《精神卫生》](https://www.who.int/zh/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
 
@@ -117,6 +159,16 @@
 **今天先用 5 分钟。** 记下开始时间、最受影响的动作和工作环境，准备向专业人员描述。
 
 **换条路。** 已影响工作或日常就及时求助，按专业评估讨论适合自己的活动方式。
+
+**[查依据，读亲历 · E31](../evidence.md#e31)　换了升降桌，一天到底少坐了多久？**
+
+**系统综述**　一份系统综述汇总了 10 项研究。与普通坐式办公桌相比，用升降桌的人在短期随访中平均每个工作日少坐约 100 分钟。随访最长三个月，证据质量较低。 [Cochrane · CD010912](https://www.cochrane.org/evidence/CD010912_workplace-interventions-methods-reducing-time-spent-sitting-work)
+
+**适用边界**　研究测的是坐着的时间。少坐多久和疼痛能不能缓解是两件事，也没有给所有人规定站立时长。
+
+**公开案例**　一位大学职员在办公室搬家时选了能调高度的工位。她发现一个意外的用处，几个人开小会时，正好站在一起看她的电脑屏幕。 [美国埃默里大学 · 员工访谈](https://news.emory.edu/stories/2013/07/more-employees-trading-chairs-fit-friendly-desks)
+
+> 你真正能换个姿势的机会，藏在一天里的哪个固定动作里？
 
 **问问经历过的人。** 换了哪一项工作安排后，你才觉得一天好过一点？
 
@@ -141,6 +193,16 @@
 **今天先用 15 分钟。** 分别写下愿不愿意、谁愿承担什么、哪些健康问题要向专业人员核实。
 
 **换条路。** 年龄区间不能判断个人生育能力。有具体顾虑就尽早预约专业咨询，也保留不生的选择。
+
+**[查依据，读亲历 · E24](../evidence.md#e24)　等待的这段时间，工作还往前走吗？**
+
+**专业指引**　美国生殖医学学会总结了年龄与自然受孕机会的关系。男女双方的生育力都可能随年龄下降，女性的人群趋势更明显。 [美国生殖医学学会 · 专业委员会意见](https://www.asrm.org/practice-guidance/practice-committee-documents/optimizing-natural-fertility-a-committee-opinion-2021/)
+
+**适用边界**　自然受孕的人群趋势不能推算个人的治疗结果，更不能替人决定要不要孩子。若有疑问，可以向专业人员了解自己的情况和可选路径。
+
+**公开案例**　一位英国女性回忆，当时被告知要排两年才轮到治疗。她决定争取一次升职，让生活里还有另一件事可以期待。后来资格条件调整，等待时间减半，第一次治疗却没有成功。 [英国人类受精与胚胎管理局 · 当事人自述](https://www.hfea.gov.uk/i-am/heterosexual-couples/kirstys-story/)
+
+> 当一件很想做的事没有确定的日期，你还愿意为自己保留哪项计划？
 
 **问问经历过的人。** 你们第一次认真谈到“谁来照顾”时，答案改变了吗？
 
@@ -168,6 +230,16 @@
 
 **换条路。** 过去很少关注也可以从一次正规评估开始，有急症立即寻求急救。
 
+**[查依据，读亲历 · E32](../evidence.md#e32)　拿着第一次的血压数值，下一句该问什么？**
+
+**系统综述**　一份证据综述汇总了 15 项初次诊室血压筛查研究，共 11,309 人。与动态血压监测相比，诊室筛查可能漏掉高血压，也可能误判。 [美国预防服务工作组 · 血压筛查证据综述](https://www.uspreventiveservicestaskforce.org/uspstf/document/final-evidence-summary/hypertension-in-adults-screening)
+
+**适用边界**　一组数值需要结合测量情境和专业判断。遇到异常请按医护建议及时处理，不要为了自己多测几次而耽误急诊。
+
+**公开案例**　英国一名男子因感冒样不适去药店买药。药师检查后发现他的血压异常，建议立即去急诊。儿子把他送到医院，医生进一步检查后才确定诊断，出院后他还要记录血压。 [英国 NHS · 埃塞克斯患者自述](https://www.essex.icb.nhs.uk/news/allan-blood-pressure-check-pharmacy-story/)
+
+> 如果要向医生复述那次测量，你记得时间、当时的身体感受和后续安排吗？
+
 **问问经历过的人。** 哪次沟通帮你读懂了报告中最担心的那一行？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W067)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW067%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW067%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW067%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -191,6 +263,16 @@
 **今天先用 10 分钟。** 记录最影响生活的一项变化和持续时间，带到专业咨询中。
 
 **换条路。** 不必等到某个生日才开口。也可先向身边人提出一个具体的协助请求。
+
+**[查依据，读亲历 · E16](../evidence.md#e16)　想说一个熟悉的名字，却怎么也想不起来**
+
+**专业指引**　世界卫生组织指出，自然绝经多发生在 45 至 55 岁之间。过渡期体验因人而异，有些人几乎不受影响，有些人日常生活会受到明显影响。 [世界卫生组织 · 绝经](https://www.who.int/news-room/fact-sheets/detail/menopause)
+
+**适用边界**　这个范围描述人群，不能预测某个人的时间。手术和某些治疗也可能带来变化。新出现或困扰你的症状值得单独咨询。
+
+**公开案例**　一位英国职员说，她开始找不到想说的词，记不住名字，怕同事怀疑自己的工作能力。她写下这段经历，那天有五位女性联系了她，其中一位哭了。后来她组织了每月一次的互助小组。 [英国 NHS · 员工自述 2023](https://www.noecpc.nhs.uk/news/world-menopause-day-2023-anne-s-story)
+
+> 有哪种工作上的小调整，会让你更容易开口说出自己的需要？
 
 **问问经历过的人。** 你希望同事或家人早点明白哪一种感受？
 
@@ -216,6 +298,8 @@
 
 **换条路。** 反复为体重困扰时，可以向有资质的专业人员寻求个体帮助。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 除了数字，你怎么发现自己最近状态变了？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W069)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW069%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW069%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW069%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -239,6 +323,16 @@
 **今天先用 10 分钟。** 写下一件想继续独立完成的日常动作，向专业人员问适合的训练方式。
 
 **换条路。** 从现有能力讨论调整，明显变化或不适先接受评估。
+
+**[查依据，读亲历 · E17](../evidence.md#e17)　从家里走到活动室，中间有几步？**
+
+**随机试验**　LIFE 试验纳入 1,635 名平时少动、活动受限但能走完 400 米的 70 至 89 岁老人。平均随访 2.6 年，出现无法按要求走完 400 米的情况，活动组占 30.1%，健康教育组占 35.5%。 [JAMA · LIFE 试验 · PMC4266388](https://pmc.ncbi.nlm.nih.gov/articles/PMC4266388/)
+
+**适用边界**　试验有入组条件和专业支持。这里的年龄和距离用来描述研究，不能当成个人运动处方或自行测试的目标。
+
+**公开案例**　一位 81 岁老人反复跌倒，经评估后开始力量和平衡训练。手术后，团队重新调整了方案。他先在家里练，之后才到社区医院参加小组活动。 [英国 NHS · 社区防跌服务](https://www.cddft.nhs.uk/about-us/news/supporting-independence-and-preventing-falls-johns-journey-community-falls-service)
+
+> 你最想保留下来的日常能力，是能去哪儿，做哪件事？
 
 **问问经历过的人。** 你最想在很多年后仍能自己完成的日常小事是什么？
 
@@ -264,6 +358,8 @@
 
 **换条路。** 已经反复出现就及时就医，记录不必等到完整才有用。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 什么样的记录让你在短短几分钟里把问题讲清楚？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W071)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW071%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW071%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW071%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -285,6 +381,16 @@
 **今天先用 5 分钟。** 记录最不舒服的一个场景，看看桌椅或常用物品能否更顺手。
 
 **换条路。** 持续疼痛或活动困难时，找专业人员评估后再决定如何调整。
+
+**[查依据，读亲历 · E31](../evidence.md#e31)　换了升降桌，一天到底少坐了多久？**
+
+**系统综述**　一份系统综述汇总了 10 项研究。与普通坐式办公桌相比，用升降桌的人在短期随访中平均每个工作日少坐约 100 分钟。随访最长三个月，证据质量较低。 [Cochrane · CD010912](https://www.cochrane.org/evidence/CD010912_workplace-interventions-methods-reducing-time-spent-sitting-work)
+
+**适用边界**　研究测的是坐着的时间。少坐多久和疼痛能不能缓解是两件事，也没有给所有人规定站立时长。
+
+**公开案例**　一位大学职员在办公室搬家时选了能调高度的工位。她发现一个意外的用处，几个人开小会时，正好站在一起看她的电脑屏幕。 [美国埃默里大学 · 员工访谈](https://news.emory.edu/stories/2013/07/more-employees-trading-chairs-fit-friendly-desks)
+
+> 你真正能换个姿势的机会，藏在一天里的哪个固定动作里？
 
 **问问经历过的人。** 哪一次你发现问题出在环境，而非自己还不够努力？
 
@@ -310,6 +416,8 @@
 
 **换条路。** 用过多种产品就保留清单，出现异常或持续不适及时就医。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你花过哪笔后来才发现可以先等等的钱？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W073)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW073%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW073%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW073%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -331,6 +439,16 @@
 **今天先用 5 分钟。** 选一个身体允许、自己喜欢的活动，在日历上留出下一次的时间。
 
 **换条路。** 停了很久可以重新评估起点。有病史或不适先听取专业意见。
+
+**[查依据，读亲历 · E17](../evidence.md#e17)　从家里走到活动室，中间有几步？**
+
+**随机试验**　LIFE 试验纳入 1,635 名平时少动、活动受限但能走完 400 米的 70 至 89 岁老人。平均随访 2.6 年，出现无法按要求走完 400 米的情况，活动组占 30.1%，健康教育组占 35.5%。 [JAMA · LIFE 试验 · PMC4266388](https://pmc.ncbi.nlm.nih.gov/articles/PMC4266388/)
+
+**适用边界**　试验有入组条件和专业支持。这里的年龄和距离用来描述研究，不能当成个人运动处方或自行测试的目标。
+
+**公开案例**　一位 81 岁老人反复跌倒，经评估后开始力量和平衡训练。手术后，团队重新调整了方案。他先在家里练，之后才到社区医院参加小组活动。 [英国 NHS · 社区防跌服务](https://www.cddft.nhs.uk/about-us/news/supporting-independence-and-preventing-falls-johns-journey-community-falls-service)
+
+> 你最想保留下来的日常能力，是能去哪儿，做哪件事？
 
 **问问经历过的人。** 让你愿意继续的究竟是活动本身、同伴还是地点？
 
@@ -356,11 +474,13 @@
 
 **换条路。** 错过早年的关注也可以从今天的活动条件和居家环境谈起。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你是在哪个生活场景里开始关心骨骼健康的？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W075)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW075%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW075%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW075%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
 
-也可以看看　[成年后还要不要评估牙齿](../book/04-health.md#w061)　[孩子说看不清了](../book/04-health.md#w062)
+也可以看看　[换牙时发现牙不齐，什么时候问医生](../book/04-health.md#w061)　[孩子说看不清了](../book/04-health.md#w062)
 
 [世界卫生组织《身体活动》](https://www.who.int/zh/news-room/fact-sheets/detail/physical-activity)
 
@@ -379,6 +499,16 @@
 **今天先用 5 分钟。** 只写观察到的事实、时间和影响，不给变化先贴诊断标签。
 
 **换条路。** 把已有记录带给专业人员，尤其不要自行试用来路不明的激素产品。
+
+**[查依据，读亲历 · E15](../evidence.md#e15)　午休那半个小时，够撑完一天吗？**
+
+**专业指引**　英国 NHS 把睡眠中呼吸时断时续、白天非常疲倦等列为值得就医评估的信号。一起生活的人有时会先注意到夜里的变化。 [英国 NHS · 睡眠呼吸暂停](https://www.nhs.uk/conditions/sleep-apnoea/)
+
+**适用边界**　困倦有很多原因。把发生时间和日常影响说给医生听，单凭一段描述无法诊断睡眠呼吸暂停。
+
+**公开案例**　一名刚换工作的人中午得睡半个小时才能撑下去，还担心新同事会怎么看他。跟朋友见面时，他也会不由自主地睡着。医院在他的就诊故事中记录了睡眠呼吸暂停。 [曼彻斯特大学 NHS 基金会 · 2025](https://mft.nhs.uk/2025/04/10/my-life-has-been-transformed-its-a-relief-to-be-normal-again-manchester-hospital-one-of-the-first-to-use-a-revolutionary-new-treatment-that-may-help-thousands-sleep-bette/)
+
+> 如果要把“我最近好累”说具体，你会讲哪件小事？
 
 **问问经历过的人。** 如果身边人愿意帮一个忙，你最想让他接走哪件事？
 
@@ -404,6 +534,8 @@
 
 **换条路。** 错过约定就联系原机构重新安排，不凭别人的经历自行停药或加量。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你试过的哪种记录方式，最方便下一位照护者接手？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W077)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW077%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW077%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW077%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -427,6 +559,8 @@
 **今天先用 5 分钟。** 不用写经过，只写“下次我希望能暂停什么”，再选一个安全的支持渠道。
 
 **换条路。** 你随时可以停止练习。持续受困请找合格专业支持，遇到即时危险先求助。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 不谈具体经历，你希望别人怎样回应才会觉得被尊重？
 
@@ -452,6 +586,16 @@
 
 **换条路。** 先把常用设备的字幕、字号调到合适，突然出现明显变化及时就医。
 
+**[查依据，读亲历 · E18](../evidence.md#e18)　有多久没听见烤箱的计时声了？**
+
+**系统综述**　一份系统综述发现，对轻至中度听力损失的成年人，助听器可能改善聆听能力，也有助于参与日常活动。相关证据的确定性为中等。 [Cochrane · CD012023](https://www.cochrane.org/evidence/CD012023_what-are-benefits-hearing-aids-mild-moderate-hearing-loss-adults-and-do-they-cause-unwanted-effects)
+
+**适用边界**　研究对象经过听力评估。一个人漏听了某个声音，无法据此判断原因或该用哪种设备。
+
+**公开案例**　一个年轻人没听清别人说话时，会用几句准备好的话应付过去。28 岁戴上助听器，他重新听到烤箱计时器的滴答声，还有游戏手柄开机时的那一声响。 [英国皇家聋人协会 · 本人自述 2026](https://rnid.org.uk/2026/03/recognising-the-signs-of-hearing-loss-adams-story/)
+
+> 你曾经以为哪个声音是它自己消失了？
+
 **问问经历过的人。** 哪一个小设置让你重新参加了一次原本想躲开的活动？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W079)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW079%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW079%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW079%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -475,6 +619,8 @@
 **今天先用 10 分钟。** 把想保留的活动拆成几个动作，标明困难发生在哪里，向专业人员咨询。
 
 **换条路。** 重新讨论节奏、场地和辅助方式，让安全和个人兴趣都进入计划。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 哪件你以为要放弃的事，后来换了一种办法继续？
 

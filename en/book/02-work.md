@@ -43,7 +43,9 @@ Adults can post on GitHub. Your username and your words will be public. Omit ide
 
 **Try this in 15 minutes.** Circle the first review date on your calendar. Write down one result you need to see by then.
 
-**If the moment has passed.** If you have left already, check how you will cover the next round of living expenses. Shrink the experiment to a week.
+**Another way forward.** If you have left already, check how you will cover the next round of living expenses. Shrink the experiment to a week.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** How did you decide whether to keep going for another week or start applying for jobs?
 
@@ -67,7 +69,17 @@ Original topic “Taking time off to experiment” · Suggested ages 18–25 · 
 
 **Try this in 15 minutes.** Pick a routine task from a job listing. Write the first line of a sample. If you get stuck, note what you need.
 
-**If the moment has passed.** If your finances allow, try a related project first. Get feedback on a skill you already have before deciding how far to move.
+**Another way forward.** If your finances allow, try a related project first. Get feedback on a skill you already have before deciding how far to move.
+
+**[Evidence and experience · E07](../evidence.md#e07)　Would you still enjoy gardening on the clock?**
+
+**Guidance**　The US Office of Personnel Management recommends showing applicants the actual tasks and trade-offs of a job. Try asking what took up most of last Tuesday. [US OPM · Realistic job previews](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/realistic-job-previews)
+
+**What this can tell us**　A realistic preview can inform a decision. A single task or day cannot settle whether a career will suit you.
+
+**Published account**　A social researcher compressed her work into four days. On her day off, she volunteered in the garden of a local heritage property to see how a favourite pastime felt as a working day. [Careershifters · Career interview](https://www.careershifters.org/success-stories/from-social-research-to-garden-design)
+
+> What took up most of your time once you started the job?
 
 **A question for readers.** What small detail made you switch careers or decide to stay?
 
@@ -93,7 +105,9 @@ Original topic “Changing fields” · Suggested ages 25–32 · [Plan my next 
 
 **Try this in 10 minutes.** Confirm three things in writing. Who will use it? Who signs off? When should they see the first draft?
 
-**If the moment has passed.** Find the first version where expectations diverged. Give the remaining choices to the person who can decide.
+**Another way forward.** Find the first version where expectations diverged. Give the remaining choices to the person who can decide.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Who had more say over the outcome than you expected?
 
@@ -115,7 +129,37 @@ Original topic “Who makes decisions at work” · Suggested ages 28–35 · [P
 
 **Try this in 10 minutes.** Read something they have made. Ask a question only someone who had read it would think to ask.
 
-**If the moment has passed.** If you get no reply, try an open Q&A. After trying the advice, report one specific result.
+**Another way forward.** If you get no reply, try an open Q&A. After trying the advice, report one specific result.
+
+**[Evidence and experience · E08](../evidence.md#e08)　Eight years later, do I still want my old job?**
+
+**Guidance**　UK guidance for employers suggests coaching, mentoring and peer networks for people returning to work. Talking through skills and constraints is one possible first step. [UK government · Returner guidance](https://www.gov.uk/government/publications/employer-guidance-helping-people-return-to-work/employer-guidance-helping-people-return-to-work)
+
+**What this can tell us**　These are suggestions for programme design. Childcare, local opportunities and the sector also shape who can return.
+
+**Published account**　After eight years away, a mother and her mentor went back to the parts of her old job she enjoyed. Helping others now mattered more to her. She began a counselling course that built on parts of her previous work. [UK Equality Hub · First-person account](https://equalities.blog.gov.uk/2020/11/05/returning-to-work/)
+
+> Which skill did you keep? Which old goal did you let go?
+
+**[Evidence and experience · E29](../evidence.md#e29)　What would you put in place of “strong communication skills”?**
+
+**Guidance**　US hiring guidance describes structured interviews that ask how candidates handled a past situation or how they would approach a task related to the job. [US OPM · Structured interviews](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/structured-interviews)
+
+**What this can tell us**　Only some employers use this format. The account does not say these companies used it or that one change led to an offer.
+
+**Published account**　At a mock interview, recruiters advised a graduating Tongji University student to shorten her introduction, separate her strengths and give concrete examples. She later chose between two engineering roles in the car industry. [Tongji University · Morning Post interview](https://news.tongji.edu.cn/info/1006/80985.htm)
+
+> Which example finally helped someone understand what you did in your last job?
+
+**[Evidence and experience · E36](../evidence.md#e36)　Who could I ask a beginner’s question in my first term?**
+
+**Randomized trial**　A field trial randomized 150 women entering engineering to a female peer mentor, a male peer mentor or no mentor. Those paired with female peers showed advantages in belonging and staying in engineering. [Peer mentoring trial · PMC5468611](https://pmc.ncbi.nlm.nih.gov/articles/PMC5468611/)
+
+**What this can tell us**　This was a particular student population, field and programme. It cannot choose a mentor by gender for everyone. The story comes from a different programme.
+
+**Published account**　A Berkeley student arrived without knowing where to start. A mentor helped with a résumé, introductions and lessons from earlier missteps. After being a mentee, the student went on to work for the programme. [UC Berkeley Engineering · Student interview](https://engineering.berkeley.edu/podcast/ess-701-berkeley-mentorship-cohort/)
+
+> If someone two years ahead had time to look at one piece of your work, what would you bring?
 
 **A question for readers.** What was the shortest helpful reply you ever got?
 
@@ -137,7 +181,9 @@ Original topic “Learning from senior colleagues” · Suggested ages 25–35 �
 
 **Try this in 15 minutes.** Draft a three-line quote covering the deliverable, due date and number of revisions included.
 
-**If the moment has passed.** Check the terms of your main job and the rights to any materials. Start with a small request you are free to decline.
+**Another way forward.** Check the terms of your main job and the rights to any materials. Start with a small request you are free to decline.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** After counting conversations and revisions, what did that first payment really buy you?
 
@@ -161,7 +207,9 @@ Original topic “Your first paid side project” · Suggested ages 25–35 · [
 
 **Try this in 15 minutes.** Choose a problem you can discuss without exposing anyone. Describe what happened, what you changed and how you checked the result.
 
-**If the moment has passed.** An account can come back after a long gap. Start with an old lesson that is still useful.
+**Another way forward.** An account can come back after a long gap. Start with an old lesson that is still useful.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What did you think no one would read, only to find a stranger using it?
 
@@ -183,7 +231,17 @@ Original topic “Building a public portfolio” · Suggested ages 28–40 · [P
 
 **Try this in 15 minutes.** Think of a favor people kept asking you for over the last six months. Describe it as a service someone outside your circle could understand.
 
-**If the moment has passed.** Low on energy? Ask to sit in on one session. Keep just one small experiment a week.
+**Another way forward.** Low on energy? Ask to sit in on one session. Keep just one small experiment a week.
+
+**[Evidence and experience · E07](../evidence.md#e07)　Would you still enjoy gardening on the clock?**
+
+**Guidance**　The US Office of Personnel Management recommends showing applicants the actual tasks and trade-offs of a job. Try asking what took up most of last Tuesday. [US OPM · Realistic job previews](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/realistic-job-previews)
+
+**What this can tell us**　A realistic preview can inform a decision. A single task or day cannot settle whether a career will suit you.
+
+**Published account**　A social researcher compressed her work into four days. On her day off, she volunteered in the garden of a local heritage property to see how a favourite pastime felt as a working day. [Careershifters · Career interview](https://www.careershifters.org/success-stories/from-social-research-to-garden-design)
+
+> What took up most of your time once you started the job?
 
 **A question for readers.** What did you start by accident that gave you a second option later?
 
@@ -205,7 +263,27 @@ Original topic “Exploring a second career” · Suggested ages 35–45 · [Pla
 
 **Try this in 15 minutes.** Remove internal terms from one project description. Explain the difference between before and after to someone outside your field.
 
-**If the moment has passed.** Use invented data to demonstrate your thinking. Leave employer and client files where they belong.
+**Another way forward.** Use invented data to demonstrate your thinking. Leave employer and client files where they belong.
+
+**[Evidence and experience · E08](../evidence.md#e08)　Eight years later, do I still want my old job?**
+
+**Guidance**　UK guidance for employers suggests coaching, mentoring and peer networks for people returning to work. Talking through skills and constraints is one possible first step. [UK government · Returner guidance](https://www.gov.uk/government/publications/employer-guidance-helping-people-return-to-work/employer-guidance-helping-people-return-to-work)
+
+**What this can tell us**　These are suggestions for programme design. Childcare, local opportunities and the sector also shape who can return.
+
+**Published account**　After eight years away, a mother and her mentor went back to the parts of her old job she enjoyed. Helping others now mattered more to her. She began a counselling course that built on parts of her previous work. [UK Equality Hub · First-person account](https://equalities.blog.gov.uk/2020/11/05/returning-to-work/)
+
+> Which skill did you keep? Which old goal did you let go?
+
+**[Evidence and experience · E29](../evidence.md#e29)　What would you put in place of “strong communication skills”?**
+
+**Guidance**　US hiring guidance describes structured interviews that ask how candidates handled a past situation or how they would approach a task related to the job. [US OPM · Structured interviews](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/structured-interviews)
+
+**What this can tell us**　Only some employers use this format. The account does not say these companies used it or that one change led to an offer.
+
+**Published account**　At a mock interview, recruiters advised a graduating Tongji University student to shorten her introduction, separate her strengths and give concrete examples. She later chose between two engineering roles in the car industry. [Tongji University · Morning Post interview](https://news.tongji.edu.cn/info/1006/80985.htm)
+
+> Which example finally helped someone understand what you did in your last job?
 
 **A question for readers.** Which skill from your last job is still helping you solve problems?
 
@@ -231,7 +309,9 @@ Original topic “Transferable skills” · Suggested ages 30–40 · [Plan my n
 
 **Try this in 10 minutes.** Choose one task. Describe a good result, the decisions others can make and when to ask for help.
 
-**If the moment has passed.** Start with one small handoff. In the debrief, discuss what was delivered and which information was missing.
+**Another way forward.** Start with one small handoff. In the debrief, discuss what was delivered and which information was missing.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What surprised you the first time you handed a task over completely?
 
@@ -253,7 +333,9 @@ Original topic “Early leadership” · Suggested ages 28–35 · [Plan my next
 
 **Try this in 15 minutes.** Trace the last order. Mark who asked, who approved, who paid and who handles problems after delivery.
 
-**If the moment has passed.** No orders yet? Work backward from something you bought yourself. List the costs each party took on.
+**Another way forward.** No orders yet? Work backward from something you bought yourself. List the costs each party took on.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which impressive-looking order changed your mind once you ran the numbers?
 
@@ -275,7 +357,9 @@ Original topic “Understanding business models” · Suggested ages 25–35 · 
 
 **Try this in 10 minutes.** Ask for a short conversation. “Which result could I show that would demonstrate I’m ready for the next level?”
 
-**If the moment has passed.** If the requirements keep changing, keep a written record and compare one outside role.
+**Another way forward.** If the requirements keep changing, keep a written record and compare one outside role.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What did you hear in a conversation that told you whether there was room to grow?
 
@@ -297,7 +381,17 @@ Original topic “A stalled promotion” · Suggested ages 35–45 · [Plan my n
 
 **Try this in 15 minutes.** Ask a potential user what they did the last time this problem came up and how long it took.
 
-**If the moment has passed.** If you have invested already, pause new commitments. Look closely at the customer most eager to come back.
+**Another way forward.** If you have invested already, pause new commitments. Look closely at the customer most eager to come back.
+
+**[Evidence and experience · E11](../evidence.md#e11)　What was left of the idea after meeting users?**
+
+**Randomized trial**　A randomized trial followed 116 Italian startups. Both groups learned how to obtain market feedback. Teams also taught to state and test hypotheses were more likely to change their original idea. [Management Science · 10.1287/mnsc.2018.3249](https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249)
+
+**What this can tell us**　Changing direction does not guarantee profit. Copying a successful company is no guarantee either.
+
+**Published account**　An early adviser remembers Airbnb’s founders renting a camera and visiting hosts in New York to photograph rooms. Sitting down with them revealed that many depended on the income to make rent. [Paul Graham · Y Combinator](https://www.ycombinator.com/blog/the-airbnbs)
+
+> Which part of a plan did you drop after talking to a user?
 
 **A question for readers.** What did a customer say that overturned your most confident assumption?
 
@@ -319,7 +413,17 @@ Original topic “Testing a business idea” · Suggested ages 25–35 · [Plan 
 
 **Try this in 10 minutes.** Send a willing reviewer a sample stripped of identifying details. Circle the one thing you are unsure about.
 
-**If the moment has passed.** Try a peer review group. Ask a colleague which step they found hardest to follow.
+**Another way forward.** Try a peer review group. Ask a colleague which step they found hardest to follow.
+
+**[Evidence and experience · E36](../evidence.md#e36)　Who could I ask a beginner’s question in my first term?**
+
+**Randomized trial**　A field trial randomized 150 women entering engineering to a female peer mentor, a male peer mentor or no mentor. Those paired with female peers showed advantages in belonging and staying in engineering. [Peer mentoring trial · PMC5468611](https://pmc.ncbi.nlm.nih.gov/articles/PMC5468611/)
+
+**What this can tell us**　This was a particular student population, field and programme. It cannot choose a mentor by gender for everyone. The story comes from a different programme.
+
+**Published account**　A Berkeley student arrived without knowing where to start. A mentor helped with a résumé, introductions and lessons from earlier missteps. After being a mentee, the student went on to work for the programme. [UC Berkeley Engineering · Student interview](https://engineering.berkeley.edu/podcast/ess-701-berkeley-mentorship-cohort/)
+
+> If someone two years ahead had time to look at one piece of your work, what would you bring?
 
 **A question for readers.** Which specific edit made you remember the person who suggested it?
 
@@ -341,7 +445,9 @@ Original topic “Finding a mentor” · Suggested ages 22–30 · [Plan my next
 
 **Try this in 15 minutes.** Ask a colleague, “Where could I remove an obstacle for you this week?”
 
-**If the moment has passed.** Agree again on which decisions each person can make. Give everyone a way to raise concerns.
+**Another way forward.** Agree again on which decisions each person can make. Give everyone a way to raise concerns.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What took you longest to let go of as a new manager?
 
@@ -363,7 +469,9 @@ Original topic “Your first management role” · Suggested ages 28–35 · [Pl
 
 **Try this in 15 minutes.** Write down the problem you can address, what you will deliver and the results you cannot promise.
 
-**If the moment has passed.** Walk people through a public example and ask for feedback. Check the scope of any professional qualifications the work requires.
+**Another way forward.** Walk people through a public example and ask for feedback. Check the scope of any professional qualifications the work requires.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which request did you turn down that made a client trust you more?
 
@@ -387,7 +495,17 @@ Original topic “Independent consulting” · Suggested ages 35–45 · [Plan m
 
 **Try this in 15 minutes.** Organize only notices and personal records you are entitled to keep. List dates to verify and the official places to ask.
 
-**If the moment has passed.** If a date has passed, ask the relevant local office what can still be filed. Keep paperwork and job hunting on separate lists.
+**Another way forward.** If a date has passed, ask the relevant local office what can still be filed. Keep paperwork and job hunting on separate lists.
+
+**[Evidence and experience · E23](../evidence.md#e23)　Who else could you call when a layoff notice arrives?**
+
+**Guidance**　Minnesota’s programme for eligible displaced workers covers people who have received notice as well as those already laid off. It offers counselling, job search support and approved training. [Minnesota · CareerForce](https://careerforce.mn.gov/dislocatedworker)
+
+**What this can tell us**　Eligibility is local. Check with employment services where you live. A programme profile cannot tell you the odds of finding work after a course.
+
+**Published account**　An IT project manager had years of hands-on experience but no matching credentials. After a restructuring he met a counsellor through the programme, chose training and earned two certifications. He had an offer for another project management job less than a month after finishing. [CareerForce · Participant profile](https://careerforce.mn.gov/so/node/112503)
+
+> What help did you only find out about once your job was at risk?
 
 **A question for readers.** What do you wish someone had reminded you to do on your last day at your desk?
 
@@ -413,7 +531,9 @@ Original topic “Recovering from a layoff” · Suggested ages 30–45 · [Plan
 
 **Try this in 15 minutes.** List every hour on your last job from first inquiry through follow-up. Circle the longest part.
 
-**If the moment has passed.** Change one part of delivery. On your next order, record whether it saved time.
+**Another way forward.** Change one part of delivery. On your next order, record whether it saved time.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which free extra ended up taking nearly all your time?
 
@@ -437,7 +557,17 @@ Original topic “Sustainable independent work” · Suggested ages 30–45 · [
 
 **Try this in 15 minutes.** Compare three job ads from different dates. Mark the specific tasks employers still need.
 
-**If the moment has passed.** Set a date to reassess. Apply for one related role to see what response you get.
+**Another way forward.** Set a date to reassess. Apply for one related role to see what response you get.
+
+**[Evidence and experience · E28](../evidence.md#e28)　The job I accepted in autumn was gone by May**
+
+**Longitudinal study**　Researchers linked Canadian university and employment records. Graduates entering a recession experienced an initial earnings loss that took roughly eight to ten years to fade on average. [NBER · Canadian graduates study](https://www.nber.org/papers/w12159)
+
+**What this can tell us**　The data cover Canada from 1982 to 1999. They cannot forecast an individual’s pay today or establish that delaying a job search is preferable.
+
+**Published account**　A student in China chose one of five offers during autumn recruitment. Near graduation the company cancelled the position. Campus recruiting was almost over, and many other openings required experience. She found herself between two hiring cycles. [Hualong.com · Graduate interview](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
+
+> What alternative had you kept open? Was it still there when you needed it?
 
 **A question for readers.** Which sign finally helped you decide to stay or go?
 
@@ -461,7 +591,9 @@ Original topic “An industry downturn” · Suggested ages 30–50 · [Plan my 
 
 **Try this in 15 minutes.** Make one plan for the first Wednesday after you leave. Pick a time and someone to meet.
 
-**If the moment has passed.** Start a routine with an old friend or a community activity. A new title can wait.
+**Another way forward.** Start a routine with an old friend or a community activity. A new title can wait.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What small part of your old routine did you miss most?
 
@@ -483,7 +615,17 @@ Original topic “Leaving a long-held role” · Suggested ages 45–55 · [Plan
 
 **Try this in 15 minutes.** Plan a weekday without a commute. Leave time both to yourself and with someone else.
 
-**If the moment has passed.** If you have retired, experiment for a week. Keep the one thing you want to do again the next day.
+**Another way forward.** If you have retired, experiment for a week. Keep the one thing you want to do again the next day.
+
+**[Evidence and experience · E22](../evidence.md#e22)　Who would you spend a Wednesday with after retirement?**
+
+**Guidance**　The US National Institute on Aging suggests regular contact, enjoyable activities and volunteering as possible ways to stay connected. [US National Institute on Aging](https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected)
+
+**What this can tell us**　People differ in how much company they want. Returning to work was this person’s choice. Retirement need not involve another job.
+
+**Published account**　A retiree applying to become a training officer cut a four-and-a-half-page CV down to two and a half. He says much of his job is listening. The variety and the people he works with are what he enjoys. [Centre for Ageing Better · Interview](https://ageing-better.org.uk/index.php/stories/colins-story)
+
+> If you had next Wednesday free, which part would you keep for yourself and whom might you see?
 
 **A question for readers.** Which part of the day proved harder to fill than you expected?
 
@@ -507,9 +649,19 @@ Original topic “Planning life after work” · Suggested ages 50–65 · [Plan
 
 **What could waiting cost?** Last year’s age, subject or location requirements may send you down the wrong path this year.
 
-**Try this in 15 minutes.** Open the current official notice and list of positions. Mark the eligibility requirements, deadline and workplace.
+**Try this in 15 minutes.** In the current notice and job list, check eligibility, separate registration and application deadlines, and the job location.
 
-**If the moment has passed.** If you missed this round, ask about the next one and other hiring routes. Set a date to review your preparation.
+**Another way forward.** If you missed this round, ask about the next one and other hiring routes. Set a date to review your preparation.
+
+**[Evidence and experience · E06](../evidence.md#e06)　One exam, two closing dates**
+
+**Dated notice**　In mainland China’s 2027 central civil service cycle, the usual age range was 18–38, with birth-month rules and exceptions. Registration and verification closed at 6 pm on 23 October 2026. Applications closed 24 hours later. [China · 2027 civil service notice](https://shanghai.chinatax.gov.cn/xxgk/rsxx/202610/t481763.html)
+
+**What this can tell us**　Both dates have passed. Local recruitment, individual jobs and future cycles can differ. Read the current notice and job list before ruling yourself out.
+
+**Published account**　In a report about a different cycle, a 36-year-old former programmer had just started working at a rural school hundreds of kilometres from home. A change in age rules made him consider applying again, a month into the job. [Time Weekly interview · 2025](https://finance.sina.com.cn/roll/2025-10-17/doc-infuexsi1503643.shtml)
+
+> Which eligibility rule changed your mind about applying?
 
 **A question for readers.** What new piece of information made you keep preparing or decide to stop?
 
@@ -521,7 +673,7 @@ Related reading · [Start with the jobs a degree could lead to](../book/01-learn
 
 Further reading · [Beijing Municipal Government (reprint) · China’s national civil service recruitment notice for 2026](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202510/t20251015_4224742.html)
 
-Original topic “China’s civil service exams” · Suggested ages 20–35 · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W100) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W100) · [中文](../../book/02-work.md#w100)
+Original topic “China’s civil service exams” · Check the current notice · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W100) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W100) · [中文](../../book/02-work.md#w100)
 
 ---
 
@@ -535,7 +687,17 @@ Original topic “China’s civil service exams” · Suggested ages 20–35 · 
 
 **Try this in 15 minutes.** Choose three jobs you would like. Separate written requirements from guesses and from results you can demonstrate.
 
-**If the moment has passed.** If you have been turned down, review a sample with a peer. Treat the next application as a chance to get feedback.
+**Another way forward.** If you have been turned down, review a sample with a peer. Treat the next application as a chance to get feedback.
+
+**[Evidence and experience · E09](../evidence.md#e09)　Who actually values those years of experience?**
+
+**Field study**　Researchers sent fictitious applications to selected US jobs. Women near retirement age received fewer callbacks than younger women. Patterns varied across occupations and by gender. [Federal Reserve Bank of San Francisco](https://www.frbsf.org/research-and-insights/publications/economic-letter/age-discrimination-and-hiring-older-workers/)
+
+**What this can tell us**　The study cannot establish a cutoff at 35 or explain a particular unanswered application.
+
+**Published account**　When a British carer mentioned her age, one company asked whether she could touch her toes. A family later hired her precisely because they wanted an older carer for their mother. [Centre for Ageing Better · First-person account](https://ageing-better.org.uk/index.php/stories/denises-voice-ageism-recruitment)
+
+> In which job did those extra years come in handy?
 
 **A question for readers.** When did age affect a choice you made? Which assumption proved wrong?
 
@@ -561,7 +723,17 @@ Original topic “Age concerns at work” · Suggested ages 28–40 · [Plan my 
 
 **Try this in 15 minutes.** List three tasks from yesterday. Mark where a tool can help and where a human must check. Build a sample with no sensitive data.
 
-**If the moment has passed.** If the role has changed, show your judgment in a work sample. Test it against an actual opening.
+**Another way forward.** If the role has changed, show your judgment in a work sample. Test it against an actual opening.
+
+**[Evidence and experience · E10](../evidence.md#e10)　How much of the afternoon goes into meeting notes?**
+
+**Field study**　A study tracked the rollout of a generative AI assistant to 5,172 customer support agents at one company. Issues resolved per hour rose by 15% on average, with larger gains for less experienced workers. [QJE · 2025 · qjae044](https://academic.oup.com/qje/article/140/2/889/7990658)
+
+**What this can tell us**　This average belongs to one setting. Count review time and rework in your own workflow. Keep private records out of unapproved tools.
+
+**Published account**　In a London borough, staff could spend hours turning meeting notes into support plans. The council built BD Notes to turn unstructured material into a draft using templates. This is the team’s own account. [Local Government Association · BD Notes](https://www.local.gov.uk/case-studies/barking-and-dagenham-council-bd-notes-house-developed-ai-app)
+
+> Which task was still worth handing off after you counted the corrections?
 
 **A question for readers.** Which step did you think could never be replaced? Which one became more important?
 
@@ -585,7 +757,9 @@ Original topic “Work after automation” · Suggested ages 25–45 · [Plan my
 
 **Try this in 10 minutes.** Write down when you are available, what you offer and where you will direct needs beyond your experience.
 
-**If the moment has passed.** Reserve time offline again. For crises or medical concerns, encourage prompt help from qualified services.
+**Another way forward.** Reserve time offline again. For crises or medical concerns, encourage prompt help from qualified services.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What did you fear losing the first time you signed off on time? What actually happened?
 

@@ -5,6 +5,7 @@ from pathlib import Path
 from io import BytesIO
 from zipfile import ZipFile, ZipInfo, ZIP_STORED
 import os
+import evidence
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = 'https://pkuhanchao-lgtm.github.io/LifeWindows/'
@@ -28,6 +29,7 @@ byid = {w['id']:w for w in W}
 areas = list(dict.fromkeys(w['area'] for w in W))
 files = dict(zip(areas,['01-learning','02-work','03-money','04-health','05-family']))
 def validate():
+    evidence.validate(byid)
     assert [w['id'] for w in W]==[f'W{n:03}' for n in range(1,109)]
     assert len(files)==len(areas)==5
     for k in ['original','title','step','cost','signal','question','repair']:
@@ -58,7 +60,7 @@ def build_site(is_en=False):
         return english.compile_text(s,english.portable_labels(data),WEB) if is_en else s
     qr=json.loads(read('assets/qr'+suffix+'.json'))
     assert qr['base']==url and set(qr['codes'])==set(byid)|{s['id'] for s in S}|{'care'}
-    packed=json.dumps({**local,'qr':qr['codes']},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    packed=json.dumps({**local,'evidence':evidence.records(is_en),'qr':qr['codes']},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     css=read('app/ui.css')+('\n'+read('app/en.css') if is_en else '')
     html=source('template.html').replace('/* STYLE */',css).replace('/* DATA */',packed)
     for tag,part in [('ENGINE','engine.js'),('APP','app.js')]:
@@ -111,10 +113,12 @@ if __name__=='__main__':
     validate()
     build_both()
     write('skills/life-windows/scripts/engine.cjs', read('app/engine.js'))
-    write('skills/life-windows/assets/guide.json',json.dumps({k:v for k,v in data.items() if k!='care'},ensure_ascii=False,separators=(',',':'))+'\n')
+    write('skills/life-windows/assets/guide.json',json.dumps(dict(evidence=evidence.records(),**{k:v for k,v in data.items() if k!='care'}),ensure_ascii=False,separators=(',',':'))+'\n')
     translated=english.translate(data)
     write('skills/life-windows/scripts/engine.en.cjs',english.compile_text(read('app/engine.js'),english.portable_labels(data),WEB))
-    write('skills/life-windows/assets/guide.en.json',json.dumps({k:v for k,v in translated.items() if k!='care'},ensure_ascii=False,separators=(',',':'))+'\n')
+    write('skills/life-windows/assets/guide.en.json',json.dumps(dict(evidence=evidence.records(True),**{k:v for k,v in translated.items() if k!='care'}),ensure_ascii=False,separators=(',',':'))+'\n')
+    evidence.library(W,write,WEB)
+    evidence.library(translated['windows'],write,WEB+'en/',True)
     from english_readers import make as english_readers
     english_readers(translated,files,write,WEB+'en/',GH)
     from readers import make

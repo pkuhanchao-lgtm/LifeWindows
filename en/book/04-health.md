@@ -6,7 +6,7 @@ Age ranges are editorial suggestions. Check real dates and eligibility for yours
 
 Adults can post on GitHub. Your username and your words will be public. Omit identifying details. [Posting and privacy](../participate.md)
 
-- [W061 Is a dental assessment still worth asking for?](#w061)
+- [W061 When should we ask about braces?](#w061)
 - [W062 Your child says the board is blurry](#w062)
 - [W063 When hair loss is on your mind](#w063)
 - [W064 What keeps taking your bedtime?](#w064)
@@ -31,17 +31,37 @@ Adults can post on GitHub. Your username and your words will be public. Omit ide
 
 <a id="w061"></a>
 
-## W061 · Is a dental assessment still worth asking for?
+## W061 · When should we ask about braces?
 
-> Chewing is uncomfortable, or you would like to change the alignment of your teeth. You worry that you have missed your chance.
+> Your child’s adult teeth are coming in unevenly. Should you ask now or wait? You may have a similar question about your own teeth.
 
-**What could waiting cost?** Deciding from a photo or your age alone can overlook dental health and the time and cost of follow-up visits.
+**What could waiting cost?** Some problems can wait. Others benefit from an early assessment. Age or a photo alone cannot tell you which.
 
-**Try this in 10 minutes.** Write down what most affects daily life. Ask a dental professional about assessment, alternatives and follow-up.
+**Try this in 10 minutes.** Write down the change you noticed. Ask a dental professional what needs attention now and when to check again if you wait.
 
-**If the moment has passed.** Adults can bring previous records to a consultation. Separate what would improve function from what you would prefer visually.
+**Another way forward.** Adults can ask too. Bring past records and explain what bothers you when you chew or smile.
 
-**A question for readers.** If you could do the consultation again, which three questions would you bring?
+**[Evidence and experience · E01](../evidence.md#e01)　Does a checkup mean braces right away?**
+
+**Systematic review**　A Cochrane review looked at children with prominent upper front teeth. New injuries to the front teeth occurred in 31 of 161 children treated early with functional appliances and 51 of 171 treated later. The evidence was of moderate certainty. [Cochrane · CD003452](https://www.cochrane.org/evidence/CD003452_orthodontic-treatment-prominent-upper-front-teeth-children)
+
+**What this can tell us**　The figures concern injury. They cannot predict appearance or apply to every uneven smile. Monitoring may be appropriate after an assessment.
+
+**Published account**　An 11-year-old girl was concerned that her front teeth stuck out. The team assessed her bite and jaws, used a functional appliance and later fitted fixed braces for finer adjustments. Eleven was her age at the visit. [Clinical report · 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10675844/)
+
+> What would you have wanted an adult to ask about your own discomfort?
+
+**[Evidence and experience · E02](../evidence.md#e02)　Should we wait for all the adult teeth to come in?**
+
+**Guidance**　Beijing’s health authority distinguishes between different bite problems. Mild crowding of the lower front teeth is common while teeth are changing and often needs no immediate treatment. Some bite problems warrant an earlier assessment. [Beijing Health Commission · 2024](https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202401/t20240109_3530173.html)
+
+**What this can tell us**　The child in this report had an underbite, a different condition from prominent upper front teeth. A dental professional can assess timing for the individual child.
+
+**Published account**　A parent believed braces had to wait until age 12. When the family came in at that age, the team found a severe underbite and recommended treatment in stages. The account cannot tell us what an earlier visit would have changed. [Shaoyang University hospital · 2020](https://fsdeyy.hnsyu.edu.cn/info/1036/2383.htm)
+
+> If the plan is to watch and wait, which changes should bring you back sooner?
+
+**A question for readers.** Looking back on your own dental visits, what do you wish an adult had asked you?
 
 [Public posts](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W061) · [Missed it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W061/0) · [Went for it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W061/1) · [Still deciding](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W061/2)
 
@@ -49,7 +69,7 @@ Related reading · [Your child says the board is blurry](../book/04-health.md#w0
 
 Further reading · [World Health Organization · Oral health](https://www.who.int/news-room/fact-sheets/detail/oral-health)
 
-Original topic “Considering orthodontic care” · Suggested ages 12–18 · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W061) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W061) · [中文](../../book/04-health.md#w061)
+Original topic “Considering orthodontic care” · Based on need · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W061) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W061) · [中文](../../book/04-health.md#w061)
 
 ---
 
@@ -63,17 +83,27 @@ Original topic “Considering orthodontic care” · Suggested ages 12–18 · [
 
 **Try this in 5 minutes.** Note when you first noticed a change. Find the last exam record and ask an eye care professional what to do next.
 
-**If the moment has passed.** You can still ask if the old report is missing. Start keeping dated records with this visit.
+**Another way forward.** You can still ask if the old report is missing. Start keeping dated records with this visit.
+
+**[Evidence and experience · E03](../evidence.md#e03)　When the board goes blurry**
+
+**Systematic review**　A review pooled three randomized trials with 2,104 children. At two years, 22.5% in groups offered more outdoor time had developed myopia, compared with 26.7% in the comparison groups. The evidence was of moderate certainty. [Cochrane · CD013549](https://www.cochrane.org/evidence/CD013549_what-are-benefits-and-risks-interventions-increase-time-spent-outdoors-preventing-incidence-and)
+
+**What this can tell us**　Findings varied by follow-up time. Prevention cannot tell us why one child cannot see clearly. A change in vision calls for timely professional assessment.
+
+**Published account**　A fifth grader struggled to see the board. Her family could not afford glasses. When a mobile vision service came to school, she received glasses at no cost along with her classmates. Access was the missing step. [Vision To Learn](https://visiontolearn.org/opinion-pieces/giving-kids-a-view-to-a-better-future/)
+
+> Who first noticed a problem when you were at school? What made it hard to get help?
 
 **A question for readers.** What first alerted you that your child was having trouble seeing?
 
 [Public posts](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W062) · [Missed it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W062/0) · [Went for it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W062/1) · [Still deciding](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W062/2)
 
-Related reading · [Is a dental assessment still worth asking for?](../book/04-health.md#w061) · [What keeps taking your bedtime?](../book/04-health.md#w064)
+Related reading · [When should we ask about braces?](../book/04-health.md#w061) · [What keeps taking your bedtime?](../book/04-health.md#w064)
 
 Further reading · [World Health Organization · Blindness and vision impairment](https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment)
 
-Original topic “Changes in a child’s vision” · Suggested ages 6–18 · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W062) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W062) · [中文](../../book/04-health.md#w062)
+Original topic “Changes in a child’s vision” · Based on need · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W062) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W062) · [中文](../../book/04-health.md#w062)
 
 ---
 
@@ -87,7 +117,9 @@ Original topic “Changes in a child’s vision” · Suggested ages 6–18 · [
 
 **Try this in 10 minutes.** Make a timeline of the changes and products you have used. Take it to a dermatology appointment.
 
-**If the moment has passed.** If you have tried several approaches, review the list with a professional. Avoid changing medication based on a post.
+**Another way forward.** If you have tried several approaches, review the list with a professional. Avoid changing medication based on a post.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What misconception do you wish someone had cleared up before your appointment?
 
@@ -109,7 +141,17 @@ Original topic “Changes in hair growth” · Suggested ages 25–35 · [Plan m
 
 **Try this in 5 minutes.** Think through the last half hour before bed yesterday. Move one task to an earlier part of today.
 
-**If the moment has passed.** For shift work or childcare, discuss a handoff. If the problem persists or affects your days, seek professional support.
+**Another way forward.** For shift work or childcare, discuss a handoff. If the problem persists or affects your days, seek professional support.
+
+**[Evidence and experience · E15](../evidence.md#e15)　Was half an hour at lunch enough to get through the day?**
+
+**Guidance**　The NHS advises seeking assessment for signs such as breathing that stops and starts during sleep or severe daytime tiredness. Someone else may notice the night-time changes first. [NHS · Sleep apnoea](https://www.nhs.uk/conditions/sleep-apnoea/)
+
+**What this can tell us**　Sleepiness has many causes. Describe the timing and daily impact to a clinician. A story cannot diagnose sleep apnoea.
+
+**Published account**　In a new job, a man needed a half-hour nap at lunch to get through the afternoon and worried what his colleagues might think. He also fell asleep involuntarily with friends. His hospital describes his experience of sleep apnoea. [Manchester University NHS Foundation Trust · 2025](https://mft.nhs.uk/2025/04/10/my-life-has-been-transformed-its-a-relief-to-be-normal-again-manchester-hospital-one-of-the-first-to-use-a-revolutionary-new-treatment-that-may-help-thousands-sleep-bette/)
+
+> What ordinary incident would help you explain just how tired you feel?
 
 **A question for readers.** How did you make room for some time of your own during the day?
 
@@ -117,7 +159,7 @@ Original topic “Changes in hair growth” · Suggested ages 25–35 · [Plan m
 
 [Public posts](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W064) · [Missed it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W064/0) · [Went for it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W064/1) · [Still deciding](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W064/2)
 
-Related reading · [Is a dental assessment still worth asking for?](../book/04-health.md#w061) · [Your child says the board is blurry](../book/04-health.md#w062)
+Related reading · [When should we ask about braces?](../book/04-health.md#w061) · [Your child says the board is blurry](../book/04-health.md#w062)
 
 Further reading · [World Health Organization · Mental health](https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response)
 
@@ -135,7 +177,17 @@ Original topic “Protecting sleep” · Suggested ages 30–45 · [Plan my next
 
 **Try this in 5 minutes.** Note when the discomfort started, the movement most affected and the setting at work. Bring those details to a professional.
 
-**If the moment has passed.** If work or daily life is affected, seek care promptly. Ask about activity that fits your assessment.
+**Another way forward.** If work or daily life is affected, seek care promptly. Ask about activity that fits your assessment.
+
+**[Evidence and experience · E31](../evidence.md#e31)　How much less did people sit with a sit-stand desk?**
+
+**Systematic review**　A review pooled ten studies. Compared with seated desks, sit-stand desks reduced sitting by an average of about 100 minutes per workday at follow-up of up to three months. The evidence was low quality. [Cochrane · CD010912](https://www.cochrane.org/evidence/CD010912_workplace-interventions-methods-reducing-time-spent-sitting-work)
+
+**What this can tell us**　Time spent sitting and relief from pain are separate outcomes. The study does not prescribe a standing target.
+
+**Published account**　An employee at a university chose an adjustable workstation when her office moved. It found an unexpected use as a meeting spot. Small groups could gather around the raised screen to discuss their work. [Emory University · Staff interview](https://news.emory.edu/stories/2013/07/more-employees-trading-chairs-fit-friendly-desks)
+
+> Which routine task would naturally let you change position for a while?
 
 **A question for readers.** Which change at work made the day a little easier?
 
@@ -159,7 +211,17 @@ Original topic “Neck and back discomfort” · Suggested ages 28–45 · [Plan
 
 **Try this in 15 minutes.** Each write down whether you want children, what care you could take on and which health questions to bring to a professional.
 
-**If the moment has passed.** An age range cannot tell you about your fertility. Seek timely professional advice if you have concerns. Choosing no children remains an option.
+**Another way forward.** An age range cannot tell you about your fertility. Seek timely professional advice if you have concerns. Choosing no children remains an option.
+
+**[Evidence and experience · E24](../evidence.md#e24)　Do I still go for the promotion while I wait?**
+
+**Guidance**　A professional committee reviewing natural fertility describes age-related declines in both men and women, with a more pronounced pattern in women. [American Society for Reproductive Medicine · Committee opinion](https://www.asrm.org/practice-guidance/practice-committee-documents/optimizing-natural-fertility-a-committee-opinion-2021/)
+
+**What this can tell us**　Population patterns in natural conception cannot predict an individual treatment outcome or decide whether to have children. A qualified professional can help discuss individual circumstances and options.
+
+**Published account**　A woman in the UK was told to expect a two-year wait for treatment. She decided to go for a promotion so she had something else to focus on. An eligibility change halved the wait. The first treatment cycle was unsuccessful. [UK HFEA · First-person account](https://www.hfea.gov.uk/i-am/heterosexual-couples/kirstys-story/)
+
+> Which other plan would you want to keep while something important remains uncertain?
 
 **A question for readers.** Did the answer change once you talked seriously about who would provide the care?
 
@@ -185,7 +247,17 @@ Original topic “Deciding whether to have children” · Suggested ages 25–35
 
 **Try this in 10 minutes.** Gather dated reports and a medication list. Write down the questions you want to ask a health professional.
 
-**If the moment has passed.** You can start with a professional assessment. In a medical emergency, seek emergency help immediately.
+**Another way forward.** You can start with a professional assessment. In a medical emergency, seek emergency help immediately.
+
+**[Evidence and experience · E32](../evidence.md#e32)　What should I ask after a first blood pressure reading?**
+
+**Systematic review**　A review pooled 15 studies of initial office blood pressure screening in 11,309 people. Compared with ambulatory monitoring, office screening could both miss hypertension and misclassify people as having it. [USPSTF · Blood pressure evidence review](https://www.uspreventiveservicestaskforce.org/uspstf/document/final-evidence-summary/hypertension-in-adults-screening)
+
+**What this can tell us**　A reading needs clinical context. Follow urgent advice promptly. Do not delay emergency care to collect more readings.
+
+**Published account**　A man in England went to a pharmacy for cold symptoms. The pharmacist found a concerning blood pressure reading and recommended emergency care. His son took him to hospital. Further assessment led to a diagnosis and a plan to record his readings after discharge. [NHS Essex · Patient account](https://www.essex.icb.nhs.uk/news/allan-blood-pressure-check-pharmacy-story/)
+
+> What would you want to tell the clinician about the timing, how you felt and what happened next?
 
 **A question for readers.** What conversation helped you understand the line on the report that worried you most?
 
@@ -209,7 +281,17 @@ Original topic “Understanding heart health” · Suggested ages 40–55 · [Pl
 
 **Try this in 10 minutes.** Record the change that affects your life most and how long it has lasted. Take it to an appointment.
 
-**If the moment has passed.** You can raise the subject at any age. Try asking someone close to you for one specific kind of help.
+**Another way forward.** You can raise the subject at any age. Try asking someone close to you for one specific kind of help.
+
+**[Evidence and experience · E16](../evidence.md#e16)　A familiar name slips out of reach**
+
+**Guidance**　WHO reports that natural menopause most often occurs between 45 and 55. Some people experience very little disruption during the transition. Others find it affects daily life substantially. [World Health Organization · Menopause](https://www.who.int/news-room/fact-sheets/detail/menopause)
+
+**What this can tell us**　A population range cannot predict one person’s timing. Surgery or treatment can also bring about changes. Discuss new or troubling symptoms with a clinician.
+
+**Published account**　A UK employee struggled to find words and remember names. She feared colleagues would doubt her abilities. Five women contacted her the day she wrote about it, one in tears. She went on to set up a monthly support group. [NHS · Staff account 2023](https://www.noecpc.nhs.uk/news/world-menopause-day-2023-anne-s-story)
+
+> What small change at work would make it easier to ask for what you need?
 
 **A question for readers.** What do you wish colleagues or family had understood sooner?
 
@@ -233,7 +315,9 @@ Original topic “Menopause” · Suggested ages 45–55 · [Plan my next step](
 
 **Try this in 5 minutes.** Add one observation unrelated to weight this week, such as how you feel after a walk.
 
-**If the moment has passed.** If concerns about weight keep returning, consider individual support from a qualified professional.
+**Another way forward.** If concerns about weight keep returning, consider individual support from a qualified professional.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What change did you notice without looking at a number?
 
@@ -257,7 +341,17 @@ Original topic “Weight and well-being” · Suggested ages 25–35 · [Plan my
 
 **Try this in 10 minutes.** Name an everyday movement you want to keep doing independently. Ask a professional about appropriate training.
 
-**If the moment has passed.** Discuss adjustments that fit what you can do today. Have significant changes or discomfort assessed first.
+**Another way forward.** Discuss adjustments that fit what you can do today. Have significant changes or discomfort assessed first.
+
+**[Evidence and experience · E17](../evidence.md#e17)　What would it take to get from home to a group class?**
+
+**Randomized trial**　LIFE enrolled 1,635 sedentary adults aged 70–89 with physical limitations who could walk 400 metres. Over an average of 2.6 years, 30.1% in the activity group and 35.5% in the health education group lost the ability to complete that walk as specified. [JAMA · LIFE · PMC4266388](https://pmc.ncbi.nlm.nih.gov/articles/PMC4266388/)
+
+**What this can tell us**　Participants had professional support and met specific entry criteria. The ages and distance describe the study. They do not set a personal exercise target.
+
+**Published account**　After several falls, an 81-year-old man was assessed for balance and strength work. His team adjusted the plan after surgery. He started with sessions at home before joining classes at a community hospital. [County Durham and Darlington NHS](https://www.cddft.nhs.uk/about-us/news/supporting-independence-and-preventing-falls-johns-journey-community-falls-service)
+
+> Where do you want to be able to go, and what do you want to keep doing there?
 
 **A question for readers.** What small daily task do you still want to do yourself many years from now?
 
@@ -281,7 +375,9 @@ Original topic “Maintaining strength” · Suggested ages 35–50 · [Plan my 
 
 **Try this in 5 minutes.** Note the timing, what was happening that day and any recent changes. Bring this to a health professional.
 
-**If the moment has passed.** Seek care promptly for recurring problems. Even an incomplete record is worth bringing.
+**Another way forward.** Seek care promptly for recurring problems. Even an incomplete record is worth bringing.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What kind of note helped you explain the problem in just a few minutes?
 
@@ -303,7 +399,17 @@ Original topic “Digestive health” · Suggested ages 28–40 · [Plan my next
 
 **Try this in 5 minutes.** Write down when you feel least comfortable. Could the desk, chair or a frequently used object be easier to reach?
 
-**If the moment has passed.** Have persistent pain or difficulty moving assessed before deciding what to adjust.
+**Another way forward.** Have persistent pain or difficulty moving assessed before deciding what to adjust.
+
+**[Evidence and experience · E31](../evidence.md#e31)　How much less did people sit with a sit-stand desk?**
+
+**Systematic review**　A review pooled ten studies. Compared with seated desks, sit-stand desks reduced sitting by an average of about 100 minutes per workday at follow-up of up to three months. The evidence was low quality. [Cochrane · CD010912](https://www.cochrane.org/evidence/CD010912_workplace-interventions-methods-reducing-time-spent-sitting-work)
+
+**What this can tell us**　Time spent sitting and relief from pain are separate outcomes. The study does not prescribe a standing target.
+
+**Published account**　An employee at a university chose an adjustable workstation when her office moved. It found an unexpected use as a meeting spot. Small groups could gather around the raised screen to discuss their work. [Emory University · Staff interview](https://news.emory.edu/stories/2013/07/more-employees-trading-chairs-fit-friendly-desks)
+
+> Which routine task would naturally let you change position for a while?
 
 **A question for readers.** When did you realize that changing your surroundings would help more than trying harder?
 
@@ -327,7 +433,9 @@ Original topic “Posture and comfort” · Suggested ages 12–25 · [Plan my n
 
 **Try this in 10 minutes.** Write down discomfort, personal preferences and advertising claims separately. Prepare questions about the first list.
 
-**If the moment has passed.** Keep a list of products you have tried. Seek care promptly for unusual changes or persistent discomfort.
+**Another way forward.** Keep a list of products you have tried. Seek care promptly for unusual changes or persistent discomfort.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which purchase could have waited?
 
@@ -349,7 +457,17 @@ Original topic “Skin changes and appearance” · Suggested ages 25–35 · [P
 
 **Try this in 5 minutes.** Choose an activity you enjoy and can comfortably do. Put the next occasion on your calendar.
 
-**If the moment has passed.** After a long break, reassess your starting point. Seek professional advice first if you have health concerns or discomfort.
+**Another way forward.** After a long break, reassess your starting point. Seek professional advice first if you have health concerns or discomfort.
+
+**[Evidence and experience · E17](../evidence.md#e17)　What would it take to get from home to a group class?**
+
+**Randomized trial**　LIFE enrolled 1,635 sedentary adults aged 70–89 with physical limitations who could walk 400 metres. Over an average of 2.6 years, 30.1% in the activity group and 35.5% in the health education group lost the ability to complete that walk as specified. [JAMA · LIFE · PMC4266388](https://pmc.ncbi.nlm.nih.gov/articles/PMC4266388/)
+
+**What this can tell us**　Participants had professional support and met specific entry criteria. The ages and distance describe the study. They do not set a personal exercise target.
+
+**Published account**　After several falls, an 81-year-old man was assessed for balance and strength work. His team adjusted the plan after surgery. He started with sessions at home before joining classes at a community hospital. [County Durham and Darlington NHS](https://www.cddft.nhs.uk/about-us/news/supporting-independence-and-preventing-falls-johns-journey-community-falls-service)
+
+> Where do you want to be able to go, and what do you want to keep doing there?
 
 **A question for readers.** What brought you back, the activity itself, the company or the place?
 
@@ -373,13 +491,15 @@ Original topic “Staying active” · Suggested ages 20–35 · [Plan my next s
 
 **Try this in 10 minutes.** List past fractures and products you take. Ask a health professional whether an assessment makes sense.
 
-**If the moment has passed.** Even if you paid little attention before, you can start by discussing daily activity and your home environment.
+**Another way forward.** Even if you paid little attention before, you can start by discussing daily activity and your home environment.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What everyday experience first drew your attention to bone health?
 
 [Public posts](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W075) · [Missed it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W075/0) · [Went for it](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W075/1) · [Still deciding](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#write/W075/2)
 
-Related reading · [Is a dental assessment still worth asking for?](../book/04-health.md#w061) · [Your child says the board is blurry](../book/04-health.md#w062)
+Related reading · [When should we ask about braces?](../book/04-health.md#w061) · [Your child says the board is blurry](../book/04-health.md#w062)
 
 Further reading · [World Health Organization · Physical activity](https://www.who.int/news-room/fact-sheets/detail/physical-activity)
 
@@ -397,7 +517,17 @@ Original topic “Bone health” · Suggested ages 12–30 · [Plan my next step
 
 **Try this in 5 minutes.** Describe what you noticed, when it happened and the impact. Leave the diagnosis open.
 
-**If the moment has passed.** Take your notes to a professional. Avoid experimenting with hormones from unverified sources.
+**Another way forward.** Take your notes to a professional. Avoid experimenting with hormones from unverified sources.
+
+**[Evidence and experience · E15](../evidence.md#e15)　Was half an hour at lunch enough to get through the day?**
+
+**Guidance**　The NHS advises seeking assessment for signs such as breathing that stops and starts during sleep or severe daytime tiredness. Someone else may notice the night-time changes first. [NHS · Sleep apnoea](https://www.nhs.uk/conditions/sleep-apnoea/)
+
+**What this can tell us**　Sleepiness has many causes. Describe the timing and daily impact to a clinician. A story cannot diagnose sleep apnoea.
+
+**Published account**　In a new job, a man needed a half-hour nap at lunch to get through the afternoon and worried what his colleagues might think. He also fell asleep involuntarily with friends. His hospital describes his experience of sleep apnoea. [Manchester University NHS Foundation Trust · 2025](https://mft.nhs.uk/2025/04/10/my-life-has-been-transformed-its-a-relief-to-be-normal-again-manchester-hospital-one-of-the-first-to-use-a-revolutionary-new-treatment-that-may-help-thousands-sleep-bette/)
+
+> What ordinary incident would help you explain just how tired you feel?
 
 **A question for readers.** If someone offered to take one task off your hands, which would you choose?
 
@@ -421,7 +551,9 @@ Original topic “Changes in energy” · Suggested ages 45–55 · [Plan my nex
 
 **Try this in 10 minutes.** On your latest care instructions, mark questions to confirm, the next visit and the contact details.
 
-**If the moment has passed.** If you missed an appointment, contact the clinic to rearrange it. Speak to your clinician before changing a dose or stopping medication.
+**Another way forward.** If you missed an appointment, contact the clinic to rearrange it. Speak to your clinician before changing a dose or stopping medication.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What kind of record helped the next caregiver take over?
 
@@ -445,7 +577,9 @@ Original topic “Continuity of care” · Suggested ages 35–50 · [Plan my ne
 
 **Try this in 5 minutes.** Skip the history. Write “Next time I want to be able to pause …” Choose one safe source of support.
 
-**If the moment has passed.** You can stop this exercise at any time. Seek qualified support for continuing distress and immediate help if you are in danger.
+**Another way forward.** You can stop this exercise at any time. Seek qualified support for continuing distress and immediate help if you are in danger.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Without telling the story, how would you like someone to respond so you feel respected?
 
@@ -469,7 +603,17 @@ Original topic “Recovering from past distress” · Suggested ages 25–40 · 
 
 **Try this in 5 minutes.** Describe the situation that bothers you most. Ask a hearing or eye care professional about assessment.
 
-**If the moment has passed.** Adjust captions or text size on your devices. Seek urgent medical attention for sudden, significant changes.
+**Another way forward.** Adjust captions or text size on your devices. Seek urgent medical attention for sudden, significant changes.
+
+**[Evidence and experience · E18](../evidence.md#e18)　When did the oven timer go quiet?**
+
+**Systematic review**　A systematic review found that hearing aids probably improve listening and participation in everyday situations for adults with mild to moderate hearing loss. The evidence was of moderate certainty. [Cochrane · CD012023](https://www.cochrane.org/evidence/CD012023_what-are-benefits-hearing-aids-mild-moderate-hearing-loss-adults-and-do-they-cause-unwanted-effects)
+
+**What this can tell us**　Participants had assessed hearing loss. Missing a sound cannot identify the cause or determine which device might help.
+
+**Published account**　A young man kept a few stock replies for conversations he could not quite follow. Getting hearing aids at 28 brought back the ticking of the oven timer and the beep of a games controller switching on. [RNID · First-person account 2026](https://rnid.org.uk/2026/03/recognising-the-signs-of-hearing-loss-adams-story/)
+
+> Was there a sound you thought had simply disappeared?
 
 **A question for readers.** What small setting helped you rejoin an activity you had been avoiding?
 
@@ -493,7 +637,9 @@ Original topic “Hearing and vision” · Suggested ages 30–50 · [Plan my ne
 
 **Try this in 10 minutes.** Break the activity into movements. Mark where the trouble starts and ask a health professional about it.
 
-**If the moment has passed.** Revisit the pace, setting and supports. Include both safety and what you love about the activity in the plan.
+**Another way forward.** Revisit the pace, setting and supports. Include both safety and what you love about the activity in the plan.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What did you think you would have to give up before you found a different way to do it?
 

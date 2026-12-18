@@ -1,7 +1,7 @@
 /* Pure functions shared by the browser and the command-line reader. */
 (function (root) {
   'use strict'
-  const phases = ['Near the end','In range','Ahead','Past range']
+  const phases = ['Near the upper end','Worth exploring','Plan ahead','Beyond the range']
   const kinds = ['Missed it','Went for it','Still deciding','Let go','Trying it','Find a buddy']
   const channels = ['Regrets','Turning points','Dilemmas','Pitfalls','Progress','Find a buddy','Listening']
   const genders = ['Unspecified','Woman','Man','Nonbinary','Other']
@@ -14,7 +14,8 @@
     return day(d)
   }
   const delta = (d,t) => Math.round((Date.parse(d+'T12:00Z')-Date.parse(t+'T12:00Z'))/86400000)
-  const phase = (w,age) => age < w.lo ? 2 : age > w.hi ? 3 : w.hi-age <=3 ? 0 : 1
+  // Medical questions and current eligibility do not expire at the reader’s age.
+  const phase = (w,age) => w.byNeed ? 1 : age < w.lo ? 2 : age > w.hi ? 3 : w.hi-age <=3 ? 0 : 1
   const fresh = () => ({
     schema:1, revision:0, profile:{age:28,gender:genders[0],situations:[],deadline:null,done:false},
     status:{},notes:[],trail:[],revisits:[],liked:[],muted:[],hidden:[],bookmarks:[],drafts:[],feedback:[],posts:[],
@@ -25,15 +26,17 @@
   const validIssue = s => typeof s==='string' && /^[1-9]\d{0,8}$/.test(s)
   const isAge = n=> Number.isInteger(n) && n>=0 && n<=100
   const aliases = {
-    'housing':[43,103,49], 'home':[43,103,49], 'house':[43,103,49], 'buying':[43,103,49], 'property':[43,103,49],
+    'first':[4,24,28,38], 'apply':[4,100], 'hiring':[24,28,38,101], 'housing':[43,103,49], 'home':[43,103,49], 'house':[43,103,49], 'buying':[43,103,49], 'property':[43,103,49],
     'career-change':[22,27,28,35,36], 'change':[22,27,28,35,36], 'changing':[22,27,28,35,36],
     'switching':[22,27,28,35,36], 'unemployed':[36,44,53,102], 'laid':[36,101,102,44], 'off':[36,101,102,44],
     'layoffs':[36,101,102,44], 'redundancy':[36,101,102,44], 'fired':[36,101,102,44], 'burnout':[64,78,101],
-    'relocate':[103,43], 'moving':[103,43,82], 'kids':[84,90,95,106], 'child':[84,90,95,106],
+    'relocate':[103,43], 'moving':[103,43,82], 'kids':[61,62,84,90,95,106], 'child':[61,62,84,90,95,106], 'children':[61,62,66,84,90,95,106], 'vision':[62,79],
     'mom':[85,86,87], 'mum':[85,86,87], 'dad':[85,86,87], 'photos':[85], 'elderly':[85,87,99],
     'retire':[40,54,87,99], 'retirement':[40,54,87,99], 'pregnancy':[66,84,90], 'college':[4,21,9],
     'university':[4,21,9], 'couples':[81,82,89], 'dating':[81,82,105], 'moving-in':[82,89], 'partner':[81,82,89],
-    'quit':[22,27,36,41,44,53],'raise':[31,22,28],'resign':[22,36,41,44,53],'lost':[4,21,22,27,28,108],'switch':[22,27,28,35,36,101,102], 'jobs':[22,28,31,36,38],'job':[22,31,28,36,101,102],'gap':[28,36,54],'layoff':[36,101,102,44],
+    'braces':[61], 'orthodontics':[61], 'orthodontist':[61], 'brackets':[61], 'orthodontic':[61], 'teeth':[61], 'tooth':[61], 'dental':[61], 'myopia':[62], 'eyesight':[62,79],
+    'majors':[4], 'admissions':[4], 'applications':[4,100], 'careers':[4,21,22], 'major':[4], 'firstjob':[4,24,28,38], 'recruiting':[4,24,28,38], 'newgrad':[4,24,28,38,100], 'offer':[4,24,28,38], 'civil-service':[100],
+    'quit':[22,27,36,41,44,53],'raise':[31,22,28],'resign':[22,36,41,44,53],'lost':[4,21,22,27,28,108],'switch':[22,27,28,35,36,101,102], 'jobs':[22,28,31,36,38],'job':[4,24,28,38,22,31,36,101,102],'gap':[28,36,54],'layoff':[36,101,102,44],
     'unemployment':[36,44,53,102], 'postgraduate':[4,21,9], 'buy':[43,103,49], 'rent':[43,103,41],
     'mortgage':[43,49,103,44], 'savings':[41,42,59], 'debt':[47,49], 'baby':[66,90,106], 'birth':[66,84,90,106],
     'marriage':[82,89,106], 'childfree':[106,66], 'pressure':[88,106,6], 'divorce':[92,88,81],
@@ -43,7 +46,7 @@
     'childcare':[84,90,95,28], 'postpartum':[28,84,95,68], 'return':[28,31,54], 'bias':[101,31,23,6], 'midlife':[101,27,39,40],
     'earn':[25,30,37,107], 'income':[25,30,37,41], 'freelance':[25,26,35,37,107], 'freelancing':[25,35,37,52],
     'ai':[3,102], 'automation':[3,102], 'civil':[100,4], 'friends':[83,93], 'breakup':[81,92,105], 'exercise':[70,74,80],
-    'children':[66,106], 'fertility':[66,106], 'therapy':[7,19,78], 'shy':[2,11,83], 'family':[85,87,92,94]
+     'fertility':[66,106], 'therapy':[7,19,78], 'shy':[2,11,83], 'family':[85,87,92,94]
   }
   function termsMatch(w,text,situations) {
     const all = [w.id,w.original,w.title,w.area,...w.tags,w.signal,w.cost,w.step,w.repair,w.question,
@@ -75,7 +78,8 @@
       if(match.length)reasons.push(match.map(x=>x.title).join(', '))
       if(!selected.length && starter>=0)reasons.push('Editor’s pick for this stage')
       if(mark==='Goal')reasons.push('A goal you set')
-      if(stage===0)reasons.push('Near the end of the suggested range')
+      if(w.byNeed)reasons.push(['W004','W100'].includes(w.id)?'Check the current rules':'Based on your needs')
+      else if(stage===0)reasons.push('Near the end of the suggested range')
       else if(stage===1)reasons.push('Within the suggested range')
       else if(stage===2)reasons.push('Worth exploring early')
       else reasons.push('A different route is possible')

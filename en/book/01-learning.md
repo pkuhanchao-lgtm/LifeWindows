@@ -41,7 +41,9 @@ Adults can post on GitHub. Your username and your words will be public. Omit ide
 
 **Try this in 15 minutes.** Pick a small piece you admire. Recreate one detail for practice and save your first attempt.
 
-**If the moment has passed.** Practice can fit into ten minutes a day. Save a version of the same exercise each week. Ask someone in the field to point out one weakness.
+**Another way forward.** Practice can fit into ten minutes a day. Save a version of the same exercise each week. Ask someone in the field to point out one weakness.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Who gave you the first useful criticism of your work? How much time did it save you?
 
@@ -63,7 +65,9 @@ Original topic “Intensive training” · Suggested ages 15–28 · [Plan my ne
 
 **Try this in 5 minutes.** Record a 40-second voice note with your conclusion, one piece of evidence and the help you need.
 
-**If the moment has passed.** Ask for one minute in a meeting of three people, or add your conclusion to the agenda first.
+**Another way forward.** Ask for one minute in a meeting of three people, or add your conclusion to the agenda first.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** When did speaking up change how people saw you? What were you afraid of?
 
@@ -85,7 +89,17 @@ Original topic “Speaking in public” · Suggested ages 18–35 · [Plan my ne
 
 **Try this in 15 minutes.** Invent five rows of data. Compare what you did by hand with the tool’s output, row by row.
 
-**If the moment has passed.** Try a low-risk task such as spotting typos or sorting public information. Review the result yourself.
+**Another way forward.** Try a low-risk task such as spotting typos or sorting public information. Review the result yourself.
+
+**[Evidence and experience · E10](../evidence.md#e10)　How much of the afternoon goes into meeting notes?**
+
+**Field study**　A study tracked the rollout of a generative AI assistant to 5,172 customer support agents at one company. Issues resolved per hour rose by 15% on average, with larger gains for less experienced workers. [QJE · 2025 · qjae044](https://academic.oup.com/qje/article/140/2/889/7990658)
+
+**What this can tell us**　This average belongs to one setting. Count review time and rework in your own workflow. Keep private records out of unapproved tools.
+
+**Published account**　In a London borough, staff could spend hours turning meeting notes into support plans. The council built BD Notes to turn unstructured material into a draft using templates. This is the team’s own account. [Local Government Association · BD Notes](https://www.local.gov.uk/case-studies/barking-and-dagenham-council-bd-notes-house-developed-ai-app)
+
+> Which task was still worth handing off after you counted the corrections?
 
 **A question for readers.** Which step first saved you time? How long did it take to check for errors?
 
@@ -105,9 +119,39 @@ Original topic “Learning to work with AI” · Suggested ages 15–35 · [Plan
 
 **What could waiting cost?** It can take years to learn that the daily work behind a prestigious qualification makes you unhappy.
 
-**Try this in 15 minutes.** Find two jobs you might want. Mark the qualifications each actually requires and any work samples accepted in their place.
+**Try this in 15 minutes.** Look up a required course and a task in a job you might want. Check what this application needs and when it is due.
 
-**If the moment has passed.** Already graduated? Check the real entry requirements. Compare the cost of extra classes, an internship and a related role.
+**Another way forward.** Already graduated? Check the real entry requirements. Compare the cost of extra classes, an internship and a related role.
+
+**[Evidence and experience · E04](../evidence.md#e04)　I love novels. Should I study literature?**
+
+**Guidance**　China’s education ministry suggests weighing interests, the institution, the subject and possible work. One way to compare those factors is to look at what a required course actually involves. [China’s Ministry of Education · 2025](https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2025/2025_zt10/wd/gkwd_tbcl/202506/t20250604_1192916.html)
+
+**What this can tell us**　The guidance does not assign your priorities. Check this year’s requirements and dates with your province and the university.
+
+**Published account**　A student put Chinese first at every school on the application list. After missing out, the student planned to switch majors. Nearly a year of looking into the classes, the competition and the courses worth keeping led to a decision to skip the transfer application. [Shandong University · Student account](https://www.xljk.sdu.edu.cn/info/1008/10681.htm)
+
+> When did you first notice a gap between enjoying something and wanting to do it every day?
+
+**[Evidence and experience · E05](../evidence.md#e05)　Which box on the college form stopped you?**
+
+**Randomized trial**　In a US randomized experiment, low- and moderate-income families offered hands-on FAFSA help and aid information were more likely to file and enroll. An estimate of potential aid alone had no significant effect on filing. [NBER · FAFSA experiment](https://www.nber.org/papers/w15361)
+
+**What this can tell us**　The experiment concerned financial aid. It cannot predict admission to any college. Check separate dates for applications, aid and supporting documents.
+
+**Published account**　A first-generation student kept passing an information table in her high school cafeteria. Seeing the same person there made it easier to walk up one day. A coach later helped her make sense of essays and financial aid. [College Possible · Student profile](https://collegepossible.org/news/how-first-gen-student-ingrid-found-her-way-to-st-edwards-university/)
+
+> Which box would you have liked someone to sit down and work through with you?
+
+**[Evidence and experience · E27](../evidence.md#e27)　What if I cannot start college this year?**
+
+**Dated notice**　For fall 2027 first-year admission, the University of California listed 1 August 2026 as the day applications opened. The filing period ran from 1 October through 30 November. Preparation and submission had different start dates. [University of California · First-year dates](https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html)
+
+**What this can tell us**　These dates have passed. They belong to one system, intake and application type. Transfer has separate rules. The calendar rolls over, so check your own cycle.
+
+**Published account**　In another year, a student’s mother was hurt in a crash just before he finished high school. Supporting his family meant working nights and taking evening classes at a community college. He planned a transfer and reached UC Riverside five years after high school. [University of California · Transfer student profile](https://www.universityofcalifornia.edu/news/uc-transfer-student-victor-andrade-transfer-strategy-kept-his-eyes-prize)
+
+> If you cannot start this year, what could keep the next route open?
 
 **A question for readers.** What requirement surprised you after graduation? Who could have told you sooner?
 
@@ -119,7 +163,7 @@ Related reading · [Should you sit the exam this year?](../book/02-work.md#w100)
 
 Further reading · [China Employment · A public recruitment campaign in China](https://chinajob.mohrss.gov.cn/c/2026-10-08/614816.shtml)
 
-Original topic “Choosing an education path” · Suggested ages 15–22 · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W004) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W004) · [中文](../../book/01-learning.md#w004)
+Original topic “Choosing an education path” · Check the current notice · [Plan my next step](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W004) · [Suggest an edit](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#review/W004) · [中文](../../book/01-learning.md#w004)
 
 ---
 
@@ -133,7 +177,9 @@ Original topic “Choosing an education path” · Suggested ages 15–22 · [Pl
 
 **Try this in 10 minutes.** Read two pages with a question in mind. Close the book and write down one point you disagree with.
 
-**If the moment has passed.** It is fine to leave a book unfinished. Start with a chapter that bears on something you are doing now.
+**Another way forward.** It is fine to leave a book unfinished. Start with a chapter that bears on something you are doing now.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which book changed the way you work even though you never finished it?
 
@@ -155,7 +201,17 @@ Original topic “Sustained reading” · Suggested ages 18–30 · [Plan my nex
 
 **Try this in 10 minutes.** Make two columns. List the consequences you will carry and the help you still need from family.
 
-**If the moment has passed.** Start with a small, safe decision. Check your budget, a place to stay or a trusted source of support first.
+**Another way forward.** Start with a small, safe decision. Check your budget, a place to stay or a trusted source of support first.
+
+**[Evidence and experience · E04](../evidence.md#e04)　I love novels. Should I study literature?**
+
+**Guidance**　China’s education ministry suggests weighing interests, the institution, the subject and possible work. One way to compare those factors is to look at what a required course actually involves. [China’s Ministry of Education · 2025](https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2025/2025_zt10/wd/gkwd_tbcl/202506/t20250604_1192916.html)
+
+**What this can tell us**　The guidance does not assign your priorities. Check this year’s requirements and dates with your province and the university.
+
+**Published account**　A student put Chinese first at every school on the application list. After missing out, the student planned to switch majors. Nearly a year of looking into the classes, the competition and the courses worth keeping led to a decision to skip the transfer application. [Shandong University · Student account](https://www.xljk.sdu.edu.cn/info/1008/10681.htm)
+
+> When did you first notice a gap between enjoying something and wanting to do it every day?
 
 **A question for readers.** When you first made the final call, what responsibility caught you by surprise?
 
@@ -177,7 +233,9 @@ Original topic “Making independent decisions” · Suggested ages 18–25 · [
 
 **Try this in 5 minutes.** Keep your message in drafts. Try starting with “What I heard was … Can I check …?”
 
-**If the moment has passed.** If you spoke harshly, name the sentence you regret. Say what you actually need in clearer words.
+**Another way forward.** If you spoke harshly, name the sentence you regret. Say what you actually need in clearer words.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What are you glad you never sent? What did you say instead?
 
@@ -201,7 +259,9 @@ Original topic “Managing strong emotions” · Suggested ages 22–30 · [Plan
 
 **Try this in 10 minutes.** Look at two works on the same subject. Cover the names and write down where your eye goes first.
 
-**If the moment has passed.** Practice on the nearest sign, note or table setting. Change one color or one gap at a time.
+**Another way forward.** Practice on the nearest sign, note or table setting. Change one color or one gap at a time.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** When did you start trusting your own eye?
 
@@ -223,7 +283,17 @@ Original topic “Developing visual judgment” · Suggested ages 5–25 · [Pla
 
 **Try this in 10 minutes.** Put your phone out of reach for ten minutes. Finish one thing you can point to.
 
-**If the moment has passed.** If interruptions are inevitable, jot down where you stopped and what comes next. Start with that line when you return.
+**Another way forward.** If interruptions are inevitable, jot down where you stopped and what comes next. Start with that line when you return.
+
+**[Evidence and experience · E33](../evidence.md#e33)　What if I check email twice a day but still want to chat?**
+
+**Randomized trial**　In a randomized comparison with 70 participants, people chose from strategies including silencing non-essential alerts and using greyscale. Compared with people who only tracked screen time, the intervention group used screens less and reported better sleep. [Olson et al. · PMC9112639](https://pmc.ncbi.nlm.nih.gov/articles/PMC9112639/)
+
+**What this can tell us**　The trial evaluated a package of changes. It cannot isolate one switch. Different people also value different parts of their phone use.
+
+**Published account**　A writer tried checking email twice a day. Work carried on just fine. But he was reluctant to batch messages from friends. So much of the pleasure of a joke lay in the quick reply. [The Guardian · Personal diary 2024](https://www.theguardian.com/lifeandstyle/2024/jan/22/phone-quitting-diary-screen-time-distance)
+
+> Which notification did you turn off, only to switch it back on deliberately?
 
 **A question for readers.** Who interrupts you most often? What arrangement has worked for both of you?
 
@@ -245,7 +315,17 @@ Original topic “Focused attention” · Suggested ages 18–30 · [Plan my nex
 
 **Try this in 10 minutes.** Find the date, speaker and exact wording of the original. Mark any missing conditions.
 
-**If the moment has passed.** If you have already shared it, post a correction in the same place. Be specific about what changed.
+**Another way forward.** If you have already shared it, post a correction in the same place. Be specific about what changed.
+
+**[Evidence and experience · E14](../evidence.md#e14)　Why would you have to hand over money to keep it safe?**
+
+**Guidance**　The US FTC warns that unexpected requests to move or hand over money for its own protection are a scam. Hang up and use a number you found independently to check. [US Federal Trade Commission · 2024](https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam)
+
+**What this can tell us**　Reporting and payment procedures vary by location. If money has moved, contact your bank and local police promptly. Recovery is never guaranteed.
+
+**Published account**　An older customer in Hunan hurried to cash out two term deposits. A caller claiming to be a police officer had offered to collect the cash for a supposed safe account. Bank staff, police and relatives intervened before the customer handed over 120,000 yuan. [Li County police · 2025](https://www.li-xian.gov.cn/zwgk/public/6616363/3157527441.html)
+
+> Where could someone in your family find a trusted number without relying on the caller?
 
 **A question for readers.** What detail changed your mind the last time you reconsidered something?
 
@@ -269,7 +349,9 @@ Original topic “Critical thinking” · Suggested ages 16–25 · [Plan my nex
 
 **Try this in 10 minutes.** Give it to someone you trust. Ask just one question, “At what sentence did you want to stop reading?”
 
-**If the moment has passed.** Keep the useful parts of a rejected proposal. Change one thing and try again.
+**Another way forward.** Keep the useful parts of a rejected proposal. Change one thing and try again.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** When did being turned down send you in a better direction?
 
@@ -291,7 +373,9 @@ Original topic “Learning from rejection” · Suggested ages 20–30 · [Plan 
 
 **Try this in 5 minutes.** Move the purchase to tomorrow’s calendar. Write down the specific problem it would solve this week.
 
-**If the moment has passed.** If you paid already, check the written terms for changes and returns before deciding whether to continue.
+**Another way forward.** If you paid already, check the written terms for changes and returns before deciding whether to continue.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which purchase are you happiest you skipped after sleeping on it?
 
@@ -313,7 +397,9 @@ Original topic “Waiting before acting” · Suggested ages 15–25 · [Plan my
 
 **Try this in 15 minutes.** Turn three common steps from your last project into a blank template. Remove all client details.
 
-**If the moment has passed.** Start with the question you have heard twice this week. The rest of the system can wait.
+**Another way forward.** Start with the question you have heard twice this week. The rest of the system can wait.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What was the first template you made? Who ended up using it?
 
@@ -335,7 +421,17 @@ Original topic “Reusable work” · Suggested ages 25–35 · [Plan my next st
 
 **Try this in 10 minutes.** Write down a best, ordinary and worst case. Give each a response you could afford.
 
-**If the moment has passed.** Scale back your initial commitment. Pick one sign that could prove your assumption wrong within a week.
+**Another way forward.** Scale back your initial commitment. Pick one sign that could prove your assumption wrong within a week.
+
+**[Evidence and experience · E28](../evidence.md#e28)　The job I accepted in autumn was gone by May**
+
+**Longitudinal study**　Researchers linked Canadian university and employment records. Graduates entering a recession experienced an initial earnings loss that took roughly eight to ten years to fade on average. [NBER · Canadian graduates study](https://www.nber.org/papers/w12159)
+
+**What this can tell us**　The data cover Canada from 1982 to 1999. They cannot forecast an individual’s pay today or establish that delaying a job search is preferable.
+
+**Published account**　A student in China chose one of five offers during autumn recruitment. Near graduation the company cancelled the position. Campus recruiting was almost over, and many other openings required experience. She found herself between two hiring cycles. [Hualong.com · Graduate interview](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
+
+> What alternative had you kept open? Was it still there when you needed it?
 
 **A question for readers.** What small experiment saved you from making a much bigger commitment?
 
@@ -357,7 +453,9 @@ Original topic “Thinking in probabilities” · Suggested ages 22–35 · [Pla
 
 **Try this in 15 minutes.** Sort just one drawer. Put a review date on anything you are unsure about.
 
-**If the moment has passed.** Try boxing things up for a while. Set documents, medication and other people’s belongings aside untouched.
+**Another way forward.** Try boxing things up for a while. Set documents, medication and other people’s belongings aside untouched.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which was harder to let go of, the object or the time in your life it stood for?
 
@@ -379,7 +477,9 @@ Original topic “Living with less” · Suggested ages 28–40 · [Plan my next
 
 **Try this in 10 minutes.** Find someone who chose the other option. Note the biggest difference between their circumstances and yours.
 
-**If the moment has passed.** Trace your earlier sources back to the start. Include one thoughtful opposing view next time.
+**Another way forward.** Trace your earlier sources back to the start. Include one thoughtful opposing view next time.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Whose objection once saved you a lot of trouble?
 
@@ -401,7 +501,9 @@ Original topic “Seeking other perspectives” · Suggested ages 25–45 · [Pl
 
 **Try this in 15 minutes.** Describe a small task that needs two of your skills. Sketch what the finished result would look like.
 
-**If the moment has passed.** Look for a handoff between teams at work. Write one explanation both teams could use.
+**Another way forward.** Look for a handoff between teams at work. Write one explanation both teams could use.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** Which apparent detour turned into one of your strengths?
 
@@ -423,7 +525,17 @@ Original topic “Combining disciplines” · Suggested ages 28–45 · [Plan my
 
 **Try this in 10 minutes.** Ask whether they would like to talk about one small detail of how they hope to live in the future.
 
-**If the moment has passed.** Respect a no. You can start by writing down your own preferences and whom you would like contacted.
+**Another way forward.** Respect a no. You can start by writing down your own preferences and whom you would like contacted.
+
+**[Evidence and experience · E21](../evidence.md#e21)　Who knows what care I would want?**
+
+**Randomized trial**　An Australian hospital randomized 309 older patients. Among the 56 who died within six months, care wishes were known and respected for 25 of 29 in the facilitated planning group and 8 of 27 receiving usual care. [BMJ · 2010 · c1345](https://pmc.ncbi.nlm.nih.gov/articles/PMC2844949/)
+
+**What this can tell us**　The denominator is those 56 people. The study involved trained support at one hospital. Check the local rules on representation and legal documents with a qualified professional.
+
+**Published account**　When a daughter asked her father what he wanted for Father’s Day, he asked her to write down her own care wishes. He had chosen his wife as his healthcare proxy in the US, hoping to spare his family some guesswork. [The Conversation Project · A father’s account](https://theconversationproject.org/tcp-blog/because-im-a-dad/)
+
+> If you had five minutes, what would you most want your family to understand?
 
 **A question for readers.** What did you dread saying but feel relieved to have said?
 
@@ -445,7 +557,9 @@ Original topic “Talking about mortality” · Suggested ages 30–50 · [Plan 
 
 **Try this in 5 minutes.** Look around with your eyes open. Write one word for how you feel and another for what you need.
 
-**If the moment has passed.** If sitting still feels wrong, try walking, drawing a line or writing one sentence.
+**Another way forward.** If sitting still feels wrong, try walking, drawing a line or writing one sentence.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** When did you realize you needed someone to take over for a little while?
 
@@ -469,7 +583,9 @@ Original topic “Self-awareness” · Suggested ages 25–45 · [Plan my next s
 
 **Try this in 15 minutes.** Compare two reports from different years in your field. Note one recurring pattern and one new condition.
 
-**If the moment has passed.** Ask someone who lived through the last change what they misjudged. Add a fallback to your plan.
+**Another way forward.** Ask someone who lived through the last change what they misjudged. Add a fallback to your plan.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** What piece of advice used to work but no longer does?
 
@@ -491,7 +607,17 @@ Original topic “Recognizing patterns” · Suggested ages 35–55 · [Plan my 
 
 **Try this in 5 minutes.** Recall what you were doing before you last opened the app. Move the easiest shortcut one screen farther away.
 
-**If the moment has passed.** Next time, note one trigger. Give yourself an equally easy alternative for that moment.
+**Another way forward.** Next time, note one trigger. Give yourself an equally easy alternative for that moment.
+
+**[Evidence and experience · E33](../evidence.md#e33)　What if I check email twice a day but still want to chat?**
+
+**Randomized trial**　In a randomized comparison with 70 participants, people chose from strategies including silencing non-essential alerts and using greyscale. Compared with people who only tracked screen time, the intervention group used screens less and reported better sleep. [Olson et al. · PMC9112639](https://pmc.ncbi.nlm.nih.gov/articles/PMC9112639/)
+
+**What this can tell us**　The trial evaluated a package of changes. It cannot isolate one switch. Different people also value different parts of their phone use.
+
+**Published account**　A writer tried checking email twice a day. Work carried on just fine. But he was reluctant to batch messages from friends. So much of the pleasure of a joke lay in the quick reply. [The Guardian · Personal diary 2024](https://www.theguardian.com/lifeandstyle/2024/jan/22/phone-quitting-diary-screen-time-distance)
+
+> Which notification did you turn off, only to switch it back on deliberately?
 
 **A question for readers.** What was the first thing you picked up again when you put your phone down?
 
@@ -515,7 +641,9 @@ Original topic “Short videos and attention” · Suggested ages 15–35 · [Pl
 
 **Try this in 10 minutes.** Separate the facts you can check, the original words to correct and the people or places affected.
 
-**If the moment has passed.** Post a dated correction where the claim appeared. Protect personal information. If threatened, keep evidence and seek help.
+**Another way forward.** Post a dated correction where the claim appeared. Protect personal information. If threatened, keep evidence and seek help.
+
+Editorial prompt. No source and account pair has been added here yet.
 
 **A question for readers.** When did a sincere correction make you willing to trust someone again?
 

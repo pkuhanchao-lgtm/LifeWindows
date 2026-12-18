@@ -22,6 +22,16 @@
 
 **换条路。** 从一项小额、可持续的结余重来，收入不稳定时先梳理到期顺序。
 
+**[查依据，读亲历 · E12](../evidence.md#e12)　第一笔备用钱，能帮你撑过哪笔账？**
+
+**调查研究**　美国消费者金融保护局把问卷和信贷记录放到一起分析。应急储蓄水平不同的家庭，在支付日常开销和按时还款方面也有明显差别。 [美国消费者金融保护局 · 2022](https://www.consumerfinance.gov/data-research/research-reports/emergency-savings-financial-security-insights-from-making-ends-meet-survey-and-consumer-credit-panel/)
+
+**适用边界**　这是一种关联。收入不足和固定开销本身就会限制储蓄能力。没有适用于每个家庭的统一金额。
+
+**公开案例**　一位经历家庭变故、失去住处的储户参加了预算课程。起初她连每周 10 美元都觉得拿不出，后来安排每周自动存一笔。一年后，这笔钱有了 520 美元。 [America Saves · 储户经历](https://americasaves.org/resource-center/saver-tips-and-stories/getting-out-of-debt/)
+
+> 回想上一次手头突然紧了，哪笔钱能让你少做一个艰难的选择？
+
 **问问经历过的人。** 哪笔不大的储备，曾让你可以说一次“不”？
 
 [对照读三种选择](../stories/W041.md)
@@ -48,6 +58,8 @@
 
 **换条路。** 先处理一项自动续费，确认生效日期和仍需保留的资料。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪笔钱你现在花得比以前多，却一点也不后悔？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W042)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW042%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW042%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW042%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -69,6 +81,16 @@
 **今天先用 15 分钟。** 在同一张纸列租和买两条路，分别写下收入短暂停止时仍要承担的费用。
 
 **换条路。** 已签约就带着书面条款向当地合资格专业人士核实退改、交付和费用。
+
+**[查依据，读亲历 · E13](../evidence.md#e13)　房子离学校四十分钟，谁在付这段路的代价？**
+
+**专业指引**　美国消费者金融保护局提醒买房人，除了比较月供和租金，还要考虑预计住多久、买卖费用、税费和维护支出。 [美国消费者金融保护局 · 买房前的考虑](https://www.consumerfinance.gov/ask-cfpb/what-are-some-of-the-financial-considerations-of-buying-a-home-en-119/)
+
+**适用边界**　税费和贷款条件因地区而异。下面的家庭获得了特定项目的可负担贷款，不能据此判断一般市场上买或租哪个更省。
+
+**公开案例**　一位单亲母亲兼着两份工，租的房子离工作和孩子上学的镇子有四十分钟车程。后来有了负担得起的住房贷款，在孩子的小学做一份全职就够了。孩子放学时，她也能回家。 [Habitat for Humanity · 家庭访谈](https://www.habitat.org/stories/habitat-houses-open-doors-new-opportunities)
+
+> 你愿意为一天里哪一段能和家人一起过的时间，换个住处？
 
 **问问经历过的人。** 住进去一年以后，你最后悔没在看房那天试过什么？
 
@@ -96,6 +118,16 @@
 
 **换条路。** 先核实能联系的服务方和支持渠道，暂停新增不熟悉的承诺。
 
+**[查依据，读亲历 · E12](../evidence.md#e12)　第一笔备用钱，能帮你撑过哪笔账？**
+
+**调查研究**　美国消费者金融保护局把问卷和信贷记录放到一起分析。应急储蓄水平不同的家庭，在支付日常开销和按时还款方面也有明显差别。 [美国消费者金融保护局 · 2022](https://www.consumerfinance.gov/data-research/research-reports/emergency-savings-financial-security-insights-from-making-ends-meet-survey-and-consumer-credit-panel/)
+
+**适用边界**　这是一种关联。收入不足和固定开销本身就会限制储蓄能力。没有适用于每个家庭的统一金额。
+
+**公开案例**　一位经历家庭变故、失去住处的储户参加了预算课程。起初她连每周 10 美元都觉得拿不出，后来安排每周自动存一笔。一年后，这笔钱有了 520 美元。 [America Saves · 储户经历](https://americasaves.org/resource-center/saver-tips-and-stories/getting-out-of-debt/)
+
+> 回想上一次手头突然紧了，哪笔钱能让你少做一个艰难的选择？
+
 **问问经历过的人。** 你第一次真正看懂家庭账单，是因为什么意外？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W044)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW044%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW044%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW044%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -120,6 +152,16 @@
 
 **换条路。** 从现在能稳定记录的收支开始，过去没有存下的部分不必靠冒险追回。
 
+**[查依据，读亲历 · E34](../evidence.md#e34)　第一份工作，入职时默认勾选了什么？**
+
+**现场研究**　研究者比较了美国一家公司改变退休储蓄计划默认选项前后的情况。从主动申请改为自动加入、可以退出后，参与率明显提高，许多人保留了默认设置。 [NBER · 工作论文 7682](https://www.nber.org/papers/w7682)
+
+**适用边界**　研究的是参与行为。默认缴费率是否适合某个人，还要结合当地制度、收入、费用和现金需要。美国和英国的制度不同。
+
+**公开案例**　一名英国雇员 18 岁参加工作，当时还没到自动加入的年龄。他嫌到手的钱会变少，没有主动加入。后来一位熟悉养老金的亲戚给他算了雇主缴费这一项，他才重新考虑。 [《卫报》· 年轻雇员访谈 2026](https://www.theguardian.com/money/2026/nov/10/uk-pensions-scottish-widows-young-worker)
+
+> 你入职时直接跳过的哪一页，其实值得找人一起算一遍？
+
 **问问经历过的人。** 你在哪一次重新算账后，放弃了看起来很诱人的数字？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W045)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW045%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW045%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW045%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -142,6 +184,8 @@
 
 **换条路。** 先把其中一件整理成可复用说明，再看实际减少了多少工作。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 第一次休假回来，你发现哪件事离了你根本转不动？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W046)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW046%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW046%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW046%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -163,6 +207,8 @@
 **今天先用 15 分钟。** 只从官方账单抄下到期日、应付额和联系渠道，按时间排好。
 
 **换条路。** 若已出现缺口，尽早联系正规机构核实办法，警惕收费代办和索要验证码。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 哪一次打开账单，比你想象中更难或更容易？
 
@@ -188,6 +234,8 @@
 
 **换条路。** 把别人的里程碑放下，先追踪一项自己真正在意的变化。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪一次收入增加，没有带来你原先期待的那种自由？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W048)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW048%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW048%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW048%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -209,6 +257,8 @@
 **今天先用 15 分钟。** 保留一份拟签文件，把自己承担什么、持续多久、怎样退出标出来。
 
 **换条路。** 已经签过就按原文件整理疑问，尽快找当地合资格法律人士核对。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 当时哪一句没好意思问的话，后来变得特别重要？
 
@@ -234,6 +284,16 @@
 
 **换条路。** 已有多地账户就先整理用途和到期事项，复杂问题分地区向专业人士核实。
 
+**[查依据，读亲历 · E35](../evidence.md#e35)　交过材料，和办完了，是一回事吗？**
+
+**专业指引**　英国政府提供国民保险记录查询，可查哪些年度有缺口、是否能补缴，以及补缴会怎样影响法定养老金预测。 [英国政府 · 国民保险记录](https://www.gov.uk/check-national-insurance-record)
+
+**适用边界**　这是英国的制度。记录有缺口，补缴也未必能增加待遇。先查记录和个人预测，再向当地机构核实。
+
+**公开案例**　一位住在法国的英国人一月联系办事机构，却收到要等到十一月才可能有答复的提示。他担心错过当年的期限。机构后来解释，对那次期限，已收到申请但尚未办完的情况另有安排。 [《卫报》· 读者个案 2025](https://www.theguardian.com/money/2025/feb/24/why-filling-gaps-in-national-insurance-record-could-pay-dividends-state-pension)
+
+> 你手里的哪张回执，能证明对方已经收到，而你还在等结果？
+
 **问问经历过的人。** 第一次异地用钱时，哪项费用是你没预料到的？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W050)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW050%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW050%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW050%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -255,6 +315,16 @@
 **今天先用 15 分钟。** 挑去年开销最大的一月，用确定能收到的收入试着覆盖一次。
 
 **换条路。** 先试过一个月的新预算，再评估哪些承诺能调整、哪些不能。
+
+**[查依据，读亲历 · E34](../evidence.md#e34)　第一份工作，入职时默认勾选了什么？**
+
+**现场研究**　研究者比较了美国一家公司改变退休储蓄计划默认选项前后的情况。从主动申请改为自动加入、可以退出后，参与率明显提高，许多人保留了默认设置。 [NBER · 工作论文 7682](https://www.nber.org/papers/w7682)
+
+**适用边界**　研究的是参与行为。默认缴费率是否适合某个人，还要结合当地制度、收入、费用和现金需要。美国和英国的制度不同。
+
+**公开案例**　一名英国雇员 18 岁参加工作，当时还没到自动加入的年龄。他嫌到手的钱会变少，没有主动加入。后来一位熟悉养老金的亲戚给他算了雇主缴费这一项，他才重新考虑。 [《卫报》· 年轻雇员访谈 2026](https://www.theguardian.com/money/2026/nov/10/uk-pensions-scottish-widows-young-worker)
+
+> 你入职时直接跳过的哪一页，其实值得找人一起算一遍？
 
 **问问经历过的人。** 你缩短工作时间后，最先改变的是哪笔支出？
 
@@ -280,6 +350,8 @@
 
 **换条路。** 错过通知也先找官方咨询途径，不把账号和验证码交给陌生代办。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪一份不起眼的凭证，后来替你省了最多时间？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W052)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW052%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW052%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW052%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -303,6 +375,8 @@
 **今天先用 15 分钟。** 挑一份快续约的长期服务，查清暂停、取消和替代各自的成本。
 
 **换条路。** 从家庭成员都能接受的一项调整开始，约好下次一起看账的日期。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 缩减开支时，你最坚持保留的是什么？
 
@@ -328,6 +402,16 @@
 
 **换条路。** 发现不一致就记下涉及的年月和单位，向经办机构询问补证方式。
 
+**[查依据，读亲历 · E35](../evidence.md#e35)　交过材料，和办完了，是一回事吗？**
+
+**专业指引**　英国政府提供国民保险记录查询，可查哪些年度有缺口、是否能补缴，以及补缴会怎样影响法定养老金预测。 [英国政府 · 国民保险记录](https://www.gov.uk/check-national-insurance-record)
+
+**适用边界**　这是英国的制度。记录有缺口，补缴也未必能增加待遇。先查记录和个人预测，再向当地机构核实。
+
+**公开案例**　一位住在法国的英国人一月联系办事机构，却收到要等到十一月才可能有答复的提示。他担心错过当年的期限。机构后来解释，对那次期限，已收到申请但尚未办完的情况另有安排。 [《卫报》· 读者个案 2025](https://www.theguardian.com/money/2025/feb/24/why-filling-gaps-in-national-insurance-record-could-pay-dividends-state-pension)
+
+> 你手里的哪张回执，能证明对方已经收到，而你还在等结果？
+
 **问问经历过的人。** 哪一段你以为记得很清楚的经历，后来还得翻箱倒柜找证明？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W054)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW054%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW054%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW054%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -349,6 +433,8 @@
 **今天先用 10 分钟。** 列出一个重要账号的用途、到期日和官方找回入口，不写密码或密钥。
 
 **换条路。** 从官方渠道逐个核对权属与恢复方式，涉及交易时先查当地规定。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 哪项线上东西在丢失以后，你才意识到它很值钱？
 
@@ -374,6 +460,16 @@
 
 **换条路。** 已经转出就立即联系支付机构和当地警方，保存凭证，别再付款买“追回服务”。
 
+**[查依据，读亲历 · E14](../evidence.md#e14)　电话里说“保护存款”，为什么还要把钱交出去？**
+
+**专业指引**　美国联邦贸易委员会提示，突然来电要求转走或交出钱款来“保护资金”，是典型骗局。挂断电话，用自己独立查到的官方号码核实。 [美国联邦贸易委员会 · 2024](https://consumer.ftc.gov/consumer-alerts/2024/03/never-move-your-money-protect-it-thats-scam)
+
+**适用边界**　报案和止付办法因所在地而异。已经付款要尽快联系银行和当地警方，能否追回没有保证。
+
+**公开案例**　湖南一位老人赶到银行，要把两笔定期存款转成活期。来电者自称外地警察，说会派人上门取走现金存进“安全账户”。银行联系了警方和家属，在交出 12 万元之前拦了下来。 [湖南澧县公安局 · 2025](https://www.li-xian.gov.cn/zwgk/public/6616363/3157527441.html)
+
+> 如果家里人接到这种电话，最方便独立核实的号码放在哪儿？
+
 **问问经历过的人。** 哪一个细节让你停下来，决定换个渠道再问一次？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W056)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW056%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW056%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW056%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -398,6 +494,8 @@
 
 **换条路。** 有压力时可以暂停谈话，独立咨询专业人士，再决定是否签字。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你希望家人在替你考虑未来之前，先问你什么？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W057)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW057%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW057%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW057%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -419,6 +517,8 @@
 **今天先用 15 分钟。** 从医院或医保官方渠道确认一个具体流程，记下窗口、材料和联系方式。
 
 **换条路。** 已经就医先向经办方问清可补材料及期限，不因整理账目延误求助。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 哪一张纸或哪一个电话，在最忙的那天帮了你？
 
@@ -444,6 +544,16 @@
 
 **换条路。** 追不清旧账就从今天开始，月底只核对差异最大的一项。
 
+**[查依据，读亲历 · E25](../evidence.md#e25)　两个人住进一套房，电费一人一半吗？**
+
+**专业指引**　澳大利亚的 Moneysmart 建议搬到一起前先谈房租、账单和日常开支由谁负担，了解共同账户可能带来的责任。 [澳大利亚证券和投资委员会 · Moneysmart](https://moneysmart.gov.au/family-and-relationships/relationships-and-money)
+
+**适用边界**　指引只列出要讨论的内容。收入、无偿照护和各自能独立使用的钱，都可能影响两个人对公平的理解。
+
+**公开案例**　一对伴侣在伦敦合租后，把原来只管一个人的电子表格改成两个人用。账户依然各管各的。收入占两人总收入约七成的那位，也承担了约七成的水电和网络等账单。 [《卫报》· 伴侣访谈 2013](https://www.theguardian.com/money/2013/mar/02/whats-mine-is-mine-couples-cash)
+
+> 哪一笔小钱，最能看出两个人对“公平”的理解不一样？
+
 **问问经历过的人。** 你第一次把所有固定支出加起来时，最意外的是哪项？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W059)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW059%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW059%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW059%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -468,6 +578,8 @@
 
 **换条路。** 先补最常用的一项，需要正式授权或传承文件时请当地专业人士核实。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你曾替家人找过最难找的一份文件是什么？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W060)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW060%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW060%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW060%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -489,6 +601,16 @@
 **今天先用 15 分钟。** 用一套真实房源和一套可租房源，对比通勤、每月开支及一年后搬走的代价。
 
 **换条路。** 已有住房也能重新盘点使用需要，具体交易和合同问题另找专业意见。
+
+**[查依据，读亲历 · E13](../evidence.md#e13)　房子离学校四十分钟，谁在付这段路的代价？**
+
+**专业指引**　美国消费者金融保护局提醒买房人，除了比较月供和租金，还要考虑预计住多久、买卖费用、税费和维护支出。 [美国消费者金融保护局 · 买房前的考虑](https://www.consumerfinance.gov/ask-cfpb/what-are-some-of-the-financial-considerations-of-buying-a-home-en-119/)
+
+**适用边界**　税费和贷款条件因地区而异。下面的家庭获得了特定项目的可负担贷款，不能据此判断一般市场上买或租哪个更省。
+
+**公开案例**　一位单亲母亲兼着两份工，租的房子离工作和孩子上学的镇子有四十分钟车程。后来有了负担得起的住房贷款，在孩子的小学做一份全职就够了。孩子放学时，她也能回家。 [Habitat for Humanity · 家庭访谈](https://www.habitat.org/stories/habitat-houses-open-doors-new-opportunities)
+
+> 你愿意为一天里哪一段能和家人一起过的时间，换个住处？
 
 **问问经历过的人。** 让你最终买下或放弃那套房的，真的是价格吗？
 

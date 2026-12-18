@@ -6,7 +6,7 @@ if(en)args.shift()
 const choose=(zh,english)=>en?english:zh
 const E=require(choose('./engine.cjs','./engine.en.cjs'))
 const data=require(choose('../assets/guide.json','../assets/guide.en.json'))
-const {windows,situations,stories,references}=data
+const {windows,situations,stories,references,evidence}=data
 const base='https://pkuhanchao-lgtm.github.io/LifeWindows/'+(en?'en/':'')+'#'
 const usage=en?'node scripts/lookup.cjs --en --age 31 --tag switch --tag parenting [--gender Woman] [--due W022=2027-02-16] [--json]\nOr choose --list, --find WORD, or --id W085':'node scripts/lookup.cjs --age 31 --tag 转行 --tag 育儿 [--gender 女] [--due W022=2027-02-16] [--json]\n或使用 --list、--find 关键词、--id W085'
 function query(args){
@@ -56,13 +56,16 @@ function query(args){
     rows=E.rank(data,state)
     items=E.shortlist(rows,state)
   }
-  const notes=choose('年龄是检索索引。请按真实条件核实期限。示范故事均为虚构。','Ages help you browse. Check real deadlines yourself. All examples are fictional.')
-  const picks=items.map(r=>({...r.w,phase:E.phases[r.stage],reasons:r.reasons,dueInDays:r.due,
-    url:base+r.w.id,sources:references.filter(x=>x.windows.includes(r.w.id))}))
+  const notes=choose('年龄只作提醒。实际期限请查当期公告。公开案例来自注明的原文，示范故事均为虚构。','Ages help you browse. Check actual deadlines. Public accounts have sources. Example stories are fictional.')
+  const picks=items.map(r=>({...r.w,phase:r.w.byNeed?(['W004','W100'].includes(r.w.id)?choose('查本期公告','Check the current notice'):choose('看实际需要','Based on need')):E.phases[r.stage],reasons:r.reasons,dueInDays:r.due,
+    url:base+r.w.id,evidence:evidence.filter(x=>x.windows.includes(r.w.id)),sources:references.filter(x=>x.windows.includes(r.w.id))}))
   const matches=id?stories.filter(s=>s.window===id):E.picksForReading(stories,state.profile,rows,items)
   const examples=matches.map(s=>({...s,fiction:true,url:base+s.id}))
-  const section=picks.map(w=>[w.id+choose('　','  ')+w.title+choose('　·　参考 ',' · Suggested ages ')+w.lo+'–'+w.hi+choose(' 岁',''),w.reasons.join(' · '),w.signal,choose('再等等　','Cost of waiting · ')+w.cost,
-    choose('先用 ','Try this in ')+w.minutes+choose(' 分钟　',' minutes · ')+w.step,choose('换条路　','Another option · ')+w.repair,choose('想一想　','A question · ')+w.question,w.url,...w.sources.map(s=>s.org+' · '+s.title+' '+s.url)].filter(Boolean).join('\n'))
+  const section=picks.map(w=>[w.id+choose('　','  ')+w.title+(w.byNeed?(['W004','W100'].includes(w.id)?choose(' · 以当期公告为准',' · Check the current notice'):choose(' · 按实际需要评估',' · Based on need')):choose('　·　参考 ',' · Suggested ages ')+w.lo+'–'+w.hi+choose(' 岁','')),w.reasons.join(' · '),w.signal,choose('再等等　','Cost of waiting · ')+w.cost,
+    choose('先用 ','Try this in ')+w.minutes+choose(' 分钟　',' minutes · ')+w.step,choose('换条路　','Another option · ')+w.repair,choose('想一想　','A question · ')+w.question,w.url,
+    ...w.evidence.map(x=>[x.id+' · '+x.title,x.kind+' · '+x.finding,x.sourceName+' '+x.sourceURL,
+      choose('适用边界','Limits')+' · '+x.limit,choose('公开案例','Published account')+' · '+x.story,x.caseName+' '+x.caseURL,x.ask].join('\n')),
+    ...w.sources.map(s=>s.org+' · '+s.title+' '+s.url)].filter(Boolean).join('\n'))
   if(examples.length)section.push(choose('虚构示范\n','Fictional examples\n')+examples.map(s=>[s.kind+' · '+s.title+' '+s.url,...(id?[s.scene,s.choice,s.after,s.ask]:[])].join('\n')).join('\n'))
   return format({notes,picks,examples},[notes,...section].join('\n\n'))
 }

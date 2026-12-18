@@ -22,6 +22,16 @@
 
 **换条路。** 如果表达意见会带来威胁，先找安全支持，不需要独自当面对质。
 
+**[查依据，读亲历 · E26](../evidence.md#e26)　这次来电，我可以不接吗？**
+
+**访谈研究**　康奈尔大学介绍的研究，深访了 200 名经历过家庭疏远的人，另访谈了 100 名恢复联系的人。后者讲述了他们如何调整期待、重新来往。 [康奈尔大学 · 家庭疏远访谈研究](https://news.cornell.edu/stories/2020/09/pillemer-family-estrangement-problem-hiding-plain-sight)
+
+**适用边界**　能采访到成功恢复联系的人，不能推出所有人都应该和解。涉及暴力、虐待或安全顾虑，优先保护自己，需要时寻求当地支持。
+
+**公开案例**　一位作者二十出头失去母亲后，一直希望疏远的父亲能重新走进她的生活。多年后，一次圣诞电话又让她哭到发抖。后来父亲再来电，她允许自己不接。 [《卫报》· 作者自述 2024](https://www.theguardian.com/commentisfree/2024/jan/08/why-i-quit-estranged-father-mother-death)
+
+> 在一段让你为难的关系里，你想把下一次接触的主动权留给谁？
+
 **问问经历过的人。** 哪一次说出不同意见后，你真正看清了对方？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W081)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW081%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW081%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW081%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -43,6 +53,16 @@
 **今天先用 15 分钟。** 两个人各写一份普通周三的时间表，对照谁做饭、谁收尾、谁有空。
 
 **换条路。** 已共同生活也可试换一周分工，用具体耗时重新谈。
+
+**[查依据，读亲历 · E25](../evidence.md#e25)　两个人住进一套房，电费一人一半吗？**
+
+**专业指引**　澳大利亚的 Moneysmart 建议搬到一起前先谈房租、账单和日常开支由谁负担，了解共同账户可能带来的责任。 [澳大利亚证券和投资委员会 · Moneysmart](https://moneysmart.gov.au/family-and-relationships/relationships-and-money)
+
+**适用边界**　指引只列出要讨论的内容。收入、无偿照护和各自能独立使用的钱，都可能影响两个人对公平的理解。
+
+**公开案例**　一对伴侣在伦敦合租后，把原来只管一个人的电子表格改成两个人用。账户依然各管各的。收入占两人总收入约七成的那位，也承担了约七成的水电和网络等账单。 [《卫报》· 伴侣访谈 2013](https://www.theguardian.com/money/2013/mar/02/whats-mine-is-mine-couples-cash)
+
+> 哪一笔小钱，最能看出两个人对“公平”的理解不一样？
 
 **问问经历过的人。** 一起过日子后，哪件你以为理所当然的事最让你意外？
 
@@ -68,6 +88,16 @@
 
 **换条路。** 对方不回复就留出空间，也可从固定参加一次线下活动开始。
 
+**[查依据，读亲历 · E30](../evidence.md#e30)　固定每星期聊一回，真能让人不孤单吗？**
+
+**系统综述**　一份纳入 60 项研究的系统综述发现，部分团体干预和上网技能培训与社区老年人的孤独感小幅减轻有关。单看电话干预，研究还不足以下结论。 [社区老人孤独感系统综述 · PMC11074098](https://pmc.ncbi.nlm.nih.gov/articles/PMC11074098/)
+
+**适用边界**　证据不足，仍然可以有人珍惜一通电话。对一个人有意义的交往方式，也未必适合另一个人。
+
+**公开案例**　一位退休教师在丈夫去世后，和猫住在英国乡间。有人提议给她找位固定通话的朋友，她起初有些怀疑。电话接通后，两个人从一开始就很投缘，几年后成了好朋友。 [英国 Age UK · 电话交友访谈](https://www.ageuk.org.uk/discover/2023/june/crucial-connections/)
+
+> 如果只约一个人下周再聊，你想接着上次的哪句话说？
+
 **问问经历过的人。** 你最后一次和老朋友重新说上话，是谁先说了什么？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W083)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW083%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW083%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW083%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -89,6 +119,16 @@
 **今天先用 10 分钟。** 把手机放远十分钟，让孩子选一个活动，你跟着做。
 
 **换条路。** 今天才开始也可以。先兑现一次短约定，让孩子决定要不要聊。
+
+**[查依据，读亲历 · E19](../evidence.md#e19)　孩子今天只想跟你说开头**
+
+**专业指引**　联合国儿童基金会建议，和青少年说话时先听他们怎么讲，用开放的问题了解感受。对方暂时不想说，也给他留点时间。 [联合国儿童基金会 · 青少年沟通](https://www.unicef.org/parenting/child-care/11-tips-communicating-your-teen)
+
+**适用边界**　这是沟通建议。下面是另一地亲职课程参与者自己的回顾，不能把一个家庭的改变归因于某一句话。
+
+**公开案例**　巴布亚新几内亚的一位家长回忆，以前生气就打孩子。参加课程后，这位家长停止动手，练习听孩子把话说完。家长说，家里最小的孩子也更愿意听自己说了。 [联合国儿童基金会 · 巴布亚新几内亚](https://www.unicef.org/png/stories/positive-parenting-program-preventing-violence-and-creating-positive-change-households)
+
+> 小时候大人说过哪句话，让你觉得还可以再讲一点？
 
 **问问经历过的人。** 后来你才知道，孩子当时最想让你看的一件小事是什么？
 
@@ -113,6 +153,16 @@
 **今天先用 5 分钟。** 找一张旧照片，问一句“拍照那天，站在镜头后面的是谁？”
 
 **换条路。** 不能再问本人时，可以找亲友补一段记忆，标明哪些细节还不确定。
+
+**[查依据，读亲历 · E20](../evidence.md#e20)　那首哄睡的歌，还有谁会唱？**
+
+**专业指引**　美国国会图书馆提供了家庭访谈问题，譬如问长辈记不记得以前唱给孩子的歌。一个声音、一张照片，都可以作为聊天的起点。 [美国国会图书馆 · 家庭访谈提示](https://blogs.loc.gov/families/2020/09/preserving-family-stories/)
+
+**适用边界**　这是访谈方法，没有规定多大年纪之前必须完成。先问对方愿不愿意聊，录音、保存和公开也分别征得同意。
+
+**公开案例**　一位作者回忆，自己很少听祖父讲战争。1998 年，一家人围着电视看一部纪录片，才聊起那段往事。作者遗憾的是没有再多问几句，也没有录下祖父的声音。 [美国国会图书馆 · 作者回忆](https://blogs.loc.gov/folklife/2020/12/vhp-collections-we-love-john-boylan-kenneth-tinsley-and-anthony-lopez/)
+
+> 哪件旧东西一拿出来，家里人就会讲起同一段往事？
 
 **问问经历过的人。** 你最后悔没来得及问的一件小事，或者最庆幸问过的一句话是什么？
 
@@ -140,6 +190,16 @@
 
 **换条路。** 保持距离也可以。找能尊重你决定的人商量，优先保障安全。
 
+**[查依据，读亲历 · E26](../evidence.md#e26)　这次来电，我可以不接吗？**
+
+**访谈研究**　康奈尔大学介绍的研究，深访了 200 名经历过家庭疏远的人，另访谈了 100 名恢复联系的人。后者讲述了他们如何调整期待、重新来往。 [康奈尔大学 · 家庭疏远访谈研究](https://news.cornell.edu/stories/2020/09/pillemer-family-estrangement-problem-hiding-plain-sight)
+
+**适用边界**　能采访到成功恢复联系的人，不能推出所有人都应该和解。涉及暴力、虐待或安全顾虑，优先保护自己，需要时寻求当地支持。
+
+**公开案例**　一位作者二十出头失去母亲后，一直希望疏远的父亲能重新走进她的生活。多年后，一次圣诞电话又让她哭到发抖。后来父亲再来电，她允许自己不接。 [《卫报》· 作者自述 2024](https://www.theguardian.com/commentisfree/2024/jan/08/why-i-quit-estranged-father-mother-death)
+
+> 在一段让你为难的关系里，你想把下一次接触的主动权留给谁？
+
 **问问经历过的人。** 你是怎么找到一个既有来往又能保护自己的距离的？
 
 [对照读三种选择](../stories/W086.md)
@@ -166,6 +226,16 @@
 
 **换条路。** 事情已发生就请团队解释现有选择和当地程序，把本人意见单独记录。
 
+**[查依据，读亲历 · E21](../evidence.md#e21)　谁知道我希望别人怎么照顾我？**
+
+**随机试验**　澳大利亚一家医院将 309 名老年患者随机分组。六个月内去世的 56 人中，照护意愿得到了解和尊重的，协助规划组 29 人中有 25 人，常规照护组 27 人中有 8 人。 [BMJ · 2010 · c1345](https://pmc.ncbi.nlm.nih.gov/articles/PMC2844949/)
+
+**适用边界**　分母是这 56 人。研究发生在特定医院，有专人协助。各地代理权和文件效力各有规定，需向当地专业人士核实。
+
+**公开案例**　美国一位父亲写道，女儿问父亲节想要什么，他希望女儿写下自己的照护意愿。他也为自己选了妻子作医疗代理人，希望有一天家人不用全靠猜。 [The Conversation Project · 父亲自述](https://theconversationproject.org/tcp-blog/because-im-a-dad/)
+
+> 如果只能先聊五分钟，你希望家人先明白哪件对你重要的事？
+
 **问问经历过的人。** 哪一项早一点分好的工，让你在最忙的时候有空陪着对方？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W087)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW087%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW087%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW087%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -189,6 +259,16 @@
 **今天先用 10 分钟。** 列出三种情境，分别写下可以求助的人或正规服务。
 
 **换条路。** 从一项互助约定开始，先征得对方同意，再建立备用方案。
+
+**[查依据，读亲历 · E30](../evidence.md#e30)　固定每星期聊一回，真能让人不孤单吗？**
+
+**系统综述**　一份纳入 60 项研究的系统综述发现，部分团体干预和上网技能培训与社区老年人的孤独感小幅减轻有关。单看电话干预，研究还不足以下结论。 [社区老人孤独感系统综述 · PMC11074098](https://pmc.ncbi.nlm.nih.gov/articles/PMC11074098/)
+
+**适用边界**　证据不足，仍然可以有人珍惜一通电话。对一个人有意义的交往方式，也未必适合另一个人。
+
+**公开案例**　一位退休教师在丈夫去世后，和猫住在英国乡间。有人提议给她找位固定通话的朋友，她起初有些怀疑。电话接通后，两个人从一开始就很投缘，几年后成了好朋友。 [英国 Age UK · 电话交友访谈](https://www.ageuk.org.uk/discover/2023/june/crucial-connections/)
+
+> 如果只约一个人下周再聊，你想接着上次的哪句话说？
 
 **问问经历过的人。** 一个人住以后，你最想提前安排好的是什么？
 
@@ -214,6 +294,8 @@
 
 **换条路。** 选一个具体场景试行新分工，不必在一次谈话里清算多年旧账。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪一条很小的家规，减少了两代人之间的争执？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W089)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW089%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW089%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW089%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -235,6 +317,8 @@
 **今天先用 15 分钟。** 在一周时间表里模拟一次接送冲突和一次孩子生病，写出谁能接手。
 
 **换条路。** 孩子已经到来就先解决最辛苦的一段时间，再改其他安排。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 哪一个原本没被算进去的人，后来承担了最多的工作？
 
@@ -260,6 +344,8 @@
 
 **换条路。** 如果已经很少联系，就用一条无需立即回复的问候重新试起。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 孩子离开后，你重新拾起了哪件属于自己的事？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W091)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW091%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW091%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW091%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -283,6 +369,8 @@
 **今天先用 10 分钟。** 只分出今天必须做的一件事和可以请人陪着做的一件事。
 
 **换条路。** 允许自己反复。重要手续单独核对，需要时找专业支持。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 在你最难的那周，别人做过哪件不打扰却有用的事？
 
@@ -308,6 +396,8 @@
 
 **换条路。** 先从互相展示一次做法开始，不必急着承担老师或学生的角色。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 一位与你年龄相差很大的朋友，改变过你什么看法？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W093)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW093%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW093%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW093%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -329,6 +419,16 @@
 **今天先用 15 分钟。** 征得同意后，给一件旧物写下一个人、一件事和一个大概年份。
 
 **换条路。** 知道多少记多少，把猜测和亲历分开，未经同意不公开影像。
+
+**[查依据，读亲历 · E20](../evidence.md#e20)　那首哄睡的歌，还有谁会唱？**
+
+**专业指引**　美国国会图书馆提供了家庭访谈问题，譬如问长辈记不记得以前唱给孩子的歌。一个声音、一张照片，都可以作为聊天的起点。 [美国国会图书馆 · 家庭访谈提示](https://blogs.loc.gov/families/2020/09/preserving-family-stories/)
+
+**适用边界**　这是访谈方法，没有规定多大年纪之前必须完成。先问对方愿不愿意聊，录音、保存和公开也分别征得同意。
+
+**公开案例**　一位作者回忆，自己很少听祖父讲战争。1998 年，一家人围着电视看一部纪录片，才聊起那段往事。作者遗憾的是没有再多问几句，也没有录下祖父的声音。 [美国国会图书馆 · 作者回忆](https://blogs.loc.gov/folklife/2020/12/vhp-collections-we-love-john-boylan-kenneth-tinsley-and-anthony-lopez/)
+
+> 哪件旧东西一拿出来，家里人就会讲起同一段往事？
 
 **问问经历过的人。** 如果家里只能给一件旧物写说明，你会选哪件？
 
@@ -352,11 +452,13 @@
 
 **换条路。** 从本周安排一次确定的休息或替班开始，约好随时可以重新讨论。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪一次说出“今天我真的没空”，让全家改了安排？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W095)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW095%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW095%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW095%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
 
-也可以看看　[关注骨骼健康，先核对需要](../book/04-health.md#w075)　[成年后还要不要评估牙齿](../book/04-health.md#w061)
+也可以看看　[关注骨骼健康，先核对需要](../book/04-health.md#w075)　[换牙时发现牙不齐，什么时候问医生](../book/04-health.md#w061)
 
 [世界卫生组织《老龄化与健康》](https://www.who.int/zh/news-room/fact-sheets/detail/ageing-and-health)
 
@@ -375,6 +477,8 @@
 **今天先用 15 分钟。** 分别记一页已发生费用和待讨论事项，仅在有权参与的人之间核对。
 
 **换条路。** 保留原始记录。有争议时先咨询当地合资格专业人士，别凭群聊作结论。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 当时如果只留下一份记录，哪一份最能减少误会？
 
@@ -397,6 +501,8 @@
 **今天先用 10 分钟。** 各自带对方走一遍日常流程，只说明正规渠道和求助方式。
 
 **换条路。** 两个人都吃力时，把一件事交给商量好的亲友或正规服务。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 你替伴侣做了一次平常的事后，才明白了什么？
 
@@ -422,6 +528,8 @@
 
 **换条路。** 已经养了就先补一个备用联系人和常用动物医院的资料。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 养宠物以后，哪个普通工作日和你想的完全不同？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W098)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW098%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW098%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW098%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -443,6 +551,16 @@
 **今天先用 15 分钟。** 查清一个附近的社区服务入口，和信任的人商量一种报平安方式。
 
 **换条路。** 原有联系断了，可以从固定地点的一项日常活动重新认识身边人。
+
+**[查依据，读亲历 · E22](../evidence.md#e22)　退休以后的星期三，想跟谁一起过？**
+
+**专业指引**　美国国家老龄研究所把定期与人联系、参加感兴趣的活动和做志愿服务列为减少孤立感的可选办法。 [美国国家老龄研究所 · 保持联系](https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected)
+
+**适用边界**　每个人对独处和陪伴的需要都不同。重新上班是这位受访者的选择，不能推论退休后人人都要工作。
+
+**公开案例**　英国一位退休者想应聘培训岗位，把四页半的简历剪到两页半。他说，这份工作大半时间都在听别人说话。他喜欢的正是能听到不同的事，还有一个一起做事的团队。 [英国 Centre for Ageing Better · 访谈](https://ageing-better.org.uk/index.php/stories/colins-story)
+
+> 如果下周三不用上班，你想留给自己什么，又想约谁见一面？
 
 **问问经历过的人。** 你最希望保留哪一部分独立，也愿意接受哪一项帮忙？
 
@@ -468,6 +586,8 @@
 
 **换条路。** 已经搬去也能重建联系人和独立资源。遇到控制或威胁优先考虑安全。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪一项你曾经以为必须牺牲的东西，后来发现可以商量？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W105)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW105%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW105%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW105%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -489,6 +609,8 @@
 **今天先用 10 分钟。** 把婚姻、养育、陪伴三个问题分开，各写下现在的答案和可以再谈的时间。
 
 **换条路。** 过去答应过也可以重新沟通。意愿不同就讨论边界，别把说服当作唯一目标。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 哪一次你终于能把自己的答案说完整？别人怎么回应？
 

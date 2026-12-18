@@ -10,6 +10,14 @@ You have until Friday to accept a transfer. You’ve wanted the job for two year
 
 **What would you ask before saying yes?** [Try three questions you can actually ask your manager](https://pkuhanchao-lgtm.github.io/LifeWindows/en/transfer.html). If you’ve faced this choice, [leave a sentence about what happened next](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/2). English and Chinese replies are welcome.
 
+## [Evidence and real stories](en/evidence.md)
+
+**[Does a checkup mean braces right away?](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E01)** A parent can look this up without sharing a child’s age or medical history. See what the studies measured, then [meet a family who thought they had to wait until age 12](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E02).
+
+There are **36 pairs across 52 of 108 topics**, with 18 research summaries, 16 pieces of guidance and two past notices. Ages are prompts. Check the current rules for actual deadlines. Each account has its own source, separate from the 45 fictional examples and reader posts.
+
+[Browse all pairs](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence) · [Print the companion](downloads/LifeWindows-evidence-en.pdf) · [College applications](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W004) · [A job offer disappears in May](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E28) · [A call every week](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#evidence/E30)
+
 ## Start with a decision
 
 Choose your age and up to three things going on in your life. The [interactive guide](https://pkuhanchao-lgtm.github.io/LifeWindows/en/) suggests three topics and explains the match. Add a deadline you’ve checked and it comes first. Gender is optional and affects which stories you see first. All 108 topics are open to everyone.

@@ -1,5 +1,6 @@
 """GitHub-native reading paths, reusable cards and issue templates."""
 from collections import defaultdict
+import evidence
 from urllib.parse import quote, urlencode
 import csv
 import io
@@ -75,27 +76,30 @@ def make(data,files,write,web,gh):
               '　/　'.join(f"[{w['id']} {w['title']}](#{w['id'].lower()})" for w in subset)]
         for ix,w in enumerate(subset):
             k=w['id']
+            range_text=('以当期公告为准' if k in ('W004','W100') else '按实际需要评估') if w.get('byNeed') else f"参考 {w['lo']}–{w['hi']} 岁"
             rest=[x for x in W if x!=w and w['tags'][0] in x['tags']]
             rest.sort(key=lambda x:-len(set(x['tags'])&set(w['tags'])))
             related='　'.join(link(x['id']) for x in rest[:2])
             page.extend(['---',f'<a id="{k.lower()}"></a>',f"## {k}　{w['title']}",
                 f"> {w['signal']}",f"**再等等会怎样？** {w['cost']}",
                 f"**今天先用 {w['minutes']} 分钟。** {w['step']}",f"**换条路。** {w['repair']}",
+                evidence.topic_markdown(k),
                 f"**问问经历过的人。** {w['question']}",tri(k) if k in groups else '',community(k),
                 f"也可以看看　{related}" if related else '',refs(k),
-                f"原题《{w['original']}》 · 参考 {w['lo']}–{w['hi']} 岁 · [在互动版记下计划]({web}#{k}) · [帮这条挑错]({web}#review/{k}) · [返回目录](README.md)"])
+                f"原题《{w['original']}》 · {range_text} · [在互动版记下计划]({web}#{k}) · [帮这条挑错]({web}#review/{k}) · [返回目录](README.md)"])
         show('book/'+fn+'.md',page+[back])
     show('book/README.md',book+[back])
     ages=['# 用年龄找窗口',back,caution,
           f'这张表列出刚进入原版参考区间的题目，以及距区间末尾三年以内的题目。**[输入自己的年龄和处境，查完整清单]({web})**。如果你关心的是某份合同、一次考试或就医，请先查真实日期。',
           '0–17 岁的题目供照护者参考或成年人回顾。涉及孩子时，请尊重本人意愿与隐私。',
           '　'.join(f'[{a}–{a+9 if a<90 else 100} 岁](#ages-{a})' for a in range(0,100,10))]
+    ages.insert(2,'不用对年龄，按实际情况查 · '+' · '.join(link(k) for k in ['W004','W061','W062','W100']))
     for a in range(0,100,10):
         ages += [f'<a id="ages-{a}"></a>',f'## {a}–{min(a+9,100) if a<90 else 100} 岁']
         tab=['| 岁 | 刚进入参考区间 | 距区间末尾 0–3 年 |','| --- | --- | --- |']
         for age in range(a,a+10 if a<90 else 101):
-            start=[link(w['id']) for w in W if w['lo']==age]
-            closing=[link(w['id']) for w in W if w['lo']<=age and 0<=w['hi']-age<=3]
+            start=[link(w['id']) for w in W if not w.get('byNeed') and w['lo']==age]
+            closing=[link(w['id']) for w in W if not w.get('byNeed') and w['lo']<=age and 0<=w['hi']-age<=3]
             tab.append(f"| {age} | {' · '.join(start) or '—'} | {' · '.join(closing) or '—'} |")
         ages.extend(['\n'.join(tab),f'[换个年龄](#用年龄找窗口)　[按当下处境找](README.md)　[按自己条件查询]({web})'])
     show('book/age.md',ages)

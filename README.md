@@ -6,6 +6,12 @@
 
 [**查我的窗口 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**看别人怎么选**](stories/README.md)　·　[**写下我的经历**](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2)
 
+**孩子换牙时，先去问问就得戴牙套吗？** 孩子很难自己决定什么时候去看医生。家长查这件事，填自己的年龄就够了。[看研究究竟测了什么](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E01)，再看[一个听说要等到 12 岁的家庭](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E02)。
+
+[**查依据，读亲历**](evidence.md)　·　[**在线筛选**](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence)　·　[**打印对照册**](downloads/LifeWindows-evidence.pdf)
+
+首批 36 组对照覆盖 52 个窗口，含 18 组研究、16 组专业指引和 2 组历史公告。**年龄是提醒，真实期限看当期文件。** 你也可以从[志愿与美国大学申请](https://pkuhanchao-lgtm.github.io/LifeWindows/#W004)、[毕业前突然被解约](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E28)、[考公的两个截止日](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E06)或[每周一通电话](https://pkuhanchao-lgtm.github.io/LifeWindows/#evidence/E30)开始。每组都标明两个出处和结论的适用范围，其他题目继续征集资料。
+
 **亲历征集 01　转岗前，哪一句话让你改了主意？**
 
 [带走三句可以问主管的话](https://pkuhanchao-lgtm.github.io/LifeWindows/transfer.html)　·　[在置顶帖回一句](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/2)　·　[读三种选择（虚构示范）](stories/W022.md)
@@ -75,7 +81,7 @@
 - [重塑计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#action)　把一个窗口拆成三步，写下实际结果。可以改步骤、设日历提醒、中途停下。
 - [我的进度](https://pkuhanchao-lgtm.github.io/LifeWindows/#me)　找回日记、目标、收藏、草稿、阅读和行动记录。浏览器内默认明文保存，换设备前请[导出加密备份](https://pkuhanchao-lgtm.github.io/LifeWindows/#me/settings)。
 
-“快关闭”和“已错过”沿用原 App 的年龄分组。它们只用来找题。性别只帮助找相近视角。你核实过的报名、答复或办理期限会优先出现。医疗、财务和法律问题请向合资格的专业人士核实。[查看排序和边界](docs/method.md) · [核查来源](docs/sources.md)
+年龄范围是找题的提醒。超过范围仍然可以看，符合范围也不意味着必须做。带孩子的家长填自己的年龄即可。性别只帮助找相近视角。你核实过的报名、答复或办理期限会优先出现。医疗、财务和法律问题请向合资格的专业人士核实。[查看排序和边界](docs/method.md) · [核查来源](docs/sources.md)
 
 ## 带走一份
 

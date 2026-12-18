@@ -22,6 +22,8 @@
 
 **换条路。** 已经离职就先确定下一笔生活费从哪来，再把试验缩成一周。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你是怎么判断该再撑一周，还是该回去找工作的？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W021)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW021%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW021%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW021%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -45,6 +47,16 @@
 **今天先用 15 分钟。** 从招聘说明挑一项日常任务。试写样稿的第一行，卡住就记下缺什么。
 
 **换条路。** 顾得上收入就先做相邻项目。拿旧经验换一次真实反馈，再决定跨多远。
+
+**[查依据，读亲历 · E07](../evidence.md#e07)　把喜欢园艺的那天，过成上班的一天**
+
+**专业指引**　美国人事管理局建议让候选人了解岗位真实的工作条件和任务，包括不那么吸引人的部分。可以问对方，上周二最长的一段时间花在哪里？ [美国人事管理局 · 岗位预览](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/realistic-job-previews)
+
+**适用边界**　这是了解岗位的方法。没有研究保证试写一行、体验一天就足以决定转行。
+
+**公开案例**　一位社会研究员把原来的工时压到四天，空出一天去当地一处历史建筑的花园做志愿者。她想试的，是自己享受的园艺变成工作后，还会不会喜欢。 [Careershifters · 转行者自述](https://www.careershifters.org/success-stories/from-social-research-to-garden-design)
+
+> 你上岗后才知道，最耗时间的工作其实是什么？
 
 **问问经历过的人。** 当初让你下决心转行，或者决定留下来的那件小事是什么？
 
@@ -72,6 +84,8 @@
 
 **换条路。** 找出最早产生分歧的版本，把剩下的选择整理给真正的决策人。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪个你起初没想到的人，最后决定了项目成败？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W023)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW023%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW023%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW023%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -94,6 +108,36 @@
 
 **换条路。** 没有回复就换成公开答疑，做完以后再给一句具体反馈。
 
+**[查依据，读亲历 · E08](../evidence.md#e08)　八年后，想回去的还是那份工作吗？**
+
+**专业指引**　英国给雇主的返岗指引提到教练、导师和同伴支持。重新找工作时，有人陪着梳理技能和限制，可以是第一步。 [英国政府 · 返岗支持指引](https://www.gov.uk/government/publications/employer-guidance-helping-people-return-to-work/employer-guidance-helping-people-return-to-work)
+
+**适用边界**　这是项目设计建议。能否找到合适岗位，还受到照护时间、机会与行业条件影响。
+
+**公开案例**　一位母亲离开职场八年，准备回去时和导师从“过去喜欢工作里的什么”聊起。她发现自己现在更看重能帮助身边的人，后来开始上心理咨询相关的课程。 [英国平等事务部门 · 本人自述](https://equalities.blog.gov.uk/2020/11/05/returning-to-work/)
+
+> 隔了一段时间再出发，你保留了哪项老本事，又放下了哪个旧目标？
+
+**[查依据，读亲历 · E29](../evidence.md#e29)　简历上那句“沟通能力强”，能换成哪件事？**
+
+**专业指引**　美国人事管理局介绍的结构化面试方法，会围绕岗位要求，问应聘者过去在某个情境下如何行动，或将怎样处理一项实际任务。 [美国人事管理局 · 结构化面试](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/structured-interviews)
+
+**适用边界**　这是部分岗位使用的面试方式。下面的报道没有说企业采用了这套方法，学生拿到录用意向也有许多其他因素。
+
+**公开案例**　同济大学一位应届生参加了模拟面试。几家企业的人力资源人员提醒她，自我介绍可以短一点，讲优势时分开讲，多举自己做过的事。她后来在两个汽车工程师岗位之间做选择。 [同济大学转载《新闻晨报》· 学生采访](https://news.tongji.edu.cn/info/1006/80985.htm)
+
+> 你改过的哪句话，让别人终于明白你在上一份工作里做了什么？
+
+**[查依据，读亲历 · E36](../evidence.md#e36)　大一开学，问谁第一句才不会觉得自己太外行？**
+
+**随机试验**　一项现场试验将 150 名刚入学的工科女生随机分配给女性同伴导师、男性同伴导师或不配导师。研究发现，有女性同伴导师的一组在专业归属感和留在工科等方面更有优势。 [同伴导师随机试验 · PMC5468611](https://pmc.ncbi.nlm.nih.gov/articles/PMC5468611/)
+
+**适用边界**　研究对象、专业和项目安排都很具体。不能用来按性别替每个人指定导师，下面也是另一个学校的项目。
+
+**公开案例**　一位伯克利学生说，刚入学的时候完全不知道从哪儿开始。她申请加入导师计划，有人陪她看简历、认识同行，讲自己过去哪一步走得不顺。后来，她也开始为这个项目工作。 [加州大学伯克利分校 · 工程学院访谈](https://engineering.berkeley.edu/podcast/ess-701-berkeley-mentorship-cohort/)
+
+> 如果只能请一个比你早走两年的人看一件东西，你想拿什么给对方看？
+
 **问问经历过的人。** 你收到过最短、却最有用的一条回复是什么？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W024)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW024%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW024%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW024%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -115,6 +159,8 @@
 **今天先用 15 分钟。** 写一份三行报价草案，列出交什么、哪天交、改几次。
 
 **换条路。** 先确认本职工作的约定及素材权利，从范围小、可以拒绝的需求练起。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 第一笔钱扣掉沟通和返工，实际换来了什么？
 
@@ -140,6 +186,8 @@
 
 **换条路。** 旧账号停更很久也没关系，先整理一篇今天仍有用的旧经验。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你以为没人会看的哪份东西，后来被陌生人用上了？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W026)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW026%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW026%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW026%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -162,6 +210,16 @@
 
 **换条路。** 精力有限就先约一次旁听，每周只保留一个很小的尝试。
 
+**[查依据，读亲历 · E07](../evidence.md#e07)　把喜欢园艺的那天，过成上班的一天**
+
+**专业指引**　美国人事管理局建议让候选人了解岗位真实的工作条件和任务，包括不那么吸引人的部分。可以问对方，上周二最长的一段时间花在哪里？ [美国人事管理局 · 岗位预览](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/realistic-job-previews)
+
+**适用边界**　这是了解岗位的方法。没有研究保证试写一行、体验一天就足以决定转行。
+
+**公开案例**　一位社会研究员把原来的工时压到四天，空出一天去当地一处历史建筑的花园做志愿者。她想试的，是自己享受的园艺变成工作后，还会不会喜欢。 [Careershifters · 转行者自述](https://www.careershifters.org/success-stories/from-social-research-to-garden-design)
+
+> 你上岗后才知道，最耗时间的工作其实是什么？
+
 **问问经历过的人。** 当年无意中开始的什么事，后来给了你第二个选择？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W027)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW027%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW027%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW027%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -183,6 +241,26 @@
 **今天先用 15 分钟。** 把一个项目里的内部名词删掉，用外行能听懂的话重写前后变化。
 
 **换条路。** 没有原始材料就用虚构数据演示思路，别带走雇主或客户文件。
+
+**[查依据，读亲历 · E08](../evidence.md#e08)　八年后，想回去的还是那份工作吗？**
+
+**专业指引**　英国给雇主的返岗指引提到教练、导师和同伴支持。重新找工作时，有人陪着梳理技能和限制，可以是第一步。 [英国政府 · 返岗支持指引](https://www.gov.uk/government/publications/employer-guidance-helping-people-return-to-work/employer-guidance-helping-people-return-to-work)
+
+**适用边界**　这是项目设计建议。能否找到合适岗位，还受到照护时间、机会与行业条件影响。
+
+**公开案例**　一位母亲离开职场八年，准备回去时和导师从“过去喜欢工作里的什么”聊起。她发现自己现在更看重能帮助身边的人，后来开始上心理咨询相关的课程。 [英国平等事务部门 · 本人自述](https://equalities.blog.gov.uk/2020/11/05/returning-to-work/)
+
+> 隔了一段时间再出发，你保留了哪项老本事，又放下了哪个旧目标？
+
+**[查依据，读亲历 · E29](../evidence.md#e29)　简历上那句“沟通能力强”，能换成哪件事？**
+
+**专业指引**　美国人事管理局介绍的结构化面试方法，会围绕岗位要求，问应聘者过去在某个情境下如何行动，或将怎样处理一项实际任务。 [美国人事管理局 · 结构化面试](https://www.opm.gov/policy-data-oversight/assessment-and-selection/other-assessment-methods/structured-interviews)
+
+**适用边界**　这是部分岗位使用的面试方式。下面的报道没有说企业采用了这套方法，学生拿到录用意向也有许多其他因素。
+
+**公开案例**　同济大学一位应届生参加了模拟面试。几家企业的人力资源人员提醒她，自我介绍可以短一点，讲优势时分开讲，多举自己做过的事。她后来在两个汽车工程师岗位之间做选择。 [同济大学转载《新闻晨报》· 学生采访](https://news.tongji.edu.cn/info/1006/80985.htm)
+
+> 你改过的哪句话，让别人终于明白你在上一份工作里做了什么？
 
 **问问经历过的人。** 离开上一家公司后，哪项本事还在替你解决问题？
 
@@ -210,6 +288,8 @@
 
 **换条路。** 从一次小交接开始，复盘时只谈交付和信息缺口。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你第一次放手交出去的任务，出了什么意料之外的结果？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W029)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW029%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW029%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW029%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -231,6 +311,8 @@
 **今天先用 15 分钟。** 沿最近一单画一条线，标出谁提需求、谁拍板、谁付款、谁售后。
 
 **换条路。** 没有订单时挑一宗你亲自参与的消费，倒推每一方承担的成本。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 哪笔看起来热闹的订单，算完以后让你改变了主意？
 
@@ -254,6 +336,8 @@
 
 **换条路。** 条件反复改变就留下书面记录，同时查一个外部岗位作对照。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你在哪一次谈话里听出来，这条路还有没有空间？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W031)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW031%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW031%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW031%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -275,6 +359,16 @@
 **今天先用 15 分钟。** 找一个可能的用户，问他上一次碰到这个问题时怎么处理、花了多久。
 
 **换条路。** 已经投入了就暂停新增承诺，单独复盘最愿意复用服务的那位客户。
+
+**[查依据，读亲历 · E11](../evidence.md#e11)　见到用户以后，原来的猜想还剩多少？**
+
+**随机试验**　一项随机试验跟踪了 116 家意大利初创公司。两组都接受了获取市场反馈的培训，额外练习提出和检验假设的团队更常改变原来的点子。 [Management Science · 10.1287/mnsc.2018.3249](https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249)
+
+**适用边界**　改变方向不等于赚钱。这项研究也没说，照着一家成功公司的做法就能成功。
+
+**公开案例**　据创业导师回忆，Airbnb 创始人租了相机，亲自去纽约给房东拍房间。跟房东坐下来聊，才知道不少人指望这笔收入交房租。房间拍完了，做这件事对谁重要也更清楚了。 [Paul Graham · Y Combinator](https://www.ycombinator.com/blog/the-airbnbs)
+
+> 哪次跟用户见面以后，你把原计划中的一件事删了？
 
 **问问经历过的人。** 哪句客户原话推翻了你原来最有信心的假设？
 
@@ -298,6 +392,16 @@
 
 **换条路。** 换成互改小组也行，先请同伴指出最难懂的一步。
 
+**[查依据，读亲历 · E36](../evidence.md#e36)　大一开学，问谁第一句才不会觉得自己太外行？**
+
+**随机试验**　一项现场试验将 150 名刚入学的工科女生随机分配给女性同伴导师、男性同伴导师或不配导师。研究发现，有女性同伴导师的一组在专业归属感和留在工科等方面更有优势。 [同伴导师随机试验 · PMC5468611](https://pmc.ncbi.nlm.nih.gov/articles/PMC5468611/)
+
+**适用边界**　研究对象、专业和项目安排都很具体。不能用来按性别替每个人指定导师，下面也是另一个学校的项目。
+
+**公开案例**　一位伯克利学生说，刚入学的时候完全不知道从哪儿开始。她申请加入导师计划，有人陪她看简历、认识同行，讲自己过去哪一步走得不顺。后来，她也开始为这个项目工作。 [加州大学伯克利分校 · 工程学院访谈](https://engineering.berkeley.edu/podcast/ess-701-berkeley-mentorship-cohort/)
+
+> 如果只能请一个比你早走两年的人看一件东西，你想拿什么给对方看？
+
 **问问经历过的人。** 哪条具体的修改意见，让你后来一直记得这个人？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W033)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW033%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW033%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW033%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -320,6 +424,8 @@
 
 **换条路。** 重新约定哪些事可以自主决定，给每个人留一个反馈入口。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 第一次当负责人时，你最晚才学会放下的是什么？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W034)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW034%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW034%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW034%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -341,6 +447,8 @@
 **今天先用 15 分钟。** 写一张服务边界卡，列出能解决的问题、交付物和不能承诺的结果。
 
 **换条路。** 先从一次公开案例讲解收集反馈，专业资质有要求的领域先核实范围。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 你第一次拒绝客户的哪项要求，后来反而更受信任？
 
@@ -365,6 +473,16 @@
 **今天先用 15 分钟。** 只整理自己有权保存的通知和个人凭证，写下待核实的日期和官方咨询入口。
 
 **换条路。** 手续已经过去就向当地主管部门核实可补办项，把找工作和办手续分成两张表。
+
+**[查依据，读亲历 · E23](../evidence.md#e23)　裁员通知刚到，除了投简历还能先问谁？**
+
+**专业指引**　美国明尼苏达州的再就业服务面向符合条件的已被裁员的人和已接到裁员通知的人。可获得的帮助包括职业咨询、求职支持和经批准的培训。 [美国明尼苏达州 · CareerForce](https://careerforce.mn.gov/dislocatedworker)
+
+**适用边界**　这是当地项目的条件。其他地方先问当地公共就业服务机构。案例来自项目方，不能用来估计参加培训就能找到工作的概率。
+
+**公开案例**　一位技术项目经理做过好几个项目，却没有相应证书。公司重组后，他通过再就业项目找到了顾问，选了培训，取得两项认证。结课后不到一个月，他收到了一份新的项目管理职位邀请。 [CareerForce · 项目参与者经历](https://careerforce.mn.gov/so/node/112503)
+
+> 工作刚有变动的时候，哪项你原来不知道的帮助最有用？
 
 **问问经历过的人。** 离开工位前的最后一天，你希望谁提醒你做哪件事？
 
@@ -392,6 +510,8 @@
 
 **换条路。** 先调整一个交付环节，下一单记录它到底省没省时间。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 哪一项免费附送的服务，后来几乎吃掉了全部时间？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W037)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW037%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW037%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW037%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -415,6 +535,16 @@
 **今天先用 15 分钟。** 对比三份新旧招聘说明，勾出仍在招的具体任务。
 
 **换条路。** 给等待设一次复查日期，同时投一份相邻岗位测试反馈。
+
+**[查依据，读亲历 · E28](../evidence.md#e28)　秋招定下的岗位，五月底突然没了**
+
+**追踪研究**　研究者把加拿大毕业生的高校和雇佣记录联系起来。经济衰退时毕业的群体，起初收入损失明显，平均差距用了约八到十年才逐渐消退。 [NBER · 加拿大毕业生追踪研究](https://www.nber.org/papers/w12159)
+
+**适用边界**　数据来自加拿大 1982 至 1999 年间的记录。不能给今天某个毕业生预报收入，也无法据此断言多等一年再就业更好。
+
+**公开案例**　国内一名毕业生秋招时从五份录用意向中选了一份。临近毕业，公司通知岗位取消。她重新打开招聘网站时，校招已接近尾声，很多社招岗位又要求有经验。她一下子夹在了两种招聘之间。 [华龙网 · 毕业生采访](https://news.cqnews.net/1/detail/1119586128886894592/app/content_1119586128886894592.html)
+
+> 那年你给自己留了哪条退路？真到要用的时候，它还在吗？
 
 **问问经历过的人。** 你后来用什么迹象判断该走或该留？
 
@@ -440,6 +570,8 @@
 
 **换条路。** 从一次老友会面或社区活动重新建立规律，不急着用新头衔填空。
 
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
+
 **问问经历过的人。** 你离开时最不舍的是哪件看起来不起眼的小事？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W039)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW039%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW039%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW039%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -461,6 +593,16 @@
 **今天先用 15 分钟。** 试排一个没有通勤的工作日，分别留出独处时间和与人见面的安排。
 
 **换条路。** 已经退休就做一周小实验，保留让你第二天还想再做的那一件事。
+
+**[查依据，读亲历 · E22](../evidence.md#e22)　退休以后的星期三，想跟谁一起过？**
+
+**专业指引**　美国国家老龄研究所把定期与人联系、参加感兴趣的活动和做志愿服务列为减少孤立感的可选办法。 [美国国家老龄研究所 · 保持联系](https://www.nia.nih.gov/health/loneliness-and-social-isolation/loneliness-and-social-isolation-tips-staying-connected)
+
+**适用边界**　每个人对独处和陪伴的需要都不同。重新上班是这位受访者的选择，不能推论退休后人人都要工作。
+
+**公开案例**　英国一位退休者想应聘培训岗位，把四页半的简历剪到两页半。他说，这份工作大半时间都在听别人说话。他喜欢的正是能听到不同的事，还有一个一起做事的团队。 [英国 Centre for Ageing Better · 访谈](https://ageing-better.org.uk/index.php/stories/colins-story)
+
+> 如果下周三不用上班，你想留给自己什么，又想约谁见一面？
 
 **问问经历过的人。** 退休之后，哪段时间比你原先想的更难安排？
 
@@ -484,9 +626,19 @@
 
 **再等等会怎样？** 把往年的年龄、专业或地区条件套到今年，可能从一开始就报错方向。
 
-**今天先用 15 分钟。** 打开当期官方公告和岗位表，圈出资格、报名截止时间和工作地点。
+**今天先用 15 分钟。** 在当期公告和岗位表上分开圈出资格、注册认证截止日和提交截止日，再看工作地点。
 
 **换条路。** 错过本轮先问清下一轮和其他招聘渠道，给备考设一个复盘日期。
+
+**[查依据，读亲历 · E06](../evidence.md#e06)　同一场考试，有两个截止日**
+
+**历史公告**　以中国内地中央机关 2027 年度招录为例。公告的一般年龄条件为 18 至 38 周岁，另列出生月份和例外。注册认证于 2026 年 10 月 23 日 18 时截止，提交报考申请于次日 18 时截止。 [国家公务员局 · 2027 年度公告](https://shanghai.chinatax.gov.cn/xxgk/rsxx/202610/t481763.html)
+
+**适用边界**　这两个日期都已过去。下一轮、地方考试和具体职位可能不同。先核对当期公告和职位表，别用一个年龄替自己下结论。
+
+**公开案例**　另一年度的报道里，一位 36 岁的前程序员已在离家几百公里的乡镇学校工作。入职才一个月，看到招录年龄调整，又开始考虑报考。他要权衡的是现有的工作和再试一次的代价。 [时代周报采访 · 2025](https://finance.sina.com.cn/roll/2025-10-17/doc-infuexsi1503643.shtml)
+
+> 你查到过哪条资格要求，让你改变了报或不报的决定？
 
 **问问经历过的人。** 你决定继续考或停下的那天，手里多了哪条信息？
 
@@ -498,7 +650,7 @@
 
 [北京市人民政府转载《2026 年度中央机关招考公告》](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202510/t20251015_4224742.html)
 
-原题《考公上岸窗口》 · 参考 20–35 岁 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W100) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W100) · [返回目录](README.md)
+原题《考公上岸窗口》 · 以当期公告为准 · [在互动版记下计划](https://pkuhanchao-lgtm.github.io/LifeWindows/#W100) · [帮这条挑错](https://pkuhanchao-lgtm.github.io/LifeWindows/#review/W100) · [返回目录](README.md)
 
 ---
 
@@ -513,6 +665,16 @@
 **今天先用 15 分钟。** 挑三份真正想做的职位，分开标注明写的要求、你的猜测和可证明的成果。
 
 **换条路。** 已经碰过壁就找同行核对一次样稿，把下一次投递当作收集反馈。
+
+**[查依据，读亲历 · E09](../evidence.md#e09)　同一份资历，谁会觉得太多，谁又嫌少？**
+
+**现场研究**　研究者向美国部分岗位投递了虚构简历。与年轻申请人相比，接近退休年龄的女性收到的面试回音更少。不同性别和岗位的结果有差别。 [旧金山联储 · 招聘实验](https://www.frbsf.org/research-and-insights/publications/economic-letter/age-discrimination-and-hiring-older-workers/)
+
+**适用边界**　这项实验不能证明存在统一的“35 岁门槛”，也无法解释某一次没收到回复的原因。
+
+**公开案例**　一位英国护理员说，求职时有人一听年龄，就问她能不能弯腰摸到脚趾。后来她得到一份工作，恰好因为那家人希望给母亲找一位年长的护理员。 [英国 Centre for Ageing Better · 本人自述](https://ageing-better.org.uk/index.php/stories/denises-voice-ageism-recruitment)
+
+> 你在哪份工作里发现，多走过的这几年恰好派上了用场？
 
 **问问经历过的人。** 你被年龄影响过哪一次选择？有哪项判断后来被推翻？
 
@@ -540,6 +702,16 @@
 
 **换条路。** 岗位已经变化就把判断过程做成作品，找一个真实岗位验证它是否有用。
 
+**[查依据，读亲历 · E10](../evidence.md#e10)　把会议记录整理完，今天还能剩多少时间？**
+
+**现场研究**　研究者跟踪一家公司分批引入生成式 AI 助手的过程。在 5,172 名客服人员中，每小时解决的问题数平均增加 15%，经验较少的员工获益更大。 [QJE · 2025 · qjae044](https://academic.oup.com/qje/article/140/2/889/7990658)
+
+**适用边界**　这是特定客服场景下的平均值。换一份工作，整理、复核和纠错用了多久，都得另算。不要把客户隐私交给未经批准的工具。
+
+**公开案例**　在伦敦一个区，工作人员把散乱的会议记录整理成支持计划，有时要花上几个小时。团队做了 BD Notes，用模板生成结构化初稿。这是当地团队自己的记录。 [英国地方政府协会 · BD Notes](https://www.local.gov.uk/case-studies/barking-and-dagenham-council-bd-notes-house-developed-ai-app)
+
+> 你试过交给 AI 的哪一步，算上返工以后还划算？
+
 **问问经历过的人。** 哪一步你原以为不能被替代？哪一步后来反倒更重要？
 
 [看同题投稿](https://github.com/pkuhanchao-lgtm/LifeWindows/issues?q=is%3Aissue%20in%3Atitle%20W102)　[错过了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=01-missed.md&title=%5BW102%5D%5B%E9%94%99%E8%BF%87%E4%BA%86%5D+)　[抓住了](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=02-caught.md&title=%5BW102%5D%5B%E6%8A%93%E4%BD%8F%E4%BA%86%5D+)　[正纠结](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=03-deciding.md&title=%5BW102%5D%5B%E6%AD%A3%E7%BA%A0%E7%BB%93%5D+)
@@ -563,6 +735,8 @@
 **今天先用 10 分钟。** 写清服务时间、能提供的内容和超出能力时的转介办法。
 
 **换条路。** 先重订一段下线时间，涉及危机或医疗问题引导对方及时寻求专业帮助。
+
+这是一条编辑提醒，暂未配对收录相关依据和公开案例。
 
 **问问经历过的人。** 你第一次按时下线的时候，担心失去什么，实际上发生了什么？
 

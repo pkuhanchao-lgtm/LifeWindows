@@ -2,6 +2,7 @@
 import csv
 import io
 from collections import defaultdict
+import evidence
 from urllib.parse import quote
 
 CATEGORIES=['Learning and skills','Work and careers','Money and housing','Health and everyday habits','Relationships and family']
@@ -44,29 +45,32 @@ def make(data,files,write,web,gh):
               '\n'.join(f"- [{w['id']} {w['title']}](#{w['id'].lower()})" for w in subset)]
         for w in subset:
             k=w['id']
+            range_text=('Check the current notice' if k in ('W004','W100') else 'Based on need') if w.get('byNeed') else f"Suggested ages {w['lo']}–{w['hi']}"
             related=[x for x in W if x!=w and w['tags'][0] in x['tags']]
             related.sort(key=lambda x:-len(set(w['tags']) & set(x['tags'])))
             refs=[f"[{r['org']} · {r['title']}]({r['url']})" for r in R if k in r['windows']]
             page+=['---',f'<a id="{k.lower()}"></a>',f"## {k} · {w['title']}",f"> {w['signal']}",
                   f"**What could waiting cost?** {w['cost']}",
                   f"**Try this in {w['minutes']} minutes.** {w['step']}",
-                  f"**If the moment has passed.** {w['repair']}",
+                  f"**Another way forward.** {w['repair']}",
+                  evidence.topic_markdown(k,True),
                   f"**A question for readers.** {w['question']}",
                   show(k,'Read three fictional accounts') if k in groups else '',replies(k),
                   'Related reading · '+' · '.join(link(x['id']) for x in related[:2]) if related else '',
                   'Further reading · '+' · '.join(refs) if refs else '',
-                  f"Original topic “{w['original']}” · Suggested ages {w['lo']}–{w['hi']} · [Plan my next step]({web}#{k}) · [Suggest an edit]({web}#review/{k}) · [中文](../../book/{fn}.md#{k.lower()})"]
+                  f"Original topic “{w['original']}” · {range_text} · [Plan my next step]({web}#{k}) · [Suggest an edit]({web}#review/{k}) · [中文](../../book/{fn}.md#{k.lower()})"]
         md('book/'+fn+'.md',page+[top])
     md('book/README.md',index+[top])
     ages=['# Browse by age',top,caveat,
           f'Find topics that enter the index at your age, or reach the end of their range within three years. [See topics throughout the full range]({web}). The entries for ages below 18 are for caregivers and adults looking back.',
           ' · '.join(f'[{a}–{a+9 if a<90 else 100}](#ages-{a})' for a in range(0,100,10))]
+    ages.insert(2,'Check the situation at any age · '+' · '.join(link(k) for k in ['W004','W061','W062','W100']))
     for a in range(0,100,10):
         ages+=[f'<a id="ages-{a}"></a>',f'## Ages {a}–{a+9 if a<90 else 100}']
         rows=['| Age | Entering range | Within three years of the end |','| --- | --- | --- |']
         for age in range(a,a+10 if a<90 else 101):
-            start=[link(w['id']) for w in W if w['lo']==age]
-            near=[link(w['id']) for w in W if w['lo']<=age and 0<=w['hi']-age<=3]
+            start=[link(w['id']) for w in W if not w.get('byNeed') and w['lo']==age]
+            near=[link(w['id']) for w in W if not w.get('byNeed') and w['lo']<=age and 0<=w['hi']-age<=3]
             rows.append(f"| {age} | {' · '.join(start) or '—'} | {' · '.join(near) or '—'} |")
         ages+=['\n'.join(rows),f'[Choose another age](#browse-by-age) · [Browse by situation](README.md) · [Personalize]({web})']
     md('book/age.md',ages)
