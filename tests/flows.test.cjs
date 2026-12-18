@@ -274,3 +274,22 @@ test('every indexed window, comparison, example, account tab and static route re
   }
   assert.equal(calls.length,0)
 })
+
+test('the offline archive, forum links and collapsible story filters work without exposing profile data',async t=>{
+  const {get,act,fill,routeTo,all,calls}=start(t,{route:'stories'})
+  assert.equal(get('footer a[download]').getAttribute('href'),'https://pkuhanchao-lgtm.github.io/LifeWindows/downloads/LifeWindows-offline.zip')
+  assert.equal(get('main a[href$="/discussions"]').getAttribute('href'),'https://github.com/pkuhanchao-lgtm/LifeWindows/discussions')
+  assert.equal(get('.filterToggle').getAttribute('aria-expanded'),'false')
+  act('showFilters')
+  assert.equal(get('.filterToggle').getAttribute('aria-expanded'),'true')
+  fill('s-source','fiction');fill('s-age','25');fill('s-gender','女')
+  const result=all('#feeditems .teaser').length
+  assert(result>0)
+  act('showFilters')
+  assert.equal(get('.filterToggle').textContent,'筛选 · 3')
+  assert.equal(all('#feeditems .teaser').length,result)
+  await routeTo('stories/W022')
+  assert.equal(get('.filterToggle').textContent,'筛选')
+  assert.equal(get('#s-age').value,'')
+  assert.equal(calls.length,0)
+})

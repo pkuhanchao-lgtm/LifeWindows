@@ -39,7 +39,10 @@ for p in pages:
         u=urlsplit(href)
         if u.scheme:
             assert u.scheme=='https',href
+            assert '/raw/refs/heads/main/downloads/LifeWindows.html' not in href,'Raw HTML shows code in browsers'
             if href.startswith(online):
+                if href.startswith(online+'downloads/'):
+                    assert (root/'downloads'/Path(u.path).name).is_file(),href
                 f=u.fragment.split('/')
                 assert not f[0] or f[0] in valid or f[0] in {'guide','home','me','write','results','explore','action','stories','quiz','pair','care'} or any(s['id']==f[0] for s in S),href
                 if f[0] in ['write','pair','stories'] and len(f)>1:assert f[1] in valid or f[1]=='wall',href
@@ -78,6 +81,9 @@ for p in ('index.html','downloads/LifeWindows.html'):
         assert '<img src="./assets/cover.jpg"' in html
 for f in json.loads(read('manifest.webmanifest'))['icons']:
     assert (root/f['src']).is_file()
+with ZipFile(root/'downloads/LifeWindows-offline.zip') as z:
+    assert z.namelist()==['LifeWindows.html'] and z.testzip() is None
+    assert z.read('LifeWindows.html')==(root/'downloads/LifeWindows.html').read_bytes()
 with ZipFile(root/'downloads/LifeWindows.epub') as z:
     assert not z.testzip()
     assert z.namelist()[0]=='mimetype' and z.infolist()[0].compress_type==0
