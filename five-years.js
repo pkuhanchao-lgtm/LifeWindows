@@ -186,7 +186,7 @@
     const postLink=canPost?ext(repo+'/issues/4',t('去读者挑错帖回一句','Leave a note on GitHub')+' ↗','quietbutton'):''
     const privacy=canPost?t('评价不会自动发出。只有你主动在 GitHub 提交才会公开账号和正文。分享限成年人，请隐去姓名、单位、联系方式和未成年人信息。','Your ratings stay private. Only submitting on GitHub publishes your username and text. Adults only. Omit names, employers, contact details and information about minors.'):preview?t('这是示例，换成你自己的情况再分享经历。','This is an example. Use your own situation to share a story.'):t('可以私下想一想。公开分享仅限成年人。','Take a moment to reflect privately. Public sharing is for adults only.')
     by('response').innerHTML=`<div role="status"><p class="tag">${t('已评价','RATED')}　${count} / 3</p><h2>${headline}</h2></div>
-    <p>${cue}</p><div class="ctas">${preview?'<button id="own" class="btn">'+t('试试我的情况','Try my own situation')+'</button>':ext(book,t('查今天的三件事','Explore today')+' ↗','btn')}${postLink}</div>
+    <p>${cue}</p><div class="ctas">${preview?'<button id="own" class="btn">'+t('试试我的情况','Try my own situation')+'</button>':ext(book,t('查今天的三件事','Explore today')+' ↗','btn')}${complete?ext(t('./fourth-card.html','./fourth-card-en.html'),t('私下写第四张','Write a fourth card in private')+' ↗','quietbutton'):''}${postLink}</div>
     <p class="privacy">${privacy}</p>`
     if(preview)by('own').onclick=start
   }

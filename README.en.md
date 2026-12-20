@@ -20,6 +20,8 @@ Say you’re 32. Picture your life at 27. Which of these would you have pinned t
 
 [Print four cards ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-Postcards.pdf)　·　[Offline edition ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/tag/postcards-2026-12-20)
 
+**The fourth postcard is yours.** [Pick a stamp and write one line to your past self](https://pkuhanchao-lgtm.github.io/LifeWindows/fourth-card-en.html). Save it as a picture on your device. Send a blank link to a friend without sharing your words.
+
 You know how the next five years went. We don’t. [Tell us what we missed](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4), or [share what happened to you](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#stories). English and Chinese are welcome.
 
 Public contributions are for adults. GitHub shows your username and post. Leave out names, employers, contact details and information about minors. To find the guide again, click **☆ Star** at the top of this page.

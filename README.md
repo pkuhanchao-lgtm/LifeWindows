@@ -22,7 +22,9 @@
 
 [打印四张卡 ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-Postcards.pdf)　·　[离线包 ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/tag/postcards-2026-12-20)
 
-后来这五年发生了什么，你知道，指南不知道。**三条都没说中？** [回来补一句“那年，我最需要有人提醒我的，其实是……”](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4)
+**还有第四张，留给你。** [挑一枚邮票，写一句当年最想听的话](https://pkuhanchao-lgtm.github.io/LifeWindows/fourth-card.html)，在本机存成图片。分享空白链接不会带上你的字。
+
+三条都没说中？ [回来补一句“那年，我最需要有人提醒我的，其实是……”](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4)
 
 [写下我错过的事](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/0)　·　[讲讲抓住之后的变化](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W082/1)　·　[还在两头犹豫](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W025/2)
 
