@@ -6,6 +6,8 @@
 
 **[Which one can wait? ↗](https://pkuhanchao-lgtm.github.io/LifeWindows/which-first-en.html)** You’re moving in together. The landlord needs an answer tomorrow. Do you try the commute home or figure out who’ll cook on Wednesday? See if one more detail changes your mind. Try ten scenarios or pick two ideas to compare.
 
+**For two**　[Print the ten cards](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-For-Two.pdf) or [download the pictures](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-For-Two.zip). Both pick an answer before you turn the card over. The English deck starts on page 6.
+
 ## What do you wish someone had told you five years ago?
 
 [**Send three postcards to your younger self ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years-en.html) · No sign-up. Your choices and ratings stay on the page.
