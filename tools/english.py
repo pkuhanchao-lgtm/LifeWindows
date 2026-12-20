@@ -64,6 +64,8 @@ def compile_text(source,labels,web):
           .replace(" WEB='"+web+"'"," WEB='"+web+"en/'")
           .replace('${WEB}downloads/',web+'downloads/')
           .replace('/assets/cover.jpg','/assets/cover-en.jpg')
+          .replace(web+'five-years.html', web+'five-years-en.html')
+          .replace(web+'which-first.html', web+'which-first-en.html')
           .replace('/tree/main/book','/tree/main/en/book')
           .replace('/blob/main/docs/method.md','/blob/main/en/method.md')
           .replace('/blob/main/CONTRIBUTING.md','/blob/main/en/participate.md')

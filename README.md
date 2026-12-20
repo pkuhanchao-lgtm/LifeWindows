@@ -10,6 +10,8 @@
 
 **[两件事，哪件能等？ ↗](https://pkuhanchao-lgtm.github.io/LifeWindows/which-first.html)**　异地三年，终于要一起租房了。明早得给房东答复。今晚先试走下班路，还是先聊聊周三谁做饭？选完再告诉你一件事，看你改不改主意。共 10 道题，也可以自己挑两条建议来比。
 
+**两个人玩**　[打印十道题](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-For-Two.pdf) · [下载成对的图片](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-For-Two.zip)。先发正面，等两个人都选完，再把新条件发过去。中文打印第 1 至 5 页。
+
 ## 第一次来，先回到五年前
 
 [**打开五年前的明信片**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years.html)，输入今年的年龄，页面会自动减五岁。假如你今年 32，想想 27 岁时你在忙什么。下面三张卡，你想寄回去哪一张？

@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image:alt" content="人生窗口期，海边的两条路和一扇打开的窗">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'sha256-SsFpjFEk11H6KK4bmNdrSkpi3ikm/kG3CcQd9OHr2RE=' 'sha256-djxu7xBYSi1sKpjs/GJAyZtuNydjpPwnkQe0zl8Jrv4='; style-src 'unsafe-inline'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'sha256-SsFpjFEk11H6KK4bmNdrSkpi3ikm/kG3CcQd9OHr2RE=' 'sha256-VWU9A5bDlqoh9OuMuUuwno4bgRRO0b/B6atk51qv0A0='; style-src 'unsafe-inline'; manifest-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'self'">
 <title>人生窗口期</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%230d4241'/%3E%3Cpath d='M12 45V13H48V45M28 14v35M13 31h34' fill='none' stroke='%23fff4d6' stroke-width='4'/%3E%3Ccircle cx='38' cy='23' r='5' fill='%23ff6335'/%3E%3C/svg%3E">
 
@@ -434,12 +434,48 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
 .paired h2,.pairCall h2,.pairCard h3{text-wrap:balance}
 @container (max-width:460px){.ratePlot{grid-template-columns:1fr}}
 @media(max-width:520px){.ratePlot{grid-template-columns:minmax(0,1fr)}}
+
+/* Both prompts open a blank exercise. They never include the current profile. */
+#waysToTry{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}
+#waysToTry a{display:flex;align-items:center;gap:10px;min-width:0;padding:12px 11px;color:#623922;background:#fbeddc;border:1px solid #ecd7bf;border-radius:13px;text-decoration:none}
+#waysToTry a.pairedExercise{color:#154d44;background:#e5f2ec;border-color:#cadece}
+#waysToTry a:hover strong,#waysToTry a:focus-visible strong{text-decoration:underline;text-underline-offset:3px}
+#waysToTry a>span{display:grid;gap:2px;line-height:1.38;min-width:0}
+#waysToTry a svg{width:35px;flex:none}
+#waysToTry strong{font-size:15px;letter-spacing:0}
+#waysToTry span span{font-size:13px;font-weight:450}
+.tryWithSomeone{display:flex;align-items:center;gap:9px;color:var(--teal)}
+.tryWithSomeone>svg{flex:none}
+.tryWithSomeone a{font-size:15px}
+@media(min-width:761px) and (max-width:1060px),(max-width:485px){
+ #waysToTry{gap:7px}
+ #waysToTry a{flex-direction:column;align-items:flex-start;gap:6px;padding:10px}
+ #waysToTry a svg{width:27px}
+ #waysToTry strong{font-size:14px}
+ #waysToTry span span{font-size:12px}
+}
+@media(max-width:368px){
+ #waysToTry{grid-template-columns:1fr}
+ #waysToTry a{flex-direction:row;align-items:center;gap:12px}
+}
+@media print{#waysToTry,.tryWithSomeone{display:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
 <header id="header"></header>
-<main id="main" tabindex="-1"><noscript>使用查询、故事和复盘功能请开启 JavaScript。也可<a href="https://github.com/pkuhanchao-lgtm/LifeWindows/tree/main/book">直接读 108 个窗口</a>。</noscript></main>
+<main id="main" tabindex="-1"><noscript>使用查询、故事和复盘功能请开启 JavaScript。也可<a href="https://github.com/pkuhanchao-lgtm/LifeWindows/tree/main/book">直接读 108 个窗口</a>。</noscript>
+<aside id="waysToTry" aria-label="换个方式试试">
+ <a href="https://pkuhanchao-lgtm.github.io/LifeWindows/five-years.html" target="_blank" rel="noopener noreferrer">
+  <svg aria-hidden="true" viewBox="0 0 40 38" fill="none"><rect x="2" y="8" width="31" height="24" rx="2" transform="rotate(-10 2 8)" fill="#eab477"/><rect x="5" y="9" width="32" height="23" rx="2" fill="#fffdf4" stroke="#75442f" stroke-width="1.6"/><path d="M5 11l14 10q2 1.5 4 0l14-10M6 31l11-12M36 31L25 19" stroke="#75442f" stroke-width="1.5"/><circle cx="21" cy="21" r="3.4" fill="#b04023"/></svg>
+  <span><strong>回到五年前</strong><span>寄给自己三张卡</span></span>
+ </a>
+ <a class="pairedExercise" href="https://pkuhanchao-lgtm.github.io/LifeWindows/which-first.html" target="_blank" rel="noopener noreferrer">
+  <svg aria-hidden="true" viewBox="0 0 40 38" fill="none"><g transform="rotate(-12 13 18)"><rect x="4" y="5" width="19" height="27" rx="2.5" fill="#68a591" stroke="#164d47" stroke-width="1.6"/><path d="M8 10h6M8 14h5" stroke="white" stroke-width="1.6"/></g><g transform="rotate(11 25 19)"><rect x="15" y="5" width="20" height="28" rx="2.5" fill="#fffdf4" stroke="#164d47" stroke-width="1.6"/><circle cx="28" cy="13" r="3.5" fill="#e77542"/><path d="m17 25 5-8 4 5 3-3 4 6v4H17z" fill="#267968"/></g></svg>
+  <span><strong>两件事，哪件能等？</strong><span>和朋友各选一次</span></span>
+ </a>
+</aside>
+</main>
 <footer id="foot"></footer>
 <dialog id="dialog" aria-labelledby="dt"></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -824,7 +860,21 @@ function warn(t){if(dlg.open)dlg.querySelector('.dialog-state').textContent=t;el
 function closeBox(){if(dlg.open)dlg.close();clearInterval(emergencyTimer);if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true})}
 dlg.addEventListener('close',()=>{if(dlg.open)return;clearInterval(emergencyTimer);dlg.replaceChildren()})
 function go(hash){if(active()===hash)render(true);else location.hash=hash}
-function setMain(html,heading){$main.innerHTML=html; document.title=heading?heading+' · 人生窗口期':'人生窗口期'}
+// The static links also work before the reader starts. Keep them outside the form.
+const waysToTry=document.getElementById('waysToTry')
+const pairedExercises=Object.freeze({'W082':'move','W085':'home','W025':'quote','W023':'handover','W033':'interview','W022':'study','W009':'messages','W002':'talk','W105':'plans','W027':'project'})
+function tryWithSomeone(id){
+  const slug=pairedExercises[id]
+  if(!slug)return ''
+  const url=waysToTry.querySelector('.pairedExercise').href+'#'+slug
+  return '<div class="tryWithSomeone">'+ic('bubble',18)+out(url,'跟朋友各选一次，看谁先改主意')+'</div>'
+}
+function setMain(html,heading){
+  $main.innerHTML=html
+  const finder=$main.querySelector('#finder')
+  if(finder)finder.after(waysToTry)
+  document.title=heading?heading+' · 人生窗口期':'人生窗口期'
+}
 function download(blob,name){
   const u=URL.createObjectURL(blob),a=document.createElement('a')
   a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)
@@ -1183,6 +1233,7 @@ function detail(w){
     <div class="essaysplit">${sub('还能怎么做')}<p>${w.repair}</p></div>
     ${w.area==='健康/身体'?'<p class="fine">本页用于整理问题。年龄段不能诊断身体情况，有不适及时就医。</p>':''}
     <div class="flex">${bookmark(w.id)}${btn('share',ic('share')+' 分享窗口',w.id,'btn small')}${btn('poster','保存问题卡',w.id,'btn small')}</div>
+    ${tryWithSomeone(w.id)}
     ${refs.length?`<details><summary>核查与延伸阅读（${refs.length}）</summary>${refs.map(reference).join('')}</details>`:''}
     <div class="question"><div class="meta">给走过这扇窗的人</div><h2>${w.question}</h2>
     <div class="flex">${kinds.slice(0,3).map((k,i)=>link('write/'+w.id+'/'+i,k+' '+ic('pen',15),'btn small')).join('')}</div></div>

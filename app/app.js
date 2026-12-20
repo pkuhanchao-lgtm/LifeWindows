@@ -135,7 +135,21 @@ function warn(t){if(dlg.open)dlg.querySelector('.dialog-state').textContent=t;el
 function closeBox(){if(dlg.open)dlg.close();clearInterval(emergencyTimer);if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true})}
 dlg.addEventListener('close',()=>{if(dlg.open)return;clearInterval(emergencyTimer);dlg.replaceChildren()})
 function go(hash){if(active()===hash)render(true);else location.hash=hash}
-function setMain(html,heading){$main.innerHTML=html; document.title=heading?heading+' · 人生窗口期':'人生窗口期'}
+// The static links also work before the reader starts. Keep them outside the form.
+const waysToTry=document.getElementById('waysToTry')
+const pairedExercises=Object.freeze({'W082':'move','W085':'home','W025':'quote','W023':'handover','W033':'interview','W022':'study','W009':'messages','W002':'talk','W105':'plans','W027':'project'})
+function tryWithSomeone(id){
+  const slug=pairedExercises[id]
+  if(!slug)return ''
+  const url=waysToTry.querySelector('.pairedExercise').href+'#'+slug
+  return '<div class="tryWithSomeone">'+ic('bubble',18)+out(url,'跟朋友各选一次，看谁先改主意')+'</div>'
+}
+function setMain(html,heading){
+  $main.innerHTML=html
+  const finder=$main.querySelector('#finder')
+  if(finder)finder.after(waysToTry)
+  document.title=heading?heading+' · 人生窗口期':'人生窗口期'
+}
 function download(blob,name){
   const u=URL.createObjectURL(blob),a=document.createElement('a')
   a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)
@@ -494,6 +508,7 @@ function detail(w){
     <div class="essaysplit">${sub('还能怎么做')}<p>${w.repair}</p></div>
     ${w.area==='健康/身体'?'<p class="fine">本页用于整理问题。年龄段不能诊断身体情况，有不适及时就医。</p>':''}
     <div class="flex">${bookmark(w.id)}${btn('share',ic('share')+' 分享窗口',w.id,'btn small')}${btn('poster','保存问题卡',w.id,'btn small')}</div>
+    ${tryWithSomeone(w.id)}
     ${refs.length?`<details><summary>核查与延伸阅读（${refs.length}）</summary>${refs.map(reference).join('')}</details>`:''}
     <div class="question"><div class="meta">给走过这扇窗的人</div><h2>${w.question}</h2>
     <div class="flex">${kinds.slice(0,3).map((k,i)=>link('write/'+w.id+'/'+i,k+' '+ic('pen',15),'btn small')).join('')}</div></div>
