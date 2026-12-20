@@ -8,6 +8,8 @@
 
 选年龄和近况，从 **108 个窗口、22 种处境** 里找出三件值得先想的事。每条都能读依据、看有出处的经历，也能查已经错过了还能怎么补。年龄只作参考，查阅不用注册。
 
+**[两件事，哪件能等？ ↗](https://pkuhanchao-lgtm.github.io/LifeWindows/which-first.html)**　异地三年，终于要一起租房了。明早得给房东答复。今晚先试走下班路，还是先聊聊周三谁做饭？选完再告诉你一件事，看你改不改主意。共 10 道题，也可以自己挑两条建议来比。
+
 ## 第一次来，先回到五年前
 
 [**打开五年前的明信片**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years.html)，输入今年的年龄，页面会自动减五岁。假如你今年 32，想想 27 岁时你在忙什么。下面三张卡，你想寄回去哪一张？
@@ -129,4 +131,6 @@
 
 本项目由 iPhone [《重养日记》](https://apps.apple.com/cn/app/id6767187881) 1.0 发展而来。[功能对应表](docs/features.md) · [隐私说明](PRIVACY.md) · [参与守则](CODE_OF_CONDUCT.md) · [贡献指南](CONTRIBUTING.md)
 
-感谢 [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) 对仓库直读、跨格式阅读和公开纠错方式的启发。这里的窗口、示范故事和查询工具独立编写。
+感谢 [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) 对仓库直读、跨格式阅读和公开纠错方式的启发。本项目的 108 个窗口、示范故事和查询工具独立编写。
+
+[两件事，哪件能等？](https://pkuhanchao-lgtm.github.io/LifeWindows/which-first.html) 是单独的选读练习。依据刘宇航[《高性价比人生指南》2026 年 12 月 20 日版](https://github.com/eternity4719/HowToLiveBetter/tree/9c131a544024b9b9592e4ab87d51cc0b8b5a054a)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），选取 20 条，缩写、重排并翻译成英文。原书的证据等级与本项目的情境、行动和案例分开呈现。

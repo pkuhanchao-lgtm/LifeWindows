@@ -4,6 +4,8 @@
 
 [**Find my next steps ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/en/) · [Read by age](en/book/age.md) · [Browse 22 situations](en/book/README.md) · [Compare stories](en/stories/README.md) · [简体中文](README.md)
 
+**[Which one can wait? ↗](https://pkuhanchao-lgtm.github.io/LifeWindows/which-first-en.html)** You’re moving in together. The landlord needs an answer tomorrow. Do you try the commute home or figure out who’ll cook on Wednesday? See if one more detail changes your mind. Try ten scenarios or pick two ideas to compare.
+
 ## What do you wish someone had told you five years ago?
 
 [**Send three postcards to your younger self ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years-en.html) · No sign-up. Your choices and ratings stay on the page.
@@ -101,3 +103,5 @@ Unzip the archive and open `LifeWindows-en.html` in a browser. Keep both HTML fi
 This project grew out of the Chinese iPhone journal [重养日记](https://apps.apple.com/cn/app/id6767187881). Age ranges are editorial browsing aids. Check actual dates and eligibility with the relevant organization. Seek qualified advice on personal health, financial or legal questions. [Sources and limits](en/sources.md)
 
 If a question helped, **star the repository** to find it again or share just that topic with someone who could use it. Thanks to [HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) for the idea of a guide you can read and help correct right on GitHub.
+
+[Which one can wait?](https://pkuhanchao-lgtm.github.io/LifeWindows/which-first-en.html) is a separate companion exercise. We selected, abridged, rearranged and translated 20 entries from [HowToLiveBetter by Liu Yuhang (刘宇航), 20 December 2026 edition](https://github.com/eternity4719/HowToLiveBetter/tree/9c131a544024b9b9592e4ab87d51cc0b8b5a054a) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Grades come from the book. The scenarios, actions and separately sourced accounts are our additions.
