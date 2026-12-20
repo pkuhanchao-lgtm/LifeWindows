@@ -83,6 +83,17 @@ select:hover{background-color:var(--pale)}
 #outcome a{color:#ffdfbd;text-decoration-color:#c1ae97}
 #outcome a:hover{color:#fff;text-decoration-color:#fff}
 #outcome .outlinks{margin-top:13px;font-size:15px}
+#yourStory{margin-top:18px;padding-top:16px;border-top:1px dashed #668c82}
+#yourStory h4{font-size:17px;line-height:1.5;margin:4px 0 0;color:var(--cream);text-wrap:pretty}
+#yourStory p,.storyTopic{font-size:14px;color:#cee7df;line-height:1.5}
+.storyTopic{display:block;font-weight:550}
+#waysIn{display:flex;gap:8px;margin:12px 0 8px;flex-wrap:wrap}
+#waysIn a{display:inline-flex;justify-content:center;align-items:center;min-height:44px;border:1px solid #7cae9d;border-radius:7px;padding:6px 13px;line-height:1.35;font-size:15px;text-decoration:none;color:var(--cream);white-space:nowrap;font-weight:650}
+#waysIn a:focus-visible,#waysIn a:hover{background:#ffdfbd;color:var(--ink);border-color:#ffdfbd}
+@media(max-width:540px){#waysIn{gap:7px}#waysIn a{padding:6px 9px;font-size:14px}#waysIn a{flex:1}#waysIn a:lang(en){white-space:normal;padding:6px 4px;text-align:center;text-wrap:balance}}
+@media(max-width:355px){#waysIn a{padding:6px 5px}}
+@media print{#yourStory{display:none}}
+
 .footNote{border-top:1px solid #416861;padding-top:5px}
 .footNote .line{color:#ffdbb3;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
 .footNote span{flex:1;min-width:150px;line-height:1.45}

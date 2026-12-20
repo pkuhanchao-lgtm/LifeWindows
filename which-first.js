@@ -18,6 +18,78 @@
   const hide = (id, state) => {$(id).hidden = state;};
   const A = $('a'), B = $('b');
   let topic = scenes[0], pair = [], slug = '', first = null, extra = null, outcome = null, copied = 0;
+  // The suggested draft follows the situation. The two alternatives can
+  // cite material on other topics, and neither determines a reader's history.
+  const drafts = {
+    move: ["W082", t("看房那天，哪个细节让你想签下来，或者再等等？", "What made you want to sign the lease or give it another day?")],
+    home: ["W085", t("你想问家里人的那句话，后来问出口了吗？", "Did you ever ask your family the question you had in mind that day?")],
+    quote: ["W025", t("第一笔单子，有哪句话你希望在报价前就说清楚？", "What do you wish you’d spelled out before quoting for your first job?")],
+    handover: ["W023", t("交接时以为能拍板的人，后来真能说了算吗？", "Who did you think could sign off at handover? Who actually could?")],
+    interview: ["W033", t("面试前，谁问过你一个让你愣住、后来却帮了忙的问题？", "What practice question caught you off guard and helped in the real interview?")],
+    study: ["W022", t("你决定转行或留下的那天，问到了什么？", "What did you learn the day you decided to change careers or stay?")],
+    messages: ["W009", t("有哪条消息，你后来才知道对方一直在等？", "Which message turned out to be holding someone up?")],
+    talk: ["W002", t("第一次上台前，你最庆幸练过哪一分钟？", "Which minute of rehearsal helped most the first time you spoke in public?")],
+    plans: ["W105", t("当时谈的是去哪座城市，其实你最舍不得什么？", "When you talked about moving cities, what was hardest to leave behind?")],
+    project: ["W027", t("那个周末项目，后来让你继续或停下来的是什么？", "What made you carry on with that weekend project or call it a day?")],
+  };
+  const titles = {
+    W001: t("把一门手艺练到能交付", "Finish a piece of work you can show"),
+    W002: t("第一次在众人面前发言", "Your first talk"),
+    W003: t("让 AI 接走一件重复的事", "Hand one repetitive task to AI"),
+    W005: t("重新读完一本书", "Give a book another chance"),
+    W007: t("给冲突留一段缓冲", "Leave a pause before you reply"),
+    W009: t("拿回一段完整时间", "Finding time to focus"),
+    W013: t("让一次劳动可以复用", "Make one task easier to repeat"),
+    W017: t("把两段经历接起来", "Connect two parts of your experience"),
+    W022: t("想转行，先试一件真活", "Changing careers"),
+    W023: t("分清谁能拍板，谁要交付", "Who makes the final call?"),
+    W024: t("向比自己资深的人求教", "Ask someone experienced a precise question"),
+    W025: t("第一笔副业订单", "Your first freelance job"),
+    W026: t("第一次把作品放到网上", "Put a piece of work online"),
+    W027: t("趁工作还稳，试一条新路", "A project on the side"),
+    W028: t("把公司里的本事带走", "Describe your work without company jargon"),
+    W029: t("第一次带人做项目", "Lead a project without redoing every task"),
+    W032: t("创业前先验证有人需要", "Meet a potential customer before you spend"),
+    W033: t("找到一个能看你做事的人", "Getting feedback"),
+    W082: t("决定一起生活之前", "Moving in together"),
+    W083: t("朋友开始只剩点赞", "When friendship is down to an occasional like"),
+    W085: t("父母的故事还能问谁", "Family stories"),
+    W103: t("现在买，还是再租一年", "Buy now or rent for another year?"),
+    W105: t("为一段感情放弃多少合适", "Moving for a relationship"),
+    W106: t("不婚、不育，还是暂时没想好", "No marriage, no children, or still deciding?"),
+  };
+  const storyBox = document.createElement('section');
+  storyBox.id = 'yourStory';
+  storyBox.setAttribute('aria-labelledby','yourQuestion');
+  $('reserved').after(storyBox);
+  function offerStory(card) {
+    const [windowId, question] = topic ? drafts[topic.value] : [
+      (card || pair[0]).dataset.win,
+      t('你遇到过类似的两难吗？当时哪件事让你改了主意？','Have you faced a similar choice? What changed your mind?')
+    ];
+    const title = document.createElement('h4');
+    title.id = 'yourQuestion';
+    title.textContent = question;
+    const note = document.createElement('p');
+    note.textContent = t('先写在本机，可改话题。公开需另行提交。','Write privately on this device. You can change the topic. Posting is a separate step.');
+    const options = document.createElement('div');
+    options.id = 'waysIn';
+    const kinds = [t('我错过了','I missed it'),t('我抓住了','I went for it'),t('还在纠结','Still deciding')];
+    kinds.forEach((kind, index)=>{
+      const link = document.createElement('a');
+      link.href = home+'#write/'+windowId+'/'+index;
+      link.rel = 'noopener noreferrer';
+      link.target = '_blank';
+      link.textContent = kind;
+      link.setAttribute('aria-label',kind+t('，打开草稿，话题为',' — start a draft for ')+titles[windowId]);
+      options.append(link);
+    });
+    const topicLine = document.createElement('span');
+    topicLine.className = 'storyTopic';
+    topicLine.textContent = t('写下你的经历 · ','Your story · ')+titles[windowId];
+    storyBox.replaceChildren(topicLine, title, options, note);
+  }
+
   function showThings() {
     const chosen = first !== null;
     const finished = outcome !== null;
@@ -48,6 +120,7 @@
     if (!finished) {
       ['verdict','advice','laterHeading','later'].forEach(id => text(id,''));
       $('write').removeAttribute('href');
+      storyBox.replaceChildren();
       return;
     }
     const skip = outcome === 2;
@@ -63,8 +136,9 @@
        t('要是把「'+name(pair[1-outcome])+'」往后放','Can “'+name(pair[1-outcome])+'” wait?'));
     text('later',skip ? t('先问清真正的截止时间，看看能不能请人接手其中一步。','Check the actual deadlines and ask whether one step can be shared.') :
       pair[1-outcome].dataset.save);
-    $('write').href = skip ? home+'#stories' : home+'#write/'+card.dataset.win+'/2';
-    text('write',skip?t('看看别人怎么选 ↗','Read others’ stories ↗'):t('讲讲当时的选择 ↗','Write about your experience ↗'));
+    $('write').href = home+'#stories';
+    text('write', t('去故事广场看看 ↗','Browse stories ↗'));
+    offerStory(card);
   }
   function choose(i) {
     if (first===null) {
