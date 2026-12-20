@@ -416,3 +416,28 @@ dialog .top h2{font-size:24px}dialog .inside>p+.btn{margin-top:14px}
 .paired h2,.pairCall h2,.pairCard h3{text-wrap:balance}
 @container (max-width:460px){.ratePlot{grid-template-columns:1fr}}
 @media(max-width:520px){.ratePlot{grid-template-columns:minmax(0,1fr)}}
+
+/* Both prompts open a blank exercise. They never include the current profile. */
+#waysToTry{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}
+#waysToTry a{display:flex;align-items:center;gap:10px;min-width:0;padding:12px 11px;color:#623922;background:#fbeddc;border:1px solid #ecd7bf;border-radius:13px;text-decoration:none}
+#waysToTry a.pairedExercise{color:#154d44;background:#e5f2ec;border-color:#cadece}
+#waysToTry a:hover strong,#waysToTry a:focus-visible strong{text-decoration:underline;text-underline-offset:3px}
+#waysToTry a>span{display:grid;gap:2px;line-height:1.38;min-width:0}
+#waysToTry a svg{width:35px;flex:none}
+#waysToTry strong{font-size:15px;letter-spacing:0}
+#waysToTry span span{font-size:13px;font-weight:450}
+.tryWithSomeone{display:flex;align-items:center;gap:9px;color:var(--teal)}
+.tryWithSomeone>svg{flex:none}
+.tryWithSomeone a{font-size:15px}
+@media(min-width:761px) and (max-width:1060px),(max-width:485px){
+ #waysToTry{gap:7px}
+ #waysToTry a{flex-direction:column;align-items:flex-start;gap:6px;padding:10px}
+ #waysToTry a svg{width:27px}
+ #waysToTry strong{font-size:14px}
+ #waysToTry span span{font-size:12px}
+}
+@media(max-width:368px){
+ #waysToTry{grid-template-columns:1fr}
+ #waysToTry a{flex-direction:row;align-items:center;gap:12px}
+}
+@media print{#waysToTry,.tryWithSomeone{display:none}}
