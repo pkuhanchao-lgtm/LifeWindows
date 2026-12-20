@@ -4,6 +4,22 @@
 
 [**Find my next steps ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/en/) · [Read by age](en/book/age.md) · [Browse 22 situations](en/book/README.md) · [Compare stories](en/stories/README.md) · [简体中文](README.md)
 
+## What do you wish someone had told you five years ago?
+
+[**Send three postcards to your younger self ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years-en.html) · No sign-up. Your choices and ratings stay on the page.
+
+Say you’re 32. Picture your life at 27. Which of these would you have pinned to the fridge?
+
+| Back then | A note from today |
+| --- | --- |
+| [Looking after family](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W085) | Find an old family picture. Ask who was behind the camera. |
+| [Moving in together](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W082) | Write down what an ordinary Wednesday looks like for each of you. Who cooks? Who cleans up? Who gets a break? |
+| [Taking on freelance work](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W025) | Put three things in your first quote. What will you deliver, when is it due, and how many revisions are included? |
+
+You know how the next five years went. We don’t. [Tell us what we missed](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4), or [share what happened to you](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#stories). English and Chinese are welcome.
+
+Public contributions are for adults. GitHub shows your username and post. Leave out names, employers, contact details and information about minors. To find the guide again, click **☆ Star** at the top of this page.
+
 [![Is Now the Right Time? Two paths to the coast seen through an open window.](assets/cover-en.jpg)](https://pkuhanchao-lgtm.github.io/LifeWindows/en/)
 
 You have until Friday to accept a transfer. You’ve wanted the job for two years. You’ve also heard the team works until ten before a launch, and your child starts preschool next week.

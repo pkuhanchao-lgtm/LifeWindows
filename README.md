@@ -2,9 +2,29 @@
 
 **简体中文**　·　[**English — Is Now the Right Time?**](README.en.md)　·　[**Open the English guide ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/en/)
 
-**到我这个年纪，眼下最值得抓住的，究竟是哪几件事？**
+**两件事都值得做，今年只顾得上一件。哪件能等，哪件等你腾出手，可能就没得选了？**
 
-[**查我的窗口 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**看别人怎么选**](stories/README.md)　·　[**写下我的经历**](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/2)
+[**查我现在的三件事 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/)　·　[**回到五年前 ↗**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years.html)　·　[看别人怎么选](stories/README.md)
+
+选年龄和近况，从 **108 个窗口、22 种处境** 里找出三件值得先想的事。每条都能读依据、看有出处的经历，也能查已经错过了还能怎么补。年龄只作参考，查阅不用注册。
+
+## 第一次来，试试少填五岁
+
+[**打开五年前的明信片**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years.html)，输入今年的年龄，页面会自动减五岁。假如你今年 32，想想 27 岁时你在忙什么。下面三张卡，你想寄回去哪一张？
+
+| 那时在忙什么 | 如果能早听到一句话 |
+| --- | --- |
+| [在照顾家人](https://pkuhanchao-lgtm.github.io/LifeWindows/#W085) | 翻出一张全家福，问问那天站在镜头后面的人是谁。 |
+| [打算一起住](https://pkuhanchao-lgtm.github.io/LifeWindows/#W082) | 各写一份普通周三的日程，对照一下谁做饭，谁收尾，谁还有空。 |
+| [想接第一笔副业订单](https://pkuhanchao-lgtm.github.io/LifeWindows/#W025) | 报价时就写清交什么、哪天交、包括几次修改。 |
+
+后来这五年发生了什么，你知道，指南不知道。**三条都没说中？** [回来补一句“那年，我最需要有人提醒我的，其实是……”](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4)
+
+[写下我错过的事](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W085/0)　·　[讲讲抓住之后的变化](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W082/1)　·　[还在两头犹豫](https://pkuhanchao-lgtm.github.io/LifeWindows/#write/W025/2)
+
+写的时候可以换题，先存草稿。公开分享限成年人，GitHub 会显示账号和正文。请省去姓名、单位、联系方式和未成年人信息。想留着以后再查，点一下页面顶部的 **☆ Star** 就能收藏。
+
+## 同一个问题，两种后来
 
 **11 月签了三方，说好来年 7 月入职。5 月底，公司说岗位没了。**
 
@@ -99,7 +119,7 @@
 
 ## 一起把它做得更有用
 
-如果这里漏掉了你人生中一个真正有代价的时刻，请[提一个新窗口](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=07-window.yml)。也欢迎[指出过时信息或不公平的假设](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=08-fix.yml)。有帮助的话，点亮 **Star** 留作下次查阅，或只把一扇窗分享给正需要它的人。
+如果这里漏掉了你人生中一个真正有代价的时刻，请[提一个新窗口](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=07-window.yml)。也欢迎[指出过时信息或不公平的假设](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/new?template=08-fix.yml)。也可以只把一扇窗分享给正需要它的人。
 
 本项目由 iPhone [《重养日记》](https://apps.apple.com/cn/app/id6767187881) 1.0 发展而来。[功能对应表](docs/features.md) · [隐私说明](PRIVACY.md) · [参与守则](CODE_OF_CONDUCT.md) · [贡献指南](CONTRIBUTING.md)
 
