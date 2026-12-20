@@ -8,7 +8,7 @@
 
 选年龄和近况，从 **108 个窗口、22 种处境** 里找出三件值得先想的事。每条都能读依据、看有出处的经历，也能查已经错过了还能怎么补。年龄只作参考，查阅不用注册。
 
-## 第一次来，试试少填五岁
+## 第一次来，先回到五年前
 
 [**打开五年前的明信片**](https://pkuhanchao-lgtm.github.io/LifeWindows/five-years.html)，输入今年的年龄，页面会自动减五岁。假如你今年 32，想想 27 岁时你在忙什么。下面三张卡，你想寄回去哪一张？
 
@@ -17,6 +17,10 @@
 | [在照顾家人](https://pkuhanchao-lgtm.github.io/LifeWindows/#W085) | 翻出一张全家福，问问那天站在镜头后面的人是谁。 |
 | [打算一起住](https://pkuhanchao-lgtm.github.io/LifeWindows/#W082) | 各写一份普通周三的日程，对照一下谁做饭，谁收尾，谁还有空。 |
 | [想接第一笔副业订单](https://pkuhanchao-lgtm.github.io/LifeWindows/#W025) | 报价时就写清交什么、哪天交、包括几次修改。 |
+
+**三张卡背后的真实经历**　[谁拍的全家福？](https://pkuhanchao-lgtm.github.io/LifeWindows/family-photo.html) · [周三晚上谁洗锅？](https://pkuhanchao-lgtm.github.io/LifeWindows/moving-in.html) · [再改一版算钱吗？](https://pkuhanchao-lgtm.github.io/LifeWindows/first-freelance-quote.html)
+
+[打印四张卡 ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-Postcards.pdf)　·　[离线包 ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/tag/postcards-2026-12-20)
 
 后来这五年发生了什么，你知道，指南不知道。**三条都没说中？** [回来补一句“那年，我最需要有人提醒我的，其实是……”](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4)
 

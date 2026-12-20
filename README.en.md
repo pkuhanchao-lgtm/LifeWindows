@@ -16,6 +16,10 @@ Say you’re 32. Picture your life at 27. Which of these would you have pinned t
 | [Moving in together](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W082) | Write down what an ordinary Wednesday looks like for each of you. Who cooks? Who cleans up? Who gets a break? |
 | [Taking on freelance work](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#W025) | Put three things in your first quote. What will you deliver, when is it due, and how many revisions are included? |
 
+**The stories behind the cards**　[Behind the camera](https://pkuhanchao-lgtm.github.io/LifeWindows/family-photo-en.html) · [Moving in together](https://pkuhanchao-lgtm.github.io/LifeWindows/moving-in-en.html) · [Your first quote](https://pkuhanchao-lgtm.github.io/LifeWindows/first-freelance-quote-en.html)
+
+[Print four cards ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/download/postcards-2026-12-20/LifeWindows-Postcards.pdf)　·　[Offline edition ↗](https://github.com/pkuhanchao-lgtm/LifeWindows/releases/tag/postcards-2026-12-20)
+
 You know how the next five years went. We don’t. [Tell us what we missed](https://github.com/pkuhanchao-lgtm/LifeWindows/issues/4), or [share what happened to you](https://pkuhanchao-lgtm.github.io/LifeWindows/en/#stories). English and Chinese are welcome.
 
 Public contributions are for adults. GitHub shows your username and post. Leave out names, employers, contact details and information about minors. To find the guide again, click **☆ Star** at the top of this page.
